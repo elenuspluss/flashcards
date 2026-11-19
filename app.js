@@ -572,11 +572,19 @@ const VIEWS = {
       try {
         const list = await fetch('decks/index.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
         if (S.view !== 'library') return;
+        // Para los mazos que ya tiene, mirar cuántas tarjetas nuevas hay
+        const extra = {};
+        await Promise.all(list.map(async x => {
+          if (!db.decks.some(d => d.name === x.name)) return;
+          try { const pack = await fetch('decks/' + x.file, { cache: 'no-store' }).then(r => r.json()); extra[x.file] = missingCards(ownedDeck(pack), pack).length; } catch (_) { extra[x.file] = 0; }
+        }));
+        if (S.view !== 'library') return;
         $('#libList').innerHTML = `<div class="list">${list.map(x => {
-          const have = db.decks.some(d => d.name === x.name);
+          const have = x.file in extra, n = extra[x.file] || 0;
+          const label = !have ? 'Añadir' : n ? `+${n} nuevas` : '✓ Al día';
           return `<div class="crow" data-act="addLib" data-file="${esc(x.file)}"><span class="tic" style="font-size:28px;width:40px">${esc(x.emoji)}</span>
             <div class="w"><b>${esc(x.name)}</b><span>${plural(x.count, 'tarjeta')} · ${esc(x.desc)}</span></div>
-            <span class="add" style="padding:0;white-space:nowrap">${have ? '✓ Añadido' : 'Añadir'}</span></div>`;
+            <span class="add" style="padding:0;white-space:nowrap${have && !n ? ';color:var(--green)' : ''}">${label}</span></div>`;
         }).join('')}</div>`;
       } catch (_) {
         if (S.view === 'library') $('#libList').innerHTML = `<div class="list"><div class="empty">No se pudo cargar la biblioteca. Comprueba tu conexión a internet.</div></div>`;
@@ -1013,6 +1021,20 @@ async function importData(input) {
   } catch (e) { console.error(e); toast('Ese archivo no es una copia válida'); }
 }
 
+/* ---------- Biblioteca: qué tarjetas de un mazo publicado le faltan a la usuaria ---------- */
+function missingCards(deck, pack) {
+  const mine = deckCards(deck.id);
+  const lids = new Set(mine.map(c => c.lid).filter(Boolean));
+  const sigs = new Set(mine.map(c => c.type + JSON.stringify(c.d)));
+  return pack.cards.filter(c => TYPE[c.type] && !lids.has(c.lid) && !sigs.has(c.type + JSON.stringify(c.d)));
+}
+// Entre los mazos con el mismo nombre, el que más tarjetas comparte con el publicado
+function ownedDeck(pack) {
+  const same = db.decks.filter(d => d.name === pack.name);
+  if (!same.length) return null;
+  return same.map(d => ({ d, miss: missingCards(d, pack).length })).sort((a, b) => a.miss - b.miss)[0].d;
+}
+
 /* ---------- Mazo de ejemplo ---------- */
 function loadSample() {
   const dk = { id: uid(), name: 'Inglés B2', emoji: '🇬🇧', color: '#5e5ce6', lang: 'en-US', created: now() };
@@ -1099,13 +1121,22 @@ const ACT = {
     el.dataset.busy = '1';
     try {
       const pack = await fetch('decks/' + el.dataset.file, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
-      const existing = db.decks.find(d => d.name === pack.name);
-      if (existing && !confirm(`Ya tienes un mazo llamado «${pack.name}». ¿Añadir otra copia?\n\n(Tu mazo actual y tu progreso no se tocan.)`)) return go('deck', { deckId: existing.id });
+      const existing = ownedDeck(pack);
+      S.filters = { st: 'all', tags: new Set(), q: '' };
+      if (existing) {
+        // Ya tiene el mazo: añadir solo las tarjetas que le faltan, sin tocar su progreso
+        const missing = missingCards(existing, pack);
+        if (!missing.length) { toast('Ya tienes todas las tarjetas de este mazo ✓'); return go('deck', { deckId: existing.id }); }
+        if (!confirm(`Hay ${plural(missing.length, 'tarjeta nueva', 'tarjetas nuevas')} para tu mazo «${pack.name}».\n\n¿Añadirlas? Tus tarjetas y tu progreso no se tocan.`)) return;
+        missing.forEach(c => db.cards.push({ ...newCard(existing.id, c.type, c.d, c.tags || []), lid: c.lid }));
+        await save();
+        toast(`${plural(missing.length, 'tarjeta nueva añadida', 'tarjetas nuevas añadidas')} ✓`);
+        return go('deck', { deckId: existing.id });
+      }
       const dk = { id: uid(), name: pack.name, emoji: pack.emoji || '📚', color: pack.color || COLORS[0], lang: pack.lang || 'en-US', created: now() };
       db.decks.push(dk);
-      pack.cards.forEach(c => { if (TYPE[c.type]) db.cards.push(newCard(dk.id, c.type, c.d, c.tags || [])); });
+      pack.cards.forEach(c => { if (TYPE[c.type]) db.cards.push({ ...newCard(dk.id, c.type, c.d, c.tags || []), lid: c.lid }); });
       await save();
-      S.filters = { st: 'all', tags: new Set(), q: '' };
       toast(`Mazo añadido: ${plural(pack.cards.length, 'tarjeta')} ✓`);
       go('deck', { deckId: dk.id });
     } catch (_) { toast('No se pudo descargar el mazo. Comprueba tu conexión.'); }

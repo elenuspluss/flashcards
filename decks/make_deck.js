@@ -1,0 +1,278 @@
+// Genera app/decks/ingles-b2.json con las palabras de la usuaria
+const fs = require('fs');
+const out = process.argv[2];
+const cards = [];
+const T = { pv: 'phrasal verbs', viaje: 'viajes', cocina: 'cocina', clima: 'clima', compras: 'compras', paisaje: 'paisaje', medio: 'medio ambiente', expr: 'expresiones', irr: 'verbos irregulares', conf: 'confusiones', vocab: 'vocabulario', clase: 'clase', social: 'vida social' };
+
+const classic = (front, back, example, tags) => cards.push({ type: 'classic', d: { front, back, example }, tags });
+const cloze = (text, tags) => cards.push({ type: 'cloze', d: { text, idx: 0, ignoreAccents: true, typo: true }, tags });
+const mc = (q, opts, a, tags) => cards.push({ type: 'mc', d: { q, opts, a, shuffle: true }, tags });
+const write = (es, fo, tags, alts = '') => cards.push({ type: 'write', d: { es, fo, dir: 'both', alts, ignoreAccents: true, ignoreCase: true, firstLetter: false, typo: true }, tags });
+const tf = (q, a, expl, tags) => cards.push({ type: 'tf', d: { q, a, expl }, tags });
+const forms = (verb, inf, past, part, tags = [T.irr]) => cards.push({ type: 'conj', d: { verb, tense: 'Formas irregulares', rows: [['Infinitivo', inf], ['Pasado', past], ['Participio', part]] }, tags });
+const match = (pairs, tags) => cards.push({ type: 'match', d: { pairs }, tags });
+const listen = (text, trans, tags) => cards.push({ type: 'listen', d: { text, trans, rate: '0.85' }, tags });
+const order = (text, trans, tags) => cards.push({ type: 'order', d: { text, trans, traps: false }, tags });
+const speak = (text, trans, tags) => cards.push({ type: 'speak', d: { text, trans }, tags });
+
+/* ===== Viajes ===== */
+classic('carry on', 'continuar, seguir', 'Sorry for interrupting — please carry on.', [T.pv]);
+cloze('Sorry for interrupting — please {{carry on}} with your story.', [T.pv]);
+cloze("I don't feel like cooking tonight. Let's {{eat out}}.", [T.pv, T.social]);
+classic('eat out', 'comer / cenar fuera', 'We eat out every Friday.', [T.pv, T.social]);
+classic('give up', 'rendirse; dejar (un hábito)', 'He gave up smoking last year.', [T.pv]);
+cloze('He {{gave up}} smoking last year.', [T.pv]);
+cloze('The children started singing and everyone {{joined in}}.', [T.pv, T.social]);
+cloze("We're going for a coffee. Why don't you {{join us}}?", [T.pv, T.social]);
+classic('join in / join us', 'participar, unirse (a una actividad) / acompañarnos', 'Why don’t you join us for dinner?', [T.pv, T.social]);
+classic('send off (sent off)', 'expulsar (a un jugador); enviar (por correo)', 'The player was sent off for a bad foul.', [T.pv]);
+cloze('The player was {{sent off}} after a second yellow card.', [T.pv]);
+classic('take up', 'empezar (un hobby); ocupar (tiempo o espacio)', "I've decided to take up yoga.", [T.pv]);
+cloze("I've decided to {{take up}} yoga this year.", [T.pv]);
+classic('stay in a hotel', 'alojarse en un hotel', "We're staying in a small hotel near the beach.", [T.viaje]);
+cloze("We're {{staying}} in a small hotel near the beach.", [T.viaje]);
+cloze('After ten hours on the road, we finally {{reached}} our destination.', [T.viaje]);
+classic('reach your destination', 'llegar a tu destino', 'We reached our destination at midnight.', [T.viaje]);
+classic('tourist season', 'temporada turística', 'Prices go up during the tourist season.', [T.viaje]);
+tf('«Tourist season» es la época del año con menos turistas.', false, 'Es la temporada turística, cuando hay MÁS turistas (temporada alta).', [T.viaje]);
+write('hacer turismo', 'go sightseeing', [T.viaje], 'sightseeing');
+cloze('We spent the whole day {{sightseeing}} in Rome.', [T.viaje]);
+classic('take to (sb / sth / -ing)', 'coger cariño a; aficionarse a; empezar a hacer algo como costumbre', "I've taken to going for a walk every morning.", [T.pv]);
+cloze("I have {{taken to}} going for a walk every morning.", [T.pv]);
+cloze('The kids {{took to}} their new teacher immediately.', [T.pv]);
+classic('bring back', 'traer (de vuelta); devolver; hacer recordar', 'This song brings back memories.', [T.pv, T.viaje]);
+cloze('Can you {{bring back}} some souvenirs from Paris?', [T.pv, T.viaje]);
+classic('fare', 'precio del billete, tarifa (de transporte)', 'The bus fare to the airport is €3.', [T.viaje, T.conf]);
+classic('fee', 'cuota, tasa, honorarios (por un servicio)', 'The museum charges an entrance fee of €10.', [T.viaje, T.conf, T.compras]);
+mc('The train ___ has gone up again.', ['fare', 'fee', 'fair', 'fine'], 0, [T.viaje, T.conf]);
+mc('The university charges a ___ for late registration.', ['fee', 'fare', 'tip', 'fair'], 0, [T.conf, T.compras]);
+classic('see sb off', 'despedir a alguien (en la estación, el aeropuerto…)', 'We went to the airport to see her off.', [T.pv, T.viaje]);
+cloze('All the family came to the station to {{see him off}}.', [T.pv, T.viaje]);
+classic('make for', 'dirigirse a / hacia', 'When it started raining, we made for the nearest café.', [T.pv, T.viaje]);
+cloze('When it started to rain, we {{made for}} the nearest café.', [T.pv, T.viaje]);
+classic('pull in', 'parar, detenerse (un vehículo); entrar (un tren) en la estación', 'The train pulled in on time.', [T.pv, T.viaje]);
+classic('pull over', 'apartarse a un lado y parar (con el coche)', 'The police told me to pull over.', [T.pv, T.viaje]);
+cloze('The police officer signalled to me to {{pull over}}.', [T.pv, T.viaje]);
+cloze('The train {{pulled in}} to the station exactly on time.', [T.pv, T.viaje]);
+classic('drop sb off', 'dejar a alguien (en coche) en un sitio', "I'll drop you off at the station.", [T.pv, T.viaje]);
+cloze("I'll {{drop you off}} at the station on my way to work.", [T.pv, T.viaje]);
+classic('have gone away', 'haberse ido (fuera / de viaje) y no haber vuelto todavía', "They've gone away for the weekend.", [T.viaje]);
+mc("My parents ___ to Italy. They're back next Sunday.", ['have gone', 'have been', 'went away', 'are going'], 0, [T.viaje, T.conf]);
+tf('«She has gone away» significa que ya ha vuelto de su viaje.', false, '«Has gone» = se ha ido y sigue fuera. «Has been» = ha ido y ya ha vuelto.', [T.viaje, T.conf]);
+classic('catch up with', 'alcanzar a alguien; ponerse al día con', "Go ahead, I'll catch up with you later.", [T.pv]);
+cloze("Go on ahead — I'll {{catch up with}} you in a minute.", [T.pv]);
+classic('get back', 'volver, regresar; recuperar', 'What time did you get back last night?', [T.pv, T.viaje]);
+cloze('What time did you {{get back}} from your trip?', [T.pv, T.viaje]);
+classic('set off', 'salir, ponerse en camino (de viaje)', 'We set off at 6 a.m.', [T.pv, T.viaje]);
+cloze('We {{set off}} early in the morning to avoid the traffic.', [T.pv, T.viaje]);
+order('We set off early to avoid the traffic', 'Salimos temprano para evitar el tráfico', [T.pv, T.viaje]);
+classic('turn around', 'dar la vuelta, girarse', 'We took the wrong road and had to turn around.', [T.pv, T.viaje]);
+cloze('We took the wrong road and had to {{turn around}}.', [T.pv, T.viaje]);
+
+/* ===== Expresiones ===== */
+classic('be up to my eyes (in sth)', 'estar hasta arriba (de algo), muy ocupado/a', "I'm up to my eyes in work this week.", [T.expr]);
+cloze("I can't go out tonight — I'm {{up to my eyes}} in work.", [T.expr]);
+classic('in advance', 'con antelación, por adelantado', 'Book your tickets in advance.', [T.expr, T.viaje]);
+cloze('You should book your tickets {{in advance}}.', [T.expr, T.viaje]);
+order("Don't forget to book your tickets in advance", 'No olvides reservar las entradas con antelación', [T.expr, T.viaje]);
+classic('keen on + sth / -ing', 'aficionado/a a, entusiasta de', "I'm very keen on photography.", [T.expr, T.conf]);
+classic('keen to + infinitivo', 'con muchas ganas de hacer algo', "She's keen to learn Japanese.", [T.expr, T.conf]);
+mc("I'm really keen ___ photography.", ['on', 'to', 'in', 'for'], 0, [T.expr, T.conf]);
+mc("She's very keen ___ learn Japanese.", ['to', 'on', 'in', 'at'], 0, [T.expr, T.conf]);
+classic('lend', 'prestar (dejar algo a alguien)', 'Can you lend me your pen?', [T.conf]);
+classic('borrow', 'pedir / tomar prestado', 'Can I borrow your pen?', [T.conf]);
+mc('Could you ___ me some money until Friday?', ['lend', 'borrow', 'lent', 'borrowed'], 0, [T.conf]);
+mc('Can I ___ your umbrella? It’s raining.', ['borrow', 'lend', 'lent', 'owe'], 0, [T.conf]);
+forms('to lend', 'lend', 'lent', 'lent');
+classic('above all', 'sobre todo, ante todo', 'Above all, enjoy yourself!', [T.expr]);
+cloze('{{Above all}}, remember to enjoy yourself.', [T.expr]);
+classic('handy', 'práctico, útil; a mano', 'Keep a torch handy in case of a power cut.', [T.vocab]);
+write('práctico, útil', 'handy', [T.vocab], 'useful');
+cloze('Always keep a torch {{handy}} in case there is a power cut.', [T.vocab]);
+classic('broaden', 'ampliar, ensanchar', 'Travelling broadens the mind.', [T.vocab]);
+cloze('Travelling {{broadens}} the mind.', [T.vocab]);
+classic('entrance', 'entrada (puerta, lugar por donde se entra)', "Let's meet at the main entrance.", [T.conf]);
+classic('entry', 'entrada (acceso, permiso para entrar); inscripción', 'No entry!', [T.conf]);
+mc("Let's meet at the main ___ of the museum.", ['entrance', 'entry', 'entering', 'enter'], 0, [T.conf]);
+mc('The sign on the door said "No ___".', ['entry', 'entrance', 'enter', 'entering'], 0, [T.conf]);
+classic('differ from', 'diferenciarse de, ser distinto de', 'British English differs from American English.', [T.vocab]);
+cloze('British English {{differs from}} American English in many ways.', [T.vocab]);
+classic('rip', 'rasgar, romper (tela, papel)', 'I ripped my jeans on a nail.', [T.vocab]);
+cloze('I {{ripped}} my jeans on a nail.', [T.vocab]);
+cloze("Let's take a ten-minute {{break}}.", [T.vocab]);
+forms('to break', 'break', 'broke', 'broken');
+classic('come up', 'surgir, salir (un tema, un problema)', 'Something has come up.', [T.pv]);
+cloze("Something important has {{come up}}, so I can't make it tonight.", [T.pv]);
+forms('to come', 'come', 'came', 'come');
+classic('stick to', 'ceñirse a, mantener (un plan, una dieta…)', 'Stick to the plan!', [T.pv]);
+cloze("If you {{stick to}} the plan, everything will be fine.", [T.pv]);
+forms('to stick', 'stick', 'stuck', 'stuck');
+classic('turn out', 'resultar', 'The film turned out to be great.', [T.pv]);
+cloze('The film {{turned out}} to be much better than I expected.', [T.pv]);
+classic('get the hang of it', 'pillarle el truco (a algo)', "It's hard at first, but you'll get the hang of it.", [T.expr]);
+cloze("Driving is hard at first, but you'll soon {{get the hang of}} it.", [T.expr]);
+classic('amusing', 'divertido, gracioso', 'He told an amusing story.', [T.vocab]);
+tf('«Amusing» significa «asombroso».', false, '«Amusing» = divertido, gracioso. «Asombroso» = amazing.', [T.vocab, T.conf]);
+classic('niece', 'sobrina (nephew = sobrino)', 'My niece is five years old.', [T.vocab]);
+write('sobrina', 'niece', [T.vocab]);
+listen('niece', 'sobrina', [T.vocab]);
+
+/* ===== Cocina ===== */
+match([['chop', 'picar, trocear'], ['slice', 'cortar en rodajas'], ['grate', 'rallar'], ['bake', 'hornear'], ['grill', 'asar a la parrilla']], [T.cocina]);
+match([['fry', 'freír'], ['roast', 'asar (al horno)'], ['mix', 'mezclar'], ['stir', 'remover'], ['whisk', 'batir']], [T.cocina]);
+write('rallar', 'grate', [T.cocina]);
+write('remover', 'stir', [T.cocina]);
+write('batir', 'whisk', [T.cocina]);
+write('cortar en rodajas / lonchas', 'slice', [T.cocina]);
+cloze('{{Chop}} the onions into small pieces.', [T.cocina]);
+cloze('{{Grate}} some cheese over the pasta.', [T.cocina]);
+cloze("Keep {{stirring}} the sauce so it doesn't burn.", [T.cocina]);
+cloze('{{Whisk}} the eggs and sugar together until light and fluffy.', [T.cocina]);
+cloze("I'm {{baking}} a chocolate cake for her birthday.", [T.cocina]);
+cloze("We're having {{roast}} chicken with potatoes for Sunday lunch.", [T.cocina]);
+match([['cooker', 'cocina (el aparato)'], ['hob', 'placa, fogones'], ['hood', 'campana extractora'], ['saucer', 'platillo (de la taza)'], ['oven', 'horno']], [T.cocina]);
+tf('A «cooker» is a person who cooks.', false, '«Cooker» = la cocina (el aparato). La persona que cocina es «cook».', [T.cocina, T.conf]);
+mc('My dad is a fantastic ___ — his paella is amazing.', ['cook', 'cooker', 'cooking', 'chef cooker'], 0, [T.cocina, T.conf]);
+write('platillo', 'saucer', [T.cocina]);
+write('campana extractora', 'hood', [T.cocina], 'cooker hood, extractor hood');
+classic('frozen food', 'comida congelada', 'We always keep some frozen food in the freezer.', [T.cocina, T.conf]);
+classic('freezing', 'helado, muy frío', 'The water is freezing!', [T.cocina, T.conf, T.clima]);
+mc("Don't swim there — the water is ___!", ['freezing', 'frozen', 'freeze', 'froze'], 0, [T.conf, T.clima]);
+mc('The supermarket has a big section of ___ food.', ['frozen', 'freezing', 'freeze', 'froze'], 0, [T.conf, T.cocina]);
+forms('to freeze', 'freeze', 'froze', 'frozen');
+classic('soft drink', 'refresco (sin alcohol)', 'Would you like a soft drink?', [T.cocina]);
+classic('fizzy drink / soda', 'bebida con gas, refresco con gas', 'Fizzy drinks are full of sugar.', [T.cocina]);
+
+/* ===== Vida social ===== */
+classic('drop in (on sb)', 'pasarse a ver a alguien (sin avisar)', "I'll drop in on my grandma later.", [T.pv, T.social]);
+cloze("I'll {{drop in on}} my grandma on the way home.", [T.pv, T.social]);
+classic('get on (with sb)', 'llevarse bien (con alguien); ir, avanzar', 'I get on really well with my sister.', [T.pv, T.social]);
+cloze('How are you {{getting on}} with your new flatmate?', [T.pv, T.social]);
+classic('go off', 'estropearse (comida); dejar de gustar; sonar (una alarma)', 'The milk has gone off.', [T.pv, T.cocina]);
+cloze("Don't drink that milk — it's {{gone off}}.", [T.pv, T.cocina]);
+classic('come round', 'venir a casa (de visita); volver en sí', 'Come round for dinner on Saturday!', [T.pv, T.social]);
+cloze("Why don't you {{come round}} for dinner on Saturday?", [T.pv, T.social]);
+classic('leave out', 'omitir, dejar fuera', "You've left out a word.", [T.pv]);
+cloze("You've {{left out}} a word in this sentence.", [T.pv]);
+forms('to leave', 'leave', 'left', 'left');
+classic('run into sb', 'encontrarse con alguien (por casualidad)', 'I ran into an old friend yesterday.', [T.pv, T.social]);
+cloze('I {{ran into}} an old school friend at the supermarket.', [T.pv, T.social]);
+forms('to run', 'run', 'ran', 'run');
+classic('put sb off / turn sb off', 'quitarle las ganas a alguien, desanimar, dar asco', 'The smell put me off my food.', [T.pv]);
+cloze('The smell of the fish {{put me off}} my dinner.', [T.pv]);
+classic('try out', 'probar (algo nuevo)', "Let's try out the new restaurant.", [T.pv]);
+cloze('I want to {{try out}} the new Italian restaurant.', [T.pv]);
+classic('turn up (for sth)', 'aparecer, presentarse (a algo)', 'Only five people turned up for the meeting.', [T.pv, T.social]);
+cloze('Only five people {{turned up}} for the meeting.', [T.pv, T.social]);
+classic('loads (of)', 'un montón (de), montones', "We've got loads of time.", [T.expr]);
+cloze("Relax, we've got {{loads}} of time.", [T.expr]);
+classic('wise', 'sabio, sensato', "It's wise to save some money.", [T.vocab]);
+write('sensato, sabio', 'wise', [T.vocab]);
+classic('wonder', 'preguntarse; maravilla', 'I wonder where she is.', [T.vocab]);
+cloze('I {{wonder}} why he never called me back.', [T.vocab]);
+classic('look up to sb', 'admirar a alguien', "I've always looked up to my sister.", [T.pv]);
+cloze("I've always {{looked up to}} my older sister.", [T.pv]);
+
+/* ===== Clase ===== */
+match([['cross out', 'tachar'], ['read out', 'leer en voz alta'], ['turn over', 'dar la vuelta (a la hoja)'], ['write down', 'apuntar, anotar'], ['look up', 'buscar (en el diccionario)']], [T.pv, T.clase]);
+cloze('If you make a mistake, just {{cross it out}}.', [T.pv, T.clase]);
+cloze('Can you {{read out}} your answer to the class?', [T.pv, T.clase]);
+cloze("Please don't {{turn over}} the exam paper until I tell you.", [T.pv, T.clase]);
+cloze('{{Write down}} the new words in your notebook.', [T.pv, T.clase]);
+order('Write down the new words in your notebook', 'Apunta las palabras nuevas en tu cuaderno', [T.pv, T.clase]);
+
+/* ===== Compras y dinero ===== */
+classic('advertisement for', 'anuncio de', 'I saw an advertisement for a new phone.', [T.compras]);
+cloze('I saw an {{advertisement}} for a new phone on TV.', [T.compras]);
+listen('advertisement', 'anuncio', [T.compras]);
+classic('can afford (to)', 'poder permitirse', "We can't afford to go on holiday.", [T.compras]);
+cloze("We can't {{afford to}} go on holiday this year.", [T.compras]);
+order("I can't afford to buy a new car", 'No me puedo permitir comprar un coche nuevo', [T.compras]);
+classic('bargain', 'ganga, chollo', 'These shoes were a real bargain.', [T.compras]);
+write('ganga, chollo', 'bargain', [T.compras]);
+cloze('These shoes were a real {{bargain}} — only €10!', [T.compras]);
+classic('demand to (do sth)', 'exigir (hacer algo)', 'He demanded to speak to the manager.', [T.compras]);
+cloze('The angry customer {{demanded to}} speak to the manager.', [T.compras]);
+classic('be worth a fortune', 'valer una fortuna', 'That painting is worth a fortune.', [T.compras, T.expr]);
+cloze('That old painting is {{worth}} a fortune.', [T.compras, T.expr]);
+classic('invest (money) in', 'invertir (dinero) en', 'She invested all her savings in property.', [T.compras]);
+cloze('She {{invested}} all her savings in property.', [T.compras]);
+classic('make a purchase', 'hacer / realizar una compra', 'You can make a purchase online.', [T.compras]);
+mc('Which verb goes with "purchase"? You ___ a purchase.', ['make', 'do', 'take', 'have'], 0, [T.compras, T.conf]);
+classic('receipt', 'recibo, ticket de compra (la «p» no se pronuncia)', 'Keep the receipt in case you need to return it.', [T.compras]);
+write('recibo, ticket de compra', 'receipt', [T.compras]);
+listen('receipt', 'recibo, ticket', [T.compras]);
+speak('receipt', 'recibo, ticket', [T.compras]);
+classic('inquiry / enquiry', 'consulta, petición de información; investigación', 'We received hundreds of inquiries.', [T.compras]);
+listen('inquiry', 'consulta', [T.compras]);
+classic('a sale on / be on sale', 'rebajas / estar de rebajas, a la venta', "There's a sale on at my favourite shop.", [T.compras]);
+cloze("There's a {{sale}} on at my favourite shop — everything is half price.", [T.compras]);
+
+/* ===== Clima ===== */
+match([['puddle', 'charco'], ['reservoir', 'embalse'], ['thunder', 'trueno'], ['lightning', 'relámpago, rayo'], ['drizzle', 'llovizna']], [T.clima]);
+write('charco', 'puddle', [T.clima]);
+write('embalse', 'reservoir', [T.clima, T.paisaje]);
+listen('reservoir', 'embalse', [T.clima, T.paisaje]);
+speak('reservoir', 'embalse', [T.clima]);
+write('trueno', 'thunder', [T.clima]);
+write('relámpago, rayo', 'lightning', [T.clima]);
+tf('«Lightning» y «lighting» significan lo mismo.', false, '«Lightning» = relámpago, rayo. «Lighting» = iluminación.', [T.clima, T.conf]);
+cloze('After the storm, many streets were {{flooded}}.', [T.clima]);
+classic('flooded', 'inundado', 'The village was flooded.', [T.clima]);
+cloze("It's {{pouring}} with rain — take an umbrella!", [T.clima]);
+classic('pouring / heavy rain', 'lluvia torrencial; llover a cántaros', "It's pouring (with rain).", [T.clima]);
+cloze("It's only {{drizzling}} — we don't need an umbrella.", [T.clima]);
+classic('drizzle', 'llovizna; lloviznar', "It's drizzling.", [T.clima]);
+classic('the odd shower', 'algún que otro chubasco', 'Mostly sunny with the odd shower.', [T.clima]);
+cloze('Sunny for most of the day, with the {{odd}} shower in the afternoon.', [T.clima]);
+classic('weather forecast', 'pronóstico del tiempo', 'Have you seen the weather forecast?', [T.clima]);
+cloze("According to the weather {{forecast}}, it'll be sunny tomorrow.", [T.clima]);
+
+/* ===== Paisaje y medio ambiente ===== */
+match([['plain', 'llanura'], ['field', 'campo, prado'], ['suburb', 'barrio residencial (a las afueras)'], ['rural area', 'zona rural'], ['urban area', 'zona urbana']], [T.paisaje]);
+mc('A large, flat area of land is called a ___.', ['plain', 'field', 'hill', 'valley'], 0, [T.paisaje]);
+write('llanura', 'plain', [T.paisaje]);
+classic('suburb', 'barrio residencial a las afueras', 'They live in a quiet suburb of London.', [T.paisaje]);
+classic('surrounding areas', 'alrededores, zonas de los alrededores', 'The city and the surrounding areas.', [T.paisaje]);
+cloze('The festival attracts visitors from the city and the {{surrounding}} areas.', [T.paisaje]);
+mc('People who live in the countryside live in a ___ area.', ['rural', 'urban', 'suburb', 'surrounding'], 0, [T.paisaje]);
+classic('industrial waste', 'residuos industriales', 'Industrial waste pollutes rivers.', [T.medio]);
+classic('rubbish', 'basura (en general)', 'Take the rubbish out, please.', [T.medio, T.conf]);
+classic('litter', 'basura tirada en la calle o en lugares públicos', 'There was litter everywhere after the concert.', [T.medio, T.conf]);
+mc('Please put your ___ in the bin, not on the beach.', ['litter', 'waste', 'reservoir', 'puddle'], 0, [T.medio, T.conf]);
+tf('«Litter» es la basura que la gente tira en la calle o en sitios públicos.', true, 'Exacto. «Rubbish» es la basura en general (la de casa, por ejemplo).', [T.medio, T.conf]);
+
+/* ===== Verbos irregulares de la lista ===== */
+forms('to take', 'take', 'took', 'taken');
+forms('to bring', 'bring', 'brought', 'brought');
+forms('to catch', 'catch', 'caught', 'caught');
+forms('to give', 'give', 'gave', 'given');
+forms('to set', 'set', 'set', 'set');
+forms('to see', 'see', 'saw', 'seen');
+forms('to eat', 'eat', 'ate', 'eaten');
+forms('to go', 'go', 'went', 'gone');
+forms('to make', 'make', 'made', 'made');
+forms('to write', 'write', 'wrote', 'written');
+
+/* ===== Añadidas el 19-11-2026 ===== */
+classic("it's getting on", 'se está haciendo tarde', "It's getting on — we should go home.", [T.pv, T.expr]);
+cloze("We'd better go home now — it's {{getting on}}.", [T.pv, T.expr]);
+mc('«It\'s getting on, I should go» — ¿qué significa aquí «getting on»?', ['hacerse tarde', 'llevarse bien', 'subirse (al bus)', 'avanzar en el trabajo'], 0, [T.pv, T.conf]);
+mc('«I get on really well with my boss» — ¿qué significa aquí «get on»?', ['llevarse bien', 'hacerse tarde', 'subirse', 'hacerse mayor'], 0, [T.pv, T.conf]);
+tf('«It\'s getting on» puede significar «se está haciendo tarde».', true, 'Sí. «Get on» también es «llevarse bien» (get on with sb) y «avanzar» (How are you getting on?).', [T.pv, T.conf]);
+order("It takes time to get the hang of it", 'Lleva tiempo pillarle el truco', [T.expr]);
+
+// Identificador estable de cada tarjeta para poder añadir solo las nuevas a un mazo ya instalado
+const crypto = require('crypto');
+cards.forEach(c => { c.lid = crypto.createHash('md5').update(c.type + JSON.stringify(c.d)).digest('hex').slice(0, 12); });
+const deck = { app: 'flashcards-deck', v: 1, name: 'Inglés B2', emoji: '🇬🇧', color: '#5e5ce6', lang: 'en-US', cards };
+fs.mkdirSync(out, { recursive: true });
+fs.writeFileSync(out + '/ingles-b2.json', JSON.stringify(deck, null, 1));
+fs.writeFileSync(out + '/index.json', JSON.stringify([{ file: 'ingles-b2.json', name: deck.name, emoji: deck.emoji, desc: 'Phrasal verbs, viajes, cocina, clima, compras…', count: cards.length }], null, 1));
+const byType = cards.reduce((a, c) => (a[c.type] = (a[c.type] || 0) + 1, a), {});
+console.log(cards.length, JSON.stringify(byType));
+// comprobaciones
+for (const c of cards) {
+  if (c.type === 'cloze' && (c.d.text.match(/\{\{/g) || []).length !== 1) console.log('CLOZE!', c.d.text);
+  if (c.type === 'mc' && !(c.d.a >= 0 && c.d.a < c.d.opts.length)) console.log('MC!', c.d.q);
+}
