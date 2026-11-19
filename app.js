@@ -525,7 +525,7 @@ function render() {
   const el = $('#view');
   el.innerHTML = v.html();
   el.scrollTop = 0;
-  const tabFor = { home: 'home', deck: 'home', settings: 'home', examSetup: 'home', examResult: 'home', stats: 'stats', editor: 'create', study: 'today', summary: 'today' };
+  const tabFor = { home: 'home', deck: 'home', settings: 'home', library: 'home', examSetup: 'home', examResult: 'home', stats: 'stats', editor: 'create', study: 'today', summary: 'today' };
   $$('#tabbar .tab').forEach(t => t.classList.toggle('on', t.dataset.v === tabFor[S.view]));
   $('#tabbar').hidden = ['study', 'exam', 'editor', 'deckEdit'].includes(S.view);
   v.after?.();
@@ -550,16 +550,37 @@ function deckGrid(q) {
 const VIEWS = {
   home: {
     html() {
-      const head = `<div class="largeTitle">Mis mazos <span class="hbtns"><button class="iconbtn gray" data-act="go" data-v="settings" aria-label="Ajustes">⚙︎</button><button class="iconbtn" data-act="newDeck" aria-label="Nuevo mazo">+</button></span></div>`;
+      const head = `<div class="largeTitle">Mis mazos <span class="hbtns"><button class="iconbtn gray" data-act="go" data-v="library" aria-label="Biblioteca de mazos">📚</button><button class="iconbtn gray" data-act="go" data-v="settings" aria-label="Ajustes">⚙︎</button><button class="iconbtn" data-act="newDeck" aria-label="Nuevo mazo">+</button></span></div>`;
       if (!db.decks.length) return head + `<div class="emptyState"><div class="big">🗂️</div><h2>Aún no tienes mazos</h2>
-        <p>Crea tu primer mazo o carga uno de ejemplo para probar todos los tipos de tarjeta.</p>
-        <button class="primary" data-act="newDeck">Crear mazo</button><button class="btn2" data-act="loadSample">Cargar mazo de ejemplo</button></div>`;
+        <p>Crea tu primer mazo, añade uno listo de la biblioteca o carga uno de ejemplo para probar todos los tipos de tarjeta.</p>
+        <button class="primary" data-act="newDeck">Crear mazo</button><button class="btn2" data-act="go" data-v="library">📚 Biblioteca de mazos</button><button class="btn2" data-act="loadSample">Cargar mazo de ejemplo</button></div>`;
       const di = dueInfo(null), st = streak();
       return head + `<div class="search">🔍 <input data-inp="homeSearch" placeholder="Buscar mazos" ${INP}></div>
         <div class="streak"><div><small>🔥 ${st ? `Racha de ${plural(st, 'día')}` : 'Empieza tu racha hoy'}</small><b>${plural(di.total, 'tarjeta')}</b>
         <small>${di.total ? `pendientes hoy · ~${Math.max(1, Math.round(di.total * 0.3))} min` : '¡Todo al día! 🎉'}</small></div>
         ${di.total ? `<button class="go" data-act="studyAll">Estudiar</button>` : ''}</div>
         <div class="sectionH">Mazos</div><div class="decks" id="deckGrid">${deckGrid('')}</div>`;
+    },
+  },
+
+  library: {
+    html: () => `<div class="navrow"><button class="back" data-act="go" data-v="home">‹ Mazos</button></div>
+      <div class="largeTitle">Biblioteca</div>
+      <p class="info">Mazos listos para estudiar. Se añaden a los tuyos sin borrar nada.</p>
+      <div id="libList"><div class="list"><div class="empty">Cargando…</div></div></div>`,
+    async after() {
+      try {
+        const list = await fetch('decks/index.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+        if (S.view !== 'library') return;
+        $('#libList').innerHTML = `<div class="list">${list.map(x => {
+          const have = db.decks.some(d => d.name === x.name);
+          return `<div class="crow" data-act="addLib" data-file="${esc(x.file)}"><span class="tic" style="font-size:28px;width:40px">${esc(x.emoji)}</span>
+            <div class="w"><b>${esc(x.name)}</b><span>${plural(x.count, 'tarjeta')} · ${esc(x.desc)}</span></div>
+            <span class="add" style="padding:0;white-space:nowrap">${have ? '✓ Añadido' : 'Añadir'}</span></div>`;
+        }).join('')}</div>`;
+      } catch (_) {
+        if (S.view === 'library') $('#libList').innerHTML = `<div class="list"><div class="empty">No se pudo cargar la biblioteca. Comprueba tu conexión a internet.</div></div>`;
+      }
     },
   },
 
@@ -1073,6 +1094,23 @@ const ACT = {
   newDeck: () => openDeckEditor(),
   editDeck: () => openDeckEditor(S.deckId),
   loadSample,
+  async addLib(el) {
+    if (el.dataset.busy) return;
+    el.dataset.busy = '1';
+    try {
+      const pack = await fetch('decks/' + el.dataset.file, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+      const existing = db.decks.find(d => d.name === pack.name);
+      if (existing && !confirm(`Ya tienes un mazo llamado «${pack.name}». ¿Añadir otra copia?\n\n(Tu mazo actual y tu progreso no se tocan.)`)) return go('deck', { deckId: existing.id });
+      const dk = { id: uid(), name: pack.name, emoji: pack.emoji || '📚', color: pack.color || COLORS[0], lang: pack.lang || 'en-US', created: now() };
+      db.decks.push(dk);
+      pack.cards.forEach(c => { if (TYPE[c.type]) db.cards.push(newCard(dk.id, c.type, c.d, c.tags || [])); });
+      await save();
+      S.filters = { st: 'all', tags: new Set(), q: '' };
+      toast(`Mazo añadido: ${plural(pack.cards.length, 'tarjeta')} ✓`);
+      go('deck', { deckId: dk.id });
+    } catch (_) { toast('No se pudo descargar el mazo. Comprueba tu conexión.'); }
+    finally { delete el.dataset.busy; }
+  },
   pickEmoji: el => { S.deckDraft.emoji = el.dataset.v; $('#deckEmoji').value = el.dataset.v; $$('.emojis button').forEach(b => b.classList.toggle('on', b === el)); },
   pickColor: el => { S.deckDraft.color = el.dataset.v; $$('.colors button').forEach(b => b.classList.toggle('on', b === el)); },
   cancelDeck: () => S.deckDraft.id ? go('deck') : go(db.decks.length ? 'home' : 'home'),

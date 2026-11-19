@@ -1,0 +1,3098 @@
+{
+ "app": "flashcards-deck",
+ "v": 1,
+ "name": "Inglés B2",
+ "emoji": "🇬🇧",
+ "color": "#5e5ce6",
+ "lang": "en-US",
+ "cards": [
+  {
+   "type": "classic",
+   "d": {
+    "front": "carry on",
+    "back": "continuar, seguir",
+    "example": "Sorry for interrupting — please carry on."
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Sorry for interrupting — please {{carry on}} with your story.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I don't feel like cooking tonight. Let's {{eat out}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "eat out",
+    "back": "comer / cenar fuera",
+    "example": "We eat out every Friday."
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "give up",
+    "back": "rendirse; dejar (un hábito)",
+    "example": "He gave up smoking last year."
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "He {{gave up}} smoking last year.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The children started singing and everyone {{joined in}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "We're going for a coffee. Why don't you {{join us}}?",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "join in / join us",
+    "back": "participar, unirse (a una actividad) / acompañarnos",
+    "example": "Why don’t you join us for dinner?"
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "send off (sent off)",
+    "back": "expulsar (a un jugador); enviar (por correo)",
+    "example": "The player was sent off for a bad foul."
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The player was {{sent off}} after a second yellow card.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "take up",
+    "back": "empezar (un hobby); ocupar (tiempo o espacio)",
+    "example": "I've decided to take up yoga."
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I've decided to {{take up}} yoga this year.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "stay in a hotel",
+    "back": "alojarse en un hotel",
+    "example": "We're staying in a small hotel near the beach."
+   },
+   "tags": [
+    "viajes"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "We're {{staying}} in a small hotel near the beach.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "viajes"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "After ten hours on the road, we finally {{reached}} our destination.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "viajes"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "reach your destination",
+    "back": "llegar a tu destino",
+    "example": "We reached our destination at midnight."
+   },
+   "tags": [
+    "viajes"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "tourist season",
+    "back": "temporada turística",
+    "example": "Prices go up during the tourist season."
+   },
+   "tags": [
+    "viajes"
+   ]
+  },
+  {
+   "type": "tf",
+   "d": {
+    "q": "«Tourist season» es la época del año con menos turistas.",
+    "a": false,
+    "expl": "Es la temporada turística, cuando hay MÁS turistas (temporada alta)."
+   },
+   "tags": [
+    "viajes"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "hacer turismo",
+    "fo": "go sightseeing",
+    "dir": "both",
+    "alts": "sightseeing",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "viajes"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "We spent the whole day {{sightseeing}} in Rome.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "viajes"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "take to (sb / sth / -ing)",
+    "back": "coger cariño a; aficionarse a; empezar a hacer algo como costumbre",
+    "example": "I've taken to going for a walk every morning."
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I have {{taken to}} going for a walk every morning.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The kids {{took to}} their new teacher immediately.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "bring back",
+    "back": "traer (de vuelta); devolver; hacer recordar",
+    "example": "This song brings back memories."
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Can you {{bring back}} some souvenirs from Paris?",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "fare",
+    "back": "precio del billete, tarifa (de transporte)",
+    "example": "The bus fare to the airport is €3."
+   },
+   "tags": [
+    "viajes",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "fee",
+    "back": "cuota, tasa, honorarios (por un servicio)",
+    "example": "The museum charges an entrance fee of €10."
+   },
+   "tags": [
+    "viajes",
+    "confusiones",
+    "compras"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "The train ___ has gone up again.",
+    "opts": [
+     "fare",
+     "fee",
+     "fair",
+     "fine"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "viajes",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "The university charges a ___ for late registration.",
+    "opts": [
+     "fee",
+     "fare",
+     "tip",
+     "fair"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "confusiones",
+    "compras"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "see sb off",
+    "back": "despedir a alguien (en la estación, el aeropuerto…)",
+    "example": "We went to the airport to see her off."
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "All the family came to the station to {{see him off}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "make for",
+    "back": "dirigirse a / hacia",
+    "example": "When it started raining, we made for the nearest café."
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "When it started to rain, we {{made for}} the nearest café.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "pull in",
+    "back": "parar, detenerse (un vehículo); entrar (un tren) en la estación",
+    "example": "The train pulled in on time."
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "pull over",
+    "back": "apartarse a un lado y parar (con el coche)",
+    "example": "The police told me to pull over."
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The police officer signalled to me to {{pull over}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The train {{pulled in}} to the station exactly on time.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "drop sb off",
+    "back": "dejar a alguien (en coche) en un sitio",
+    "example": "I'll drop you off at the station."
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I'll {{drop you off}} at the station on my way to work.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "have gone away",
+    "back": "haberse ido (fuera / de viaje) y no haber vuelto todavía",
+    "example": "They've gone away for the weekend."
+   },
+   "tags": [
+    "viajes"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "My parents ___ to Italy. They're back next Sunday.",
+    "opts": [
+     "have gone",
+     "have been",
+     "went away",
+     "are going"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "viajes",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "tf",
+   "d": {
+    "q": "«She has gone away» significa que ya ha vuelto de su viaje.",
+    "a": false,
+    "expl": "«Has gone» = se ha ido y sigue fuera. «Has been» = ha ido y ya ha vuelto."
+   },
+   "tags": [
+    "viajes",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "catch up with",
+    "back": "alcanzar a alguien; ponerse al día con",
+    "example": "Go ahead, I'll catch up with you later."
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Go on ahead — I'll {{catch up with}} you in a minute.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "get back",
+    "back": "volver, regresar; recuperar",
+    "example": "What time did you get back last night?"
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "What time did you {{get back}} from your trip?",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "set off",
+    "back": "salir, ponerse en camino (de viaje)",
+    "example": "We set off at 6 a.m."
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "We {{set off}} early in the morning to avoid the traffic.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "order",
+   "d": {
+    "text": "We set off early to avoid the traffic",
+    "trans": "Salimos temprano para evitar el tráfico",
+    "traps": false
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "turn around",
+    "back": "dar la vuelta, girarse",
+    "example": "We took the wrong road and had to turn around."
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "We took the wrong road and had to {{turn around}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "viajes"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "be up to my eyes (in sth)",
+    "back": "estar hasta arriba (de algo), muy ocupado/a",
+    "example": "I'm up to my eyes in work this week."
+   },
+   "tags": [
+    "expresiones"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I can't go out tonight — I'm {{up to my eyes}} in work.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "in advance",
+    "back": "con antelación, por adelantado",
+    "example": "Book your tickets in advance."
+   },
+   "tags": [
+    "expresiones",
+    "viajes"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "You should book your tickets {{in advance}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones",
+    "viajes"
+   ]
+  },
+  {
+   "type": "order",
+   "d": {
+    "text": "Don't forget to book your tickets in advance",
+    "trans": "No olvides reservar las entradas con antelación",
+    "traps": false
+   },
+   "tags": [
+    "expresiones",
+    "viajes"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "keen on + sth / -ing",
+    "back": "aficionado/a a, entusiasta de",
+    "example": "I'm very keen on photography."
+   },
+   "tags": [
+    "expresiones",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "keen to + infinitivo",
+    "back": "con muchas ganas de hacer algo",
+    "example": "She's keen to learn Japanese."
+   },
+   "tags": [
+    "expresiones",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "I'm really keen ___ photography.",
+    "opts": [
+     "on",
+     "to",
+     "in",
+     "for"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "expresiones",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "She's very keen ___ learn Japanese.",
+    "opts": [
+     "to",
+     "on",
+     "in",
+     "at"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "expresiones",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "lend",
+    "back": "prestar (dejar algo a alguien)",
+    "example": "Can you lend me your pen?"
+   },
+   "tags": [
+    "confusiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "borrow",
+    "back": "pedir / tomar prestado",
+    "example": "Can I borrow your pen?"
+   },
+   "tags": [
+    "confusiones"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Could you ___ me some money until Friday?",
+    "opts": [
+     "lend",
+     "borrow",
+     "lent",
+     "borrowed"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "confusiones"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Can I ___ your umbrella? It’s raining.",
+    "opts": [
+     "borrow",
+     "lend",
+     "lent",
+     "owe"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "confusiones"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to lend",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "lend"
+     ],
+     [
+      "Pasado",
+      "lent"
+     ],
+     [
+      "Participio",
+      "lent"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "above all",
+    "back": "sobre todo, ante todo",
+    "example": "Above all, enjoy yourself!"
+   },
+   "tags": [
+    "expresiones"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "{{Above all}}, remember to enjoy yourself.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "handy",
+    "back": "práctico, útil; a mano",
+    "example": "Keep a torch handy in case of a power cut."
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "práctico, útil",
+    "fo": "handy",
+    "dir": "both",
+    "alts": "useful",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Always keep a torch {{handy}} in case there is a power cut.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "broaden",
+    "back": "ampliar, ensanchar",
+    "example": "Travelling broadens the mind."
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Travelling {{broadens}} the mind.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "entrance",
+    "back": "entrada (puerta, lugar por donde se entra)",
+    "example": "Let's meet at the main entrance."
+   },
+   "tags": [
+    "confusiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "entry",
+    "back": "entrada (acceso, permiso para entrar); inscripción",
+    "example": "No entry!"
+   },
+   "tags": [
+    "confusiones"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Let's meet at the main ___ of the museum.",
+    "opts": [
+     "entrance",
+     "entry",
+     "entering",
+     "enter"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "confusiones"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "The sign on the door said \"No ___\".",
+    "opts": [
+     "entry",
+     "entrance",
+     "enter",
+     "entering"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "confusiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "differ from",
+    "back": "diferenciarse de, ser distinto de",
+    "example": "British English differs from American English."
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "British English {{differs from}} American English in many ways.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "rip",
+    "back": "rasgar, romper (tela, papel)",
+    "example": "I ripped my jeans on a nail."
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I {{ripped}} my jeans on a nail.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Let's take a ten-minute {{break}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to break",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "break"
+     ],
+     [
+      "Pasado",
+      "broke"
+     ],
+     [
+      "Participio",
+      "broken"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "come up",
+    "back": "surgir, salir (un tema, un problema)",
+    "example": "Something has come up."
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Something important has {{come up}}, so I can't make it tonight.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to come",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "come"
+     ],
+     [
+      "Pasado",
+      "came"
+     ],
+     [
+      "Participio",
+      "come"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "stick to",
+    "back": "ceñirse a, mantener (un plan, una dieta…)",
+    "example": "Stick to the plan!"
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "If you {{stick to}} the plan, everything will be fine.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to stick",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "stick"
+     ],
+     [
+      "Pasado",
+      "stuck"
+     ],
+     [
+      "Participio",
+      "stuck"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "turn out",
+    "back": "resultar",
+    "example": "The film turned out to be great."
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The film {{turned out}} to be much better than I expected.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "get the hang of it",
+    "back": "pillarle el truco (a algo)",
+    "example": "It's hard at first, but you'll get the hang of it."
+   },
+   "tags": [
+    "expresiones"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Driving is hard at first, but you'll soon {{get the hang of}} it.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "amusing",
+    "back": "divertido, gracioso",
+    "example": "He told an amusing story."
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "tf",
+   "d": {
+    "q": "«Amusing» significa «asombroso».",
+    "a": false,
+    "expl": "«Amusing» = divertido, gracioso. «Asombroso» = amazing."
+   },
+   "tags": [
+    "vocabulario",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "niece",
+    "back": "sobrina (nephew = sobrino)",
+    "example": "My niece is five years old."
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "sobrina",
+    "fo": "niece",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "listen",
+   "d": {
+    "text": "niece",
+    "trans": "sobrina",
+    "rate": "0.85"
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "match",
+   "d": {
+    "pairs": [
+     [
+      "chop",
+      "picar, trocear"
+     ],
+     [
+      "slice",
+      "cortar en rodajas"
+     ],
+     [
+      "grate",
+      "rallar"
+     ],
+     [
+      "bake",
+      "hornear"
+     ],
+     [
+      "grill",
+      "asar a la parrilla"
+     ]
+    ]
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "match",
+   "d": {
+    "pairs": [
+     [
+      "fry",
+      "freír"
+     ],
+     [
+      "roast",
+      "asar (al horno)"
+     ],
+     [
+      "mix",
+      "mezclar"
+     ],
+     [
+      "stir",
+      "remover"
+     ],
+     [
+      "whisk",
+      "batir"
+     ]
+    ]
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "rallar",
+    "fo": "grate",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "remover",
+    "fo": "stir",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "batir",
+    "fo": "whisk",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "cortar en rodajas / lonchas",
+    "fo": "slice",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "{{Chop}} the onions into small pieces.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "{{Grate}} some cheese over the pasta.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Keep {{stirring}} the sauce so it doesn't burn.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "{{Whisk}} the eggs and sugar together until light and fluffy.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I'm {{baking}} a chocolate cake for her birthday.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "We're having {{roast}} chicken with potatoes for Sunday lunch.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "match",
+   "d": {
+    "pairs": [
+     [
+      "cooker",
+      "cocina (el aparato)"
+     ],
+     [
+      "hob",
+      "placa, fogones"
+     ],
+     [
+      "hood",
+      "campana extractora"
+     ],
+     [
+      "saucer",
+      "platillo (de la taza)"
+     ],
+     [
+      "oven",
+      "horno"
+     ]
+    ]
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "tf",
+   "d": {
+    "q": "A «cooker» is a person who cooks.",
+    "a": false,
+    "expl": "«Cooker» = la cocina (el aparato). La persona que cocina es «cook»."
+   },
+   "tags": [
+    "cocina",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "My dad is a fantastic ___ — his paella is amazing.",
+    "opts": [
+     "cook",
+     "cooker",
+     "cooking",
+     "chef cooker"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "cocina",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "platillo",
+    "fo": "saucer",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "campana extractora",
+    "fo": "hood",
+    "dir": "both",
+    "alts": "cooker hood, extractor hood",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "frozen food",
+    "back": "comida congelada",
+    "example": "We always keep some frozen food in the freezer."
+   },
+   "tags": [
+    "cocina",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "freezing",
+    "back": "helado, muy frío",
+    "example": "The water is freezing!"
+   },
+   "tags": [
+    "cocina",
+    "confusiones",
+    "clima"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Don't swim there — the water is ___!",
+    "opts": [
+     "freezing",
+     "frozen",
+     "freeze",
+     "froze"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "confusiones",
+    "clima"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "The supermarket has a big section of ___ food.",
+    "opts": [
+     "frozen",
+     "freezing",
+     "freeze",
+     "froze"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "confusiones",
+    "cocina"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to freeze",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "freeze"
+     ],
+     [
+      "Pasado",
+      "froze"
+     ],
+     [
+      "Participio",
+      "frozen"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "soft drink",
+    "back": "refresco (sin alcohol)",
+    "example": "Would you like a soft drink?"
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "fizzy drink / soda",
+    "back": "bebida con gas, refresco con gas",
+    "example": "Fizzy drinks are full of sugar."
+   },
+   "tags": [
+    "cocina"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "drop in (on sb)",
+    "back": "pasarse a ver a alguien (sin avisar)",
+    "example": "I'll drop in on my grandma later."
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I'll {{drop in on}} my grandma on the way home.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "get on (with sb)",
+    "back": "llevarse bien (con alguien); ir, avanzar",
+    "example": "I get on really well with my sister."
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "How are you {{getting on}} with your new flatmate?",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "go off",
+    "back": "estropearse (comida); dejar de gustar; sonar (una alarma)",
+    "example": "The milk has gone off."
+   },
+   "tags": [
+    "phrasal verbs",
+    "cocina"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Don't drink that milk — it's {{gone off}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "cocina"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "come round",
+    "back": "venir a casa (de visita); volver en sí",
+    "example": "Come round for dinner on Saturday!"
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Why don't you {{come round}} for dinner on Saturday?",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "leave out",
+    "back": "omitir, dejar fuera",
+    "example": "You've left out a word."
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "You've {{left out}} a word in this sentence.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to leave",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "leave"
+     ],
+     [
+      "Pasado",
+      "left"
+     ],
+     [
+      "Participio",
+      "left"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "run into sb",
+    "back": "encontrarse con alguien (por casualidad)",
+    "example": "I ran into an old friend yesterday."
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I {{ran into}} an old school friend at the supermarket.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to run",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "run"
+     ],
+     [
+      "Pasado",
+      "ran"
+     ],
+     [
+      "Participio",
+      "run"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "put sb off / turn sb off",
+    "back": "quitarle las ganas a alguien, desanimar, dar asco",
+    "example": "The smell put me off my food."
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The smell of the fish {{put me off}} my dinner.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "try out",
+    "back": "probar (algo nuevo)",
+    "example": "Let's try out the new restaurant."
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I want to {{try out}} the new Italian restaurant.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "turn up (for sth)",
+    "back": "aparecer, presentarse (a algo)",
+    "example": "Only five people turned up for the meeting."
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Only five people {{turned up}} for the meeting.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "vida social"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "loads (of)",
+    "back": "un montón (de), montones",
+    "example": "We've got loads of time."
+   },
+   "tags": [
+    "expresiones"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Relax, we've got {{loads}} of time.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "wise",
+    "back": "sabio, sensato",
+    "example": "It's wise to save some money."
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "sensato, sabio",
+    "fo": "wise",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "wonder",
+    "back": "preguntarse; maravilla",
+    "example": "I wonder where she is."
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I {{wonder}} why he never called me back.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "vocabulario"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "look up to sb",
+    "back": "admirar a alguien",
+    "example": "I've always looked up to my sister."
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I've always {{looked up to}} my older sister.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ]
+  },
+  {
+   "type": "match",
+   "d": {
+    "pairs": [
+     [
+      "cross out",
+      "tachar"
+     ],
+     [
+      "read out",
+      "leer en voz alta"
+     ],
+     [
+      "turn over",
+      "dar la vuelta (a la hoja)"
+     ],
+     [
+      "write down",
+      "apuntar, anotar"
+     ],
+     [
+      "look up",
+      "buscar (en el diccionario)"
+     ]
+    ]
+   },
+   "tags": [
+    "phrasal verbs",
+    "clase"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "If you make a mistake, just {{cross it out}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "clase"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Can you {{read out}} your answer to the class?",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "clase"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Please don't {{turn over}} the exam paper until I tell you.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "clase"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "{{Write down}} the new words in your notebook.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "clase"
+   ]
+  },
+  {
+   "type": "order",
+   "d": {
+    "text": "Write down the new words in your notebook",
+    "trans": "Apunta las palabras nuevas en tu cuaderno",
+    "traps": false
+   },
+   "tags": [
+    "phrasal verbs",
+    "clase"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "advertisement for",
+    "back": "anuncio de",
+    "example": "I saw an advertisement for a new phone."
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I saw an {{advertisement}} for a new phone on TV.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "listen",
+   "d": {
+    "text": "advertisement",
+    "trans": "anuncio",
+    "rate": "0.85"
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "can afford (to)",
+    "back": "poder permitirse",
+    "example": "We can't afford to go on holiday."
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "We can't {{afford to}} go on holiday this year.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "order",
+   "d": {
+    "text": "I can't afford to buy a new car",
+    "trans": "No me puedo permitir comprar un coche nuevo",
+    "traps": false
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "bargain",
+    "back": "ganga, chollo",
+    "example": "These shoes were a real bargain."
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "ganga, chollo",
+    "fo": "bargain",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "These shoes were a real {{bargain}} — only €10!",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "demand to (do sth)",
+    "back": "exigir (hacer algo)",
+    "example": "He demanded to speak to the manager."
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The angry customer {{demanded to}} speak to the manager.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "be worth a fortune",
+    "back": "valer una fortuna",
+    "example": "That painting is worth a fortune."
+   },
+   "tags": [
+    "compras",
+    "expresiones"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "That old painting is {{worth}} a fortune.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "compras",
+    "expresiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "invest (money) in",
+    "back": "invertir (dinero) en",
+    "example": "She invested all her savings in property."
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "She {{invested}} all her savings in property.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "make a purchase",
+    "back": "hacer / realizar una compra",
+    "example": "You can make a purchase online."
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Which verb goes with \"purchase\"? You ___ a purchase.",
+    "opts": [
+     "make",
+     "do",
+     "take",
+     "have"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "compras",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "receipt",
+    "back": "recibo, ticket de compra (la «p» no se pronuncia)",
+    "example": "Keep the receipt in case you need to return it."
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "recibo, ticket de compra",
+    "fo": "receipt",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "listen",
+   "d": {
+    "text": "receipt",
+    "trans": "recibo, ticket",
+    "rate": "0.85"
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "speak",
+   "d": {
+    "text": "receipt",
+    "trans": "recibo, ticket"
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "inquiry / enquiry",
+    "back": "consulta, petición de información; investigación",
+    "example": "We received hundreds of inquiries."
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "listen",
+   "d": {
+    "text": "inquiry",
+    "trans": "consulta",
+    "rate": "0.85"
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "a sale on / be on sale",
+    "back": "rebajas / estar de rebajas, a la venta",
+    "example": "There's a sale on at my favourite shop."
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "There's a {{sale}} on at my favourite shop — everything is half price.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "compras"
+   ]
+  },
+  {
+   "type": "match",
+   "d": {
+    "pairs": [
+     [
+      "puddle",
+      "charco"
+     ],
+     [
+      "reservoir",
+      "embalse"
+     ],
+     [
+      "thunder",
+      "trueno"
+     ],
+     [
+      "lightning",
+      "relámpago, rayo"
+     ],
+     [
+      "drizzle",
+      "llovizna"
+     ]
+    ]
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "charco",
+    "fo": "puddle",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "embalse",
+    "fo": "reservoir",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "clima",
+    "paisaje"
+   ]
+  },
+  {
+   "type": "listen",
+   "d": {
+    "text": "reservoir",
+    "trans": "embalse",
+    "rate": "0.85"
+   },
+   "tags": [
+    "clima",
+    "paisaje"
+   ]
+  },
+  {
+   "type": "speak",
+   "d": {
+    "text": "reservoir",
+    "trans": "embalse"
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "trueno",
+    "fo": "thunder",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "relámpago, rayo",
+    "fo": "lightning",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "tf",
+   "d": {
+    "q": "«Lightning» y «lighting» significan lo mismo.",
+    "a": false,
+    "expl": "«Lightning» = relámpago, rayo. «Lighting» = iluminación."
+   },
+   "tags": [
+    "clima",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "After the storm, many streets were {{flooded}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "flooded",
+    "back": "inundado",
+    "example": "The village was flooded."
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "It's {{pouring}} with rain — take an umbrella!",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "pouring / heavy rain",
+    "back": "lluvia torrencial; llover a cántaros",
+    "example": "It's pouring (with rain)."
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "It's only {{drizzling}} — we don't need an umbrella.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "drizzle",
+    "back": "llovizna; lloviznar",
+    "example": "It's drizzling."
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "the odd shower",
+    "back": "algún que otro chubasco",
+    "example": "Mostly sunny with the odd shower."
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Sunny for most of the day, with the {{odd}} shower in the afternoon.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "weather forecast",
+    "back": "pronóstico del tiempo",
+    "example": "Have you seen the weather forecast?"
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "According to the weather {{forecast}}, it'll be sunny tomorrow.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "type": "match",
+   "d": {
+    "pairs": [
+     [
+      "plain",
+      "llanura"
+     ],
+     [
+      "field",
+      "campo, prado"
+     ],
+     [
+      "suburb",
+      "barrio residencial (a las afueras)"
+     ],
+     [
+      "rural area",
+      "zona rural"
+     ],
+     [
+      "urban area",
+      "zona urbana"
+     ]
+    ]
+   },
+   "tags": [
+    "paisaje"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "A large, flat area of land is called a ___.",
+    "opts": [
+     "plain",
+     "field",
+     "hill",
+     "valley"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "paisaje"
+   ]
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "llanura",
+    "fo": "plain",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "paisaje"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "suburb",
+    "back": "barrio residencial a las afueras",
+    "example": "They live in a quiet suburb of London."
+   },
+   "tags": [
+    "paisaje"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "surrounding areas",
+    "back": "alrededores, zonas de los alrededores",
+    "example": "The city and the surrounding areas."
+   },
+   "tags": [
+    "paisaje"
+   ]
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The festival attracts visitors from the city and the {{surrounding}} areas.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "paisaje"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "People who live in the countryside live in a ___ area.",
+    "opts": [
+     "rural",
+     "urban",
+     "suburb",
+     "surrounding"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "paisaje"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "industrial waste",
+    "back": "residuos industriales",
+    "example": "Industrial waste pollutes rivers."
+   },
+   "tags": [
+    "medio ambiente"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "rubbish",
+    "back": "basura (en general)",
+    "example": "Take the rubbish out, please."
+   },
+   "tags": [
+    "medio ambiente",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "litter",
+    "back": "basura tirada en la calle o en lugares públicos",
+    "example": "There was litter everywhere after the concert."
+   },
+   "tags": [
+    "medio ambiente",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Please put your ___ in the bin, not on the beach.",
+    "opts": [
+     "litter",
+     "waste",
+     "reservoir",
+     "puddle"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "medio ambiente",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "tf",
+   "d": {
+    "q": "«Litter» es la basura que la gente tira en la calle o en sitios públicos.",
+    "a": true,
+    "expl": "Exacto. «Rubbish» es la basura en general (la de casa, por ejemplo)."
+   },
+   "tags": [
+    "medio ambiente",
+    "confusiones"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to take",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "take"
+     ],
+     [
+      "Pasado",
+      "took"
+     ],
+     [
+      "Participio",
+      "taken"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to bring",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "bring"
+     ],
+     [
+      "Pasado",
+      "brought"
+     ],
+     [
+      "Participio",
+      "brought"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to catch",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "catch"
+     ],
+     [
+      "Pasado",
+      "caught"
+     ],
+     [
+      "Participio",
+      "caught"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to give",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "give"
+     ],
+     [
+      "Pasado",
+      "gave"
+     ],
+     [
+      "Participio",
+      "given"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to set",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "set"
+     ],
+     [
+      "Pasado",
+      "set"
+     ],
+     [
+      "Participio",
+      "set"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to see",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "see"
+     ],
+     [
+      "Pasado",
+      "saw"
+     ],
+     [
+      "Participio",
+      "seen"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to eat",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "eat"
+     ],
+     [
+      "Pasado",
+      "ate"
+     ],
+     [
+      "Participio",
+      "eaten"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to go",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "go"
+     ],
+     [
+      "Pasado",
+      "went"
+     ],
+     [
+      "Participio",
+      "gone"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to make",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "make"
+     ],
+     [
+      "Pasado",
+      "made"
+     ],
+     [
+      "Participio",
+      "made"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to write",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "write"
+     ],
+     [
+      "Pasado",
+      "wrote"
+     ],
+     [
+      "Participio",
+      "written"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ]
+  }
+ ]
+}
