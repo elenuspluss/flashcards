@@ -3404,6 +3404,229 @@
     "expresiones"
    ],
    "lid": "8919fc7bb395"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "{{Grill}} the fish for five minutes on each side.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ],
+   "lid": "c23286a63515"
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "asar a la parrilla",
+    "fo": "grill",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ],
+   "lid": "21820933029e"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "{{Fry}} the onions in a little olive oil.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ],
+   "lid": "666a25c0358b"
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "freír",
+    "fo": "fry",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ],
+   "lid": "2ff2a23f8fe5"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "{{Mix}} the flour and the sugar in a large bowl.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ],
+   "lid": "6d0f4f79e569"
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "mezclar",
+    "fo": "mix",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ],
+   "lid": "2760c53d54a3"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "hob",
+    "back": "placa, fogones (de la cocina)",
+    "example": "Put the pan on the hob."
+   },
+   "tags": [
+    "cocina"
+   ],
+   "lid": "7fae35163afd"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Put the pan on the {{hob}} and heat the oil.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ],
+   "lid": "39d70e23fad4"
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "placa, fogones",
+    "fo": "hob",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ],
+   "lid": "2c32470cb2b4"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Would you like a {{soft drink}}? We've got cola and lemonade.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ],
+   "lid": "a78edd9b1e27"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Which of these is a soft drink?",
+    "opts": [
+     "lemonade",
+     "beer",
+     "wine",
+     "whisky"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "cocina"
+   ],
+   "lid": "28134393ee84"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I don't like {{fizzy}} drinks — they're too sweet and full of gas.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ],
+   "lid": "9dd9d389823e"
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "con gas (bebida)",
+    "fo": "fizzy",
+    "dir": "both",
+    "alts": "sparkling",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "cocina"
+   ],
+   "lid": "629593ea2aa1"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The factory was fined for dumping industrial {{waste}} into the river.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "medio ambiente"
+   ],
+   "lid": "1f7c5b8c319c"
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "residuos industriales",
+    "fo": "industrial waste",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "medio ambiente"
+   ],
+   "lid": "c62ba4df301f"
   }
  ]
 }

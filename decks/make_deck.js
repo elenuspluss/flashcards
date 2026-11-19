@@ -262,6 +262,23 @@ mc('«I get on really well with my boss» — ¿qué significa aquí «get on»?
 tf('«It\'s getting on» puede significar «se está haciendo tarde».', true, 'Sí. «Get on» también es «llevarse bien» (get on with sb) y «avanzar» (How are you getting on?).', [T.pv, T.conf]);
 order("It takes time to get the hang of it", 'Lleva tiempo pillarle el truco', [T.expr]);
 
+/* ===== Refuerzo (19-11-2026): palabras que solo salían en una tarjeta ===== */
+cloze('{{Grill}} the fish for five minutes on each side.', [T.cocina]);
+write('asar a la parrilla', 'grill', [T.cocina]);
+cloze('{{Fry}} the onions in a little olive oil.', [T.cocina]);
+write('freír', 'fry', [T.cocina]);
+cloze('{{Mix}} the flour and the sugar in a large bowl.', [T.cocina]);
+write('mezclar', 'mix', [T.cocina]);
+classic('hob', 'placa, fogones (de la cocina)', 'Put the pan on the hob.', [T.cocina]);
+cloze('Put the pan on the {{hob}} and heat the oil.', [T.cocina]);
+write('placa, fogones', 'hob', [T.cocina]);
+cloze("Would you like a {{soft drink}}? We've got cola and lemonade.", [T.cocina]);
+mc('Which of these is a soft drink?', ['lemonade', 'beer', 'wine', 'whisky'], 0, [T.cocina]);
+cloze("I don't like {{fizzy}} drinks — they're too sweet and full of gas.", [T.cocina]);
+write('con gas (bebida)', 'fizzy', [T.cocina], 'sparkling');
+cloze('The factory was fined for dumping industrial {{waste}} into the river.', [T.medio]);
+write('residuos industriales', 'industrial waste', [T.medio]);
+
 // Identificador estable de cada tarjeta para poder añadir solo las nuevas a un mazo ya instalado
 const crypto = require('crypto');
 cards.forEach(c => { c.lid = crypto.createHash('md5').update(c.type + JSON.stringify(c.d)).digest('hex').slice(0, 12); });
