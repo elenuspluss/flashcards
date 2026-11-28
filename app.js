@@ -1,4 +1,5 @@
 'use strict';
+const APP_VERSION = '28-11-2026 · 2';
 /* =========================================================
    Flashcards — app web instalable (PWA)
    Los datos se guardan en IndexedDB, dentro del propio dispositivo.
@@ -745,6 +746,10 @@ const VIEWS = {
         <p class="info">Tus datos se guardan solo en este dispositivo. Exporta una copia de vez en cuando y guárdala en Archivos o iCloud Drive: si borras la app o cambias de móvil, podrás recuperarlo todo con «Importar copia».</p>
         <div class="lbl">Datos</div>
         <div class="list"><div class="rowbtn"><span>Mazos</span><span>${db.decks.length}</span></div><div class="rowbtn"><span>Tarjetas</span><span>${db.cards.length}</span></div><div class="rowbtn"><span>Repasos</span><span>${db.log.length}</span></div><div class="rowbtn"><span>Espacio usado</span><span id="usage">…</span></div></div>
+        <div class="lbl">App</div>
+        <div class="list"><div class="rowbtn"><span>Versión</span><span>${APP_VERSION}</span></div>
+          <button class="rowbtn" data-act="forceUpdate"><span>🔄 Buscar actualización</span><span>›</span></button></div>
+        <p class="info">Tus mazos y tu progreso no se borran al actualizar.</p>
         <p class="info">El diccionario consulta servicios gratuitos en internet (dictionaryapi.dev y MyMemory) solo con la palabra que buscas.</p>
         <button class="danger" data-act="wipe">Borrar todos los datos</button>`;
     },
@@ -1351,6 +1356,7 @@ const ACT = {
 
   // Ajustes
   exportData,
+  forceUpdate,
   wipe() {
     if (!confirm('¿Borrar TODOS los mazos, tarjetas y estadísticas? No se puede deshacer.')) return;
     if (!confirm('¿Seguro? Si no tienes una copia exportada, se perderá todo.')) return;
@@ -1415,6 +1421,31 @@ document.addEventListener('keydown', e => {
   if (k && ENTER[k]) { e.preventDefault(); ENTER[k](e.target, e); }
 });
 
+/* ---------- Actualizaciones de la app ---------- */
+// Busca versión nueva al abrir la app y cada vez que vuelve a primer plano; si la hay, recarga sola
+// (salvo si estás estudiando, haciendo un examen o editando: entonces espera a la próxima vez).
+function setupUpdates() {
+  if (!('serviceWorker' in navigator) || !location.protocol.startsWith('http')) return;
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloading || ['study', 'exam', 'editor', 'deckEdit'].includes(S.view)) return;
+    reloading = true;
+    location.reload();
+  });
+  navigator.serviceWorker.register('sw.js').then(reg => {
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+  }).catch(() => {});
+}
+async function forceUpdate() {
+  toast('Buscando la última versión…');
+  try {
+    for (const k of await caches.keys()) await caches.delete(k);
+    for (const r of await navigator.serviceWorker.getRegistrations()) await r.update().catch(() => {});
+  } catch (_) {}
+  setTimeout(() => location.reload(), 600);
+}
+
 /* ---------- Arranque ---------- */
 (async function init() {
   try { const saved = await kv.get('db'); if (saved?.decks) db = saved; } catch (e) { console.error(e); }
@@ -1424,6 +1455,6 @@ document.addEventListener('keydown', e => {
   // Sonidos: modo "ambient" en iOS = respeta el modo silencio y no corta la música que estés escuchando
   try { if (navigator.audioSession) navigator.audioSession.type = 'ambient'; } catch (_) {}
   ['pointerdown', 'touchstart', 'keydown'].forEach(ev => document.addEventListener(ev, () => sfx.unlock(), { once: true, passive: true }));
-  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+  setupUpdates();
   try { navigator.storage?.persist?.(); } catch (_) {}
 })();

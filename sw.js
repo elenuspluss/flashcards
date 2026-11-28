@@ -1,6 +1,6 @@
 // Service worker: permite abrir la app sin conexión.
 // Estrategia "red primero": si hay internet se carga la última versión; si no, la copia guardada.
-const CACHE = 'flashcards-v1';
+const CACHE = 'flashcards-v2';
 const FILES = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
@@ -17,7 +17,9 @@ self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
   e.respondWith(
-    fetch(e.request)
+    // cache: 'no-cache' = preguntar siempre al servidor si hay versión nueva
+    // (si no la hay, responde «sin cambios» y no se descarga nada)
+    fetch(e.request, { cache: 'no-cache' })
       .then(res => {
         const copy = res.clone();
         caches.open(CACHE).then(c => c.put(e.request, copy));
