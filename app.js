@@ -78,6 +78,43 @@ function tts(text, lang, rate = 1) {
 }
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 
+/* ---------- Sonidos (sintetizados con Web Audio, sin archivos) ---------- */
+const sfx = (() => {
+  let ctx = null;
+  const ac = () => {
+    if (!ctx) { const A = window.AudioContext || window.webkitAudioContext; if (!A) return null; ctx = new A(); }
+    if (ctx.state === 'suspended') ctx.resume();
+    return ctx;
+  };
+  function tone(freq, start, dur, { type = 'sine', vol = 0.16, to = null } = {}) {
+    const c = ac(); if (!c) return;
+    const t = c.currentTime + start, o = c.createOscillator(), g = c.createGain();
+    o.type = type;
+    o.frequency.setValueAtTime(freq, t);
+    if (to) o.frequency.exponentialRampToValueAtTime(to, t + dur);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(vol, t + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g).connect(c.destination);
+    o.start(t); o.stop(t + dur + 0.03);
+  }
+  const SOUNDS = {
+    ok: () => { tone(880, 0, 0.12, { type: 'triangle' }); tone(1318.5, 0.09, 0.24, { type: 'triangle' }); },
+    ko: () => { tone(233, 0, 0.3, { type: 'sawtooth', vol: 0.06, to: 150 }); tone(175, 0.06, 0.32, { type: 'square', vol: 0.035, to: 110 }); },
+    flip: () => tone(420, 0, 0.1, { vol: 0.07, to: 900 }),
+    tap: () => tone(1250, 0, 0.04, { vol: 0.05 }),
+    pair: () => tone(1046.5, 0, 0.13, { type: 'triangle', vol: 0.12 }),
+    hint: () => { tone(1568, 0, 0.16, { vol: 0.07 }); tone(2093, 0.08, 0.22, { vol: 0.05 }); },
+    save: () => { tone(660, 0, 0.08, { vol: 0.08 }); tone(990, 0.06, 0.14, { vol: 0.08 }); },
+    win: () => [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, i * 0.11, i === 3 ? 0.5 : 0.16, { type: 'triangle', vol: 0.15 })),
+    lose: () => [392, 349.23, 311.13, 261.63].forEach((f, i) => tone(f, i * 0.17, i === 3 ? 0.55 : 0.2, { type: 'triangle', vol: 0.11 })),
+  };
+  return {
+    play(name) { if (db.settings?.sound === false) return; try { SOUNDS[name]?.(); } catch (_) {} },
+    unlock() { try { ac(); } catch (_) {} },
+  };
+})();
+
 /* ---------- Almacenamiento (IndexedDB con respaldo en localStorage) ---------- */
 const kv = (() => {
   let dbp = null, useLS = false;
@@ -576,15 +613,15 @@ const VIEWS = {
         const extra = {};
         await Promise.all(list.map(async x => {
           if (!db.decks.some(d => d.name === x.name)) return;
-          try { const pack = await fetch('decks/' + x.file, { cache: 'no-store' }).then(r => r.json()); extra[x.file] = missingCards(ownedDeck(pack), pack).length; } catch (_) { extra[x.file] = 0; }
+          try { const pack = await fetch('decks/' + x.file, { cache: 'no-store' }).then(r => r.json()); extra[x.file] = libDiff(ownedDeck(pack), pack); } catch (_) { extra[x.file] = { add: [], hints: [] }; }
         }));
         if (S.view !== 'library') return;
         $('#libList').innerHTML = `<div class="list">${list.map(x => {
-          const have = x.file in extra, n = extra[x.file] || 0;
-          const label = !have ? 'Añadir' : n ? `+${n} nuevas` : '✓ Al día';
+          const have = x.file in extra, n = have ? extra[x.file].add.length : 0, h = have ? extra[x.file].hints.length : 0;
+          const label = !have ? 'Añadir' : n ? `+${n} nuevas` : h ? 'Actualizar' : '✓ Al día';
           return `<div class="crow" data-act="addLib" data-file="${esc(x.file)}"><span class="tic" style="font-size:28px;width:40px">${esc(x.emoji)}</span>
             <div class="w"><b>${esc(x.name)}</b><span>${plural(x.count, 'tarjeta')} · ${esc(x.desc)}</span></div>
-            <span class="add" style="padding:0;white-space:nowrap${have && !n ? ';color:var(--green)' : ''}">${label}</span></div>`;
+            <span class="add" style="padding:0;white-space:nowrap${have && !n && !h ? ';color:var(--green)' : ''}">${label}</span></div>`;
         }).join('')}</div>`;
       } catch (_) {
         if (S.view === 'library') $('#libList').innerHTML = `<div class="list"><div class="empty">No se pudo cargar la biblioteca. Comprueba tu conexión a internet.</div></div>`;
@@ -700,6 +737,8 @@ const VIEWS = {
       return `<div class="navrow"><button class="back" data-act="go" data-v="home">‹ Mazos</button></div>
         <div class="largeTitle">Ajustes</div>
         ${F.seg('newPerDay', 'Tarjetas nuevas por día', [[5, '5'], [10, '10'], [20, '20'], [50, '50'], [9999, 'Todas']], db.settings.newPerDay)}
+        ${F.tgs([['sound', '🔊 Sonidos (aciertos, fallos…)', db.settings.sound !== false]])}
+        <p class="info" style="margin-top:-6px">Con el iPhone en modo silencio no se oyen. No cortan tu música.</p>
         <div class="lbl">Copia de seguridad</div>
         <div class="list"><button class="rowbtn" data-act="exportData"><span>📤 Exportar copia</span><span>›</span></button>
           <label class="rowbtn"><span>📥 Importar copia</span><span>›</span><input type="file" accept=".json,application/json" hidden data-chg="importData"></label></div>
@@ -905,6 +944,7 @@ async function showNext() {
 function studyAnswered(r) {
   const st = S.study, q = st.q;
   st.answered = true; st.lastOk = r.ok;
+  sfx.play(r.ok ? 'ok' : 'ko');
   $$('#qarea .opt, #qarea input, #qarea .ochip, #qarea .mi').forEach(b => b.disabled = true);
   $$('#qarea [data-act=check], #qarea .speakBtns').forEach(b => b.remove());
   const msg = r.ok ? (r.msgOk || '¡Correcto! 🎉') : (r.msg || 'Respuesta correcta: <b>' + esc(r.sol) + '</b>');
@@ -929,6 +969,7 @@ function finishStudy() {
   const st = S.study;
   S.summary = { done: st.done, good: st.good, cards: st.seen.size, min: Math.max(1, Math.round((now() - st.t0) / MIN)), deckId: st.deckId, back: st.back };
   go('summary');
+  setTimeout(() => sfx.play('win'), 150);
 }
 
 /* ---------- Examen ---------- */
@@ -984,6 +1025,7 @@ function finishExam() {
   });
   save();
   const ok = ex.res.filter(r => r.ok).length;
+  setTimeout(() => sfx.play(ok / ex.res.length >= 0.5 ? 'win' : 'lose'), 150);
   S.examRes = { ok, n: ex.res.length, time: fmt((now() - ex.t0) / 1000), res: ex.res, corrections: ex.corrections, failed: [...new Set(ex.res.filter(r => !r.ok).map(r => r.id))] };
   go('examResult');
 }
@@ -1022,12 +1064,22 @@ async function importData(input) {
 }
 
 /* ---------- Biblioteca: qué tarjetas de un mazo publicado le faltan a la usuaria ---------- */
-function missingCards(deck, pack) {
+// add: tarjetas que le faltan · hints: tarjetas suyas que pueden recibir la pista nueva
+function libDiff(deck, pack) {
   const mine = deckCards(deck.id);
-  const lids = new Set(mine.map(c => c.lid).filter(Boolean));
-  const sigs = new Set(mine.map(c => c.type + JSON.stringify(c.d)));
-  return pack.cards.filter(c => TYPE[c.type] && !lids.has(c.lid) && !sigs.has(c.type + JSON.stringify(c.d)));
+  const byLid = new Map(mine.filter(c => c.lid).map(c => [c.lid, c]));
+  const bySig = new Map(mine.map(c => [c.type + JSON.stringify(c.d), c]));
+  const add = [], hints = [];
+  for (const c of pack.cards) {
+    if (!TYPE[c.type]) continue;
+    const m = byLid.get(c.lid) || bySig.get(c.type + JSON.stringify(c.d));
+    if (!m) add.push(c);
+    // Solo se pone la pista si la tarjeta no tiene una escrita por la usuaria
+    else if (c.hint && m.hint !== c.hint && (!m.hint || m.libHint)) hints.push([m, c]);
+  }
+  return { add, hints };
 }
+const missingCards = (deck, pack) => libDiff(deck, pack).add;
 // Entre los mazos con el mismo nombre, el que más tarjetas comparte con el publicado
 function ownedDeck(pack) {
   const same = db.decks.filter(d => d.name === pack.name);
@@ -1082,11 +1134,14 @@ async function saveCard() {
   if (E.cardId) {
     const c = cardById(E.cardId);
     c.d = res[Math.min(E.idx || 0, res.length - 1)];
+    if (hint !== (c.hint || '')) c.libHint = false; // pista escrita por la usuaria: la Biblioteca no la cambia
     Object.assign(c, { tags, hint, img: E.img, deckId: E.deckId });
     toast('Cambios guardados ✓');
+    sfx.play('save');
   } else {
     res.forEach(d => db.cards.push(newCard(E.deckId, E.type, d, tags, hint, E.img)));
     toast(res.length > 1 ? `${res.length} tarjetas creadas ✓` : 'Tarjeta guardada ✓');
+    sfx.play('save');
   }
   await save();
   cleanImages().catch(() => {});
@@ -1125,18 +1180,24 @@ const ACT = {
       S.filters = { st: 'all', tags: new Set(), q: '' };
       if (existing) {
         // Ya tiene el mazo: añadir solo las tarjetas que le faltan, sin tocar su progreso
-        const missing = missingCards(existing, pack);
-        if (!missing.length) { toast('Ya tienes todas las tarjetas de este mazo ✓'); return go('deck', { deckId: existing.id }); }
-        if (!confirm(`Hay ${plural(missing.length, 'tarjeta nueva', 'tarjetas nuevas')} para tu mazo «${pack.name}».\n\n¿Añadirlas? Tus tarjetas y tu progreso no se tocan.`)) return;
-        missing.forEach(c => db.cards.push({ ...newCard(existing.id, c.type, c.d, c.tags || []), lid: c.lid }));
+        const { add, hints } = libDiff(existing, pack);
+        if (!add.length && !hints.length) { toast('Ya tienes todas las tarjetas de este mazo ✓'); return go('deck', { deckId: existing.id }); }
+        const parts = [];
+        if (add.length) parts.push(plural(add.length, 'tarjeta nueva', 'tarjetas nuevas'));
+        if (hints.length) parts.push(`pistas para ${plural(hints.length, 'tarjeta')}`);
+        if (!confirm(`Hay ${parts.join(' y ')} para tu mazo «${pack.name}».\n\n¿Añadirlas? Tu progreso no se toca.`)) return;
+        add.forEach(c => db.cards.push({ ...newCard(existing.id, c.type, c.d, c.tags || [], c.hint || ''), lid: c.lid, libHint: !!c.hint }));
+        hints.forEach(([m, c]) => { m.hint = c.hint; m.libHint = true; });
         await save();
-        toast(`${plural(missing.length, 'tarjeta nueva añadida', 'tarjetas nuevas añadidas')} ✓`);
+        sfx.play('save');
+        toast(`Mazo actualizado: ${parts.join(' y ')} ✓`);
         return go('deck', { deckId: existing.id });
       }
       const dk = { id: uid(), name: pack.name, emoji: pack.emoji || '📚', color: pack.color || COLORS[0], lang: pack.lang || 'en-US', created: now() };
       db.decks.push(dk);
-      pack.cards.forEach(c => { if (TYPE[c.type]) db.cards.push({ ...newCard(dk.id, c.type, c.d, c.tags || []), lid: c.lid }); });
+      pack.cards.forEach(c => { if (TYPE[c.type]) db.cards.push({ ...newCard(dk.id, c.type, c.d, c.tags || [], c.hint || ''), lid: c.lid, libHint: !!c.hint }); });
       await save();
+      sfx.play('save');
       toast(`Mazo añadido: ${plural(pack.cards.length, 'tarjeta')} ✓`);
       go('deck', { deckId: dk.id });
     } catch (_) { toast('No se pudo descargar el mazo. Comprueba tu conexión.'); }
@@ -1220,13 +1281,13 @@ const ACT = {
   dictUse,
 
   // Estudio
-  flip(el) { el.classList.toggle('flipped'); $('#rate')?.classList.toggle('on', el.classList.contains('flipped')); },
-  rate: el => applyRating(+el.dataset.r),
+  flip(el) { sfx.play('flip'); el.classList.toggle('flipped'); $('#rate')?.classList.toggle('on', el.classList.contains('flipped')); },
+  rate: el => { const r = +el.dataset.r; sfx.play(r === 0 ? 'ko' : 'ok'); applyRating(r); },
   rateAuto: () => applyRating(S.study.lastOk ? 2 : 0),
-  hint: el => { el.nextElementSibling.hidden = false; el.remove(); },
+  hint: el => { sfx.play('hint'); el.nextElementSibling.hidden = false; el.remove(); },
   play: () => { const q = curQ(); if (q?.audio) tts(q.audio.text, q.audio.lang, q.audio.rate); },
   pick(el) {
-    if (S.view === 'exam') { $$('#qarea .opt').forEach(x => x.classList.toggle('sel', x === el)); S.exam.picked = el.dataset.k; return; }
+    if (S.view === 'exam') { sfx.play('tap'); $$('#qarea .opt').forEach(x => x.classList.toggle('sel', x === el)); S.exam.picked = el.dataset.k; return; }
     if (S.study.answered) return;
     const q = S.study.q, r = grade(q, $('#qarea'), el.dataset.k);
     markGrade(q, $('#qarea'), el.dataset.k, r); studyAnswered(r);
@@ -1238,6 +1299,7 @@ const ACT = {
   },
   ochip(el) {
     if (S.view === 'study' && S.study.answered) return;
+    sfx.play('tap');
     (el.parentElement.id === 'opool' ? $('#oline') : $('#opool')).appendChild(el);
   },
   mpick(el) {
@@ -1247,9 +1309,11 @@ const ACT = {
     if (ms.sel.dataset.i === el.dataset.i) {
       [ms.sel, el].forEach(x => { x.classList.remove('sel'); x.classList.add('right'); });
       ms.sel = null;
+      if (ms.done + 1 < q.pairs.length) sfx.play('pair');
       if (++ms.done === q.pairs.length) studyAnswered({ ok: ms.err === 0, msgOk: '¡Perfecto, sin errores! 🎉', msg: `Completado con ${plural(ms.err, 'error', 'errores')}` });
     } else {
       ms.err++;
+      sfx.play('ko');
       const pair = [ms.sel, el]; ms.sel = null;
       pair.forEach(x => x.classList.add('wrong'));
       setTimeout(() => pair.forEach(x => x.classList.remove('wrong', 'sel')), 450);
@@ -1301,7 +1365,11 @@ document.addEventListener('click', e => {
     $$('button', sb.parentNode).forEach(b => b.classList.toggle('on', b === sb));
     if (sb.parentNode.dataset.k === 'newPerDay') { db.settings.newPerDay = +sb.dataset.v; save(); toast('Guardado'); }
   }
-  const tg = e.target.closest('.tg'); if (tg) tg.classList.toggle('on');
+  const tg = e.target.closest('.tg');
+  if (tg) {
+    tg.classList.toggle('on');
+    if (tg.dataset.k === 'sound') { db.settings.sound = tg.classList.contains('on'); save(); sfx.play('ok'); }
+  }
   const el = e.target.closest('[data-act]');
   if (!el || el.disabled) return;
   const fn = ACT[el.dataset.act];
@@ -1353,6 +1421,9 @@ document.addEventListener('keydown', e => {
   db.settings = { newPerDay: 20, ...(db.settings || {}) };
   db.log ??= [];
   render();
+  // Sonidos: modo "ambient" en iOS = respeta el modo silencio y no corta la música que estés escuchando
+  try { if (navigator.audioSession) navigator.audioSession.type = 'ambient'; } catch (_) {}
+  ['pointerdown', 'touchstart', 'keydown'].forEach(ev => document.addEventListener(ev, () => sfx.unlock(), { once: true, passive: true }));
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
   try { navigator.storage?.persist?.(); } catch (_) {}
 })();

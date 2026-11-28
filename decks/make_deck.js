@@ -279,6 +279,95 @@ write('con gas (bebida)', 'fizzy', [T.cocina], 'sparkling');
 cloze('The factory was fined for dumping industrial {{waste}} into the river.', [T.medio]);
 write('residuos industriales', 'industrial waste', [T.medio]);
 
+/* ===== Pistas sutiles para «Completar» (28-11-2026) =====
+   Dan el significado y una pista gramatical, pero nunca la palabra en inglés.
+   Van aparte (c.hint) para no cambiar el identificador de las tarjetas ya instaladas. */
+const HINTS = {
+  'Sorry for interrupting — please {{carry on}} with your story.': 'Dos palabras: «seguir, continuar».',
+  "I don't feel like cooking tonight. Let's {{eat out}}.": 'Dos palabras: comer o cenar en un restaurante.',
+  'He {{gave up}} smoking last year.': 'Dos palabras, en pasado: dejar un hábito.',
+  'The children started singing and everyone {{joined in}}.': 'Dos palabras, en pasado: participar en lo que hacen los demás.',
+  "We're going for a coffee. Why don't you {{join us}}?": 'Dos palabras: «¿por qué no te vienes con nosotros?».',
+  'The player was {{sent off}} after a second yellow card.': 'Dos palabras, participio: lo que hace el árbitro con una roja.',
+  "I've decided to {{take up}} yoga this year.": 'Dos palabras: empezar un hobby nuevo.',
+  "We're {{staying}} in a small hotel near the beach.": 'Un verbo en -ing: alojarse.',
+  'After ten hours on the road, we finally {{reached}} our destination.': 'Un verbo en pasado, sin preposición detrás: llegar a.',
+  'We spent the whole day {{sightseeing}} in Rome.': 'Una palabra en -ing: hacer turismo, ver monumentos.',
+  'I have {{taken to}} going for a walk every morning.': 'Dos palabras, participio: coger la costumbre de.',
+  'The kids {{took to}} their new teacher immediately.': 'Dos palabras, en pasado: coger cariño a alguien.',
+  'Can you {{bring back}} some souvenirs from Paris?': 'Dos palabras: traer de vuelta de un viaje.',
+  'All the family came to the station to {{see him off}}.': 'Tres palabras, con «him» en medio: despedir a quien se va.',
+  'When it started to rain, we {{made for}} the nearest café.': 'Dos palabras, en pasado: dirigirse hacia un sitio.',
+  'The police officer signalled to me to {{pull over}}.': 'Dos palabras: apartarse con el coche y parar.',
+  'The train {{pulled in}} to the station exactly on time.': 'Dos palabras, en pasado: un tren que llega y se detiene.',
+  "I'll {{drop you off}} at the station on my way to work.": 'Tres palabras, con «you» en medio: dejar a alguien en coche.',
+  "Go on ahead — I'll {{catch up with}} you in a minute.": 'Tres palabras: alcanzar a alguien que va delante.',
+  'What time did you {{get back}} from your trip?': 'Dos palabras: volver, regresar.',
+  'We {{set off}} early in the morning to avoid the traffic.': 'Dos palabras; el pasado es igual que el presente: salir de viaje.',
+  'We took the wrong road and had to {{turn around}}.': 'Dos palabras: dar la vuelta.',
+  "I can't go out tonight — I'm {{up to my eyes}} in work.": 'Expresión de cuatro palabras con una parte de la cara: estar hasta arriba.',
+  'You should book your tickets {{in advance}}.': 'Dos palabras: con antelación.',
+  '{{Above all}}, remember to enjoy yourself.': 'Dos palabras: sobre todo.',
+  'Always keep a torch {{handy}} in case there is a power cut.': 'Un adjetivo: a mano, práctico.',
+  'Travelling {{broadens}} the mind.': 'Un verbo con -s: ampliar, abrir (la mente).',
+  'British English {{differs from}} American English in many ways.': 'Dos palabras, con -s: diferenciarse de.',
+  'I {{ripped}} my jeans on a nail.': 'Un verbo en pasado (con doble consonante): rasgar una tela.',
+  "Let's take a ten-minute {{break}}.": 'Un sustantivo: una pausa, un descanso.',
+  "Something important has {{come up}}, so I can't make it tonight.": 'Dos palabras, participio: surgir un imprevisto.',
+  'If you {{stick to}} the plan, everything will be fine.': 'Dos palabras: ceñirse a, no salirse de.',
+  'The film {{turned out}} to be much better than I expected.': 'Dos palabras, en pasado: resultar.',
+  "Driving is hard at first, but you'll soon {{get the hang of}} it.": 'Expresión de cuatro palabras: pillarle el truco a algo.',
+  '{{Chop}} the onions into small pieces.': 'Una orden: picar, cortar en trocitos.',
+  '{{Grate}} some cheese over the pasta.': 'Una orden: lo que haces con el queso y un rallador.',
+  "Keep {{stirring}} the sauce so it doesn't burn.": 'Un verbo en -ing: mover la salsa con una cuchara.',
+  '{{Whisk}} the eggs and sugar together until light and fluffy.': 'Una orden: batir.',
+  "I'm {{baking}} a chocolate cake for her birthday.": 'Un verbo en -ing: hacer en el horno (pasteles, pan).',
+  "We're having {{roast}} chicken with potatoes for Sunday lunch.": 'Una palabra: asado al horno.',
+  "I'll {{drop in on}} my grandma on the way home.": 'Tres palabras: pasarse a ver a alguien sin avisar.',
+  'How are you {{getting on}} with your new flatmate?': 'Dos palabras, en -ing: llevarse (bien o mal) con alguien.',
+  "Don't drink that milk — it's {{gone off}}.": 'Dos palabras, participio: estropearse (la comida).',
+  "Why don't you {{come round}} for dinner on Saturday?": 'Dos palabras: venir de visita a casa.',
+  "You've {{left out}} a word in this sentence.": 'Dos palabras, participio: omitir, saltarse.',
+  'I {{ran into}} an old school friend at the supermarket.': 'Dos palabras, en pasado: encontrarse con alguien por casualidad.',
+  'The smell of the fish {{put me off}} my dinner.': 'Tres palabras, con «me» en medio: quitar las ganas.',
+  'I want to {{try out}} the new Italian restaurant.': 'Dos palabras: probar algo nuevo.',
+  'Only five people {{turned up}} for the meeting.': 'Dos palabras, en pasado: aparecer, presentarse.',
+  "Relax, we've got {{loads}} of time.": 'Una palabra informal: un montón.',
+  'I {{wonder}} why he never called me back.': 'Un verbo: preguntarse.',
+  "I've always {{looked up to}} my older sister.": 'Tres palabras, participio: admirar a alguien.',
+  'If you make a mistake, just {{cross it out}}.': 'Tres palabras, con «it» en medio: tachar.',
+  'Can you {{read out}} your answer to the class?': 'Dos palabras: leer en voz alta.',
+  "Please don't {{turn over}} the exam paper until I tell you.": 'Dos palabras: darle la vuelta a la hoja.',
+  '{{Write down}} the new words in your notebook.': 'Dos palabras: apuntar, anotar.',
+  'I saw an {{advertisement}} for a new phone on TV.': 'Un sustantivo largo: un anuncio.',
+  "We can't {{afford to}} go on holiday this year.": 'Dos palabras: poder permitirse (por dinero).',
+  'These shoes were a real {{bargain}} — only €10!': 'Un sustantivo: una ganga, un chollo.',
+  'The angry customer {{demanded to}} speak to the manager.': 'Dos palabras, en pasado: exigir.',
+  'That old painting is {{worth}} a fortune.': 'Una palabra: valer (algo vale mucho).',
+  'She {{invested}} all her savings in property.': 'Un verbo en pasado: invertir dinero.',
+  "There's a {{sale}} on at my favourite shop — everything is half price.": 'Un sustantivo: rebajas.',
+  'After the storm, many streets were {{flooded}}.': 'Un participio: inundado.',
+  "It's {{pouring}} with rain — take an umbrella!": 'Un verbo en -ing: llover a cántaros.',
+  "It's only {{drizzling}} — we don't need an umbrella.": 'Un verbo en -ing: lloviznar.',
+  'Sunny for most of the day, with the {{odd}} shower in the afternoon.': 'Una palabra corta: «algún que otro».',
+  "According to the weather {{forecast}}, it'll be sunny tomorrow.": 'Un sustantivo: pronóstico.',
+  'The festival attracts visitors from the city and the {{surrounding}} areas.': 'Un adjetivo en -ing: de los alrededores.',
+  "We'd better go home now — it's {{getting on}}.": 'Dos palabras, en -ing: se está haciendo tarde.',
+  '{{Grill}} the fish for five minutes on each side.': 'Una orden: asar a la parrilla.',
+  '{{Fry}} the onions in a little olive oil.': 'Una orden: freír en aceite.',
+  '{{Mix}} the flour and the sugar in a large bowl.': 'Una orden: mezclar.',
+  'Put the pan on the {{hob}} and heat the oil.': 'Un sustantivo corto: la placa, los fogones.',
+  "Would you like a {{soft drink}}? We've got cola and lemonade.": 'Dos palabras: una bebida sin alcohol.',
+  "I don't like {{fizzy}} drinks — they're too sweet and full of gas.": 'Un adjetivo: con burbujas.',
+  'The factory was fined for dumping industrial {{waste}} into the river.': 'Un sustantivo: residuos.',
+};
+for (const c of cards) if (c.type === 'cloze') {
+  c.hint = HINTS[c.d.text];
+  if (!c.hint) console.log('SIN PISTA:', c.d.text);
+  const ans = c.d.text.match(/\{\{(.+?)\}\}/)[1].toLowerCase();
+  if (ans.split(/\s+/).some(w => w.length > 2 && c.hint.toLowerCase().includes(w))) console.log('LA PISTA REVELA:', c.d.text, '→', c.hint);
+}
+
 // Identificador estable de cada tarjeta para poder añadir solo las nuevas a un mazo ya instalado
 const crypto = require('crypto');
 cards.forEach(c => { c.lid = crypto.createHash('md5').update(c.type + JSON.stringify(c.d)).digest('hex').slice(0, 12); });
