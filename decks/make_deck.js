@@ -361,6 +361,58 @@ const HINTS = {
   "I don't like {{fizzy}} drinks — they're too sweet and full of gas.": 'Un adjetivo: con burbujas.',
   'The factory was fined for dumping industrial {{waste}} into the river.': 'Un sustantivo: residuos.',
 };
+/* ===== Palabras nuevas (28-11-2026) ===== */
+const nueva = (front, back, example, sentence, hint, tags) => {
+  classic(front, back, example, tags);
+  cloze(sentence, tags);
+  HINTS[sentence] = hint;
+};
+nueva('shallow', 'poco profundo; superficial', 'The river is quite shallow here.', "The children can swim here because the water is very {{shallow}}.", 'Un adjetivo: lo contrario de «profundo».', [T.vocab, T.paisaje]);
+nueva('extinct', 'extinto, extinguido', 'Dinosaurs have been extinct for millions of years.', 'Many species could become {{extinct}} if we do nothing.', 'Un adjetivo: que ya no existe ningún ejemplar.', [T.medio, T.vocab]);
+nueva('clear up (cleared up)', 'despejarse (el tiempo); aclarar; recoger', 'I hope the weather clears up.', 'It was cloudy in the morning, but it {{cleared up}} after lunch.', 'Dos palabras, en pasado: se despejó.', [T.pv, T.clima]);
+nueva('die down', 'amainar, calmarse (viento, tormenta, ruido)', "Let's wait for the wind to die down.", "We'll go out when the storm begins to {{die down}}.", 'Dos palabras: amainar, perder fuerza.', [T.pv, T.clima]);
+nueva('call for (calling for)', 'exigir, pedir; requerir', 'Protesters are calling for change.', 'Thousands of people are {{calling for}} a change in the law.', 'Dos palabras, en -ing: exigir públicamente.', [T.pv]);
+nueva('face up to', 'afrontar, enfrentarse a (un problema)', "You have to face up to your responsibilities.", "It's time you {{faced up to}} your problems.", 'Tres palabras, en pasado: afrontar.', [T.pv]);
+nueva('put out', 'apagar (un fuego, un cigarrillo)', 'Firefighters put out the fire.', 'It took the firefighters two hours to {{put out}} the fire.', 'Dos palabras: apagar las llamas.', [T.pv]);
+nueva('call off', 'cancelar, suspender', 'The match was called off.', 'The match was {{called off}} because of the heavy rain.', 'Dos palabras, participio: cancelado.', [T.pv]);
+nueva('demonstration', 'manifestación; demostración', 'Thousands joined the demonstration.', 'Thousands of students took part in the {{demonstration}} against the new law.', 'Un sustantivo largo: gente protestando en la calle.', [T.vocab]);
+nueva('cut off', 'cortar (la luz, el agua, la llamada); aislar', 'Our electricity was cut off.', 'The village was {{cut off}} by the snow for three days.', 'Dos palabras: quedarse aislado (participio igual que el presente).', [T.pv]);
+nueva('do up', 'reformar, arreglar (una casa); abrocharse', "They're doing up an old house.", "They bought an old cottage and they're going to {{do it up}}.", 'Tres palabras, con «it» en medio: reformarla.', [T.pv]);
+nueva('get sb down', 'deprimir, desanimar a alguien', 'This weather gets me down.', 'All this grey weather is starting to {{get me down}}.', 'Tres palabras, con «me» en medio: deprimirme.', [T.pv]);
+nueva('stand for', 'significar (unas siglas); representar; tolerar', 'What does UN stand for?', 'What do the letters BBC {{stand for}}?', 'Dos palabras: lo que significan unas siglas.', [T.pv]);
+nueva('tear down', 'derribar, demoler', 'They tore down the old cinema.', "They're going to {{tear down}} the old factory and build flats.", 'Dos palabras: demoler un edificio.', [T.pv]);
+nueva('set in', 'instalarse, empezar y durar (mal tiempo, invierno)', 'The rain has set in for the day.', 'It looks as if the rain has {{set in}} for the whole afternoon.', 'Dos palabras: ha llegado para quedarse.', [T.pv, T.clima]);
+nueva('put sth down to', 'atribuir algo a', 'I put his mistakes down to tiredness.', 'She {{put her success down to}} hard work.', 'Cinco palabras, en pasado, con «her success» en medio: atribuir.', [T.pv]);
+nueva('under the weather', 'pachucho, un poco enfermo', "I'm feeling under the weather.", "I won't go to work today; I'm feeling a bit {{under the weather}}.", 'Expresión de tres palabras relacionada con el tiempo: encontrarse mal.', [T.expr]);
+nueva('have a good / bad effect on', 'tener un efecto bueno / malo en', 'Exercise has a good effect on your mood.', 'Lack of sleep can {{have a bad effect on}} your health.', 'Cinco palabras: perjudicar.', [T.expr]);
+nueva('cause a bad / good effect on', 'causar un efecto malo / bueno en (lo más natural: «have an effect on»)', 'Pollution has a bad effect on wildlife.', 'Smoking has a very bad {{effect}} on your lungs.', 'Un sustantivo: «efecto» (ojo, no es el verbo «affect»).', [T.expr, T.conf]);
+nueva('take / have a look (at)', 'echar un vistazo (a)', 'Can you have a look at this?', 'Could you {{have a look}} at my essay before I hand it in?', 'Tres palabras: echar un vistazo.', [T.expr]);
+nueva('take a long time to', 'tardar mucho en', 'It took a long time to get there.', 'It {{took a long time}} to find a parking space.', 'Cuatro palabras, en pasado: se tardó mucho.', [T.expr]);
+nueva('a waste of time', 'una pérdida de tiempo', 'That meeting was a waste of time.', 'Waiting for him was {{a waste of time}}; he never came.', 'Cuatro palabras: no sirvió para nada.', [T.expr]);
+nueva('in sight of', 'a la vista de', 'We camped in sight of the sea.', 'At last we were {{in sight of}} the coast.', 'Tres palabras: ya se podía ver.', [T.expr]);
+nueva('lose control of', 'perder el control de', 'He lost control of the car.', 'The driver {{lost control of}} the car on the icy road.', 'Tres palabras, en pasado: no pudo dominar el coche.', [T.expr]);
+nueva('come to an end', 'llegar a su fin, terminar', 'All good things come to an end.', 'The summer holidays have {{come to an end}}.', 'Cuatro palabras, participio: terminar.', [T.expr]);
+nueva('run over', 'atropellar', 'He was run over by a bus.', 'Be careful crossing the road or you could get {{run over}}.', 'Dos palabras: lo que puede hacerte un coche.', [T.pv]);
+nueva('keep up (with)', 'seguir el ritmo; mantener', "Slow down, I can't keep up!", "You're walking so fast that I can't {{keep up}} with you.", 'Dos palabras: ir al mismo ritmo.', [T.pv]);
+nueva('make for (= contribuir a)', 'contribuir a, dar como resultado (además de «dirigirse a»)', 'Good communication makes for a happy team.', 'Regular breaks {{make for}} better concentration.', 'Dos palabras: dar como resultado.', [T.pv]);
+
+write('poco profundo', 'shallow', [T.vocab]);
+write('extinto', 'extinct', [T.medio]);
+write('manifestación', 'demonstration', [T.vocab], 'protest');
+write('pachucho, un poco enfermo', 'under the weather', [T.expr]);
+write('una pérdida de tiempo', 'a waste of time', [T.expr], 'waste of time');
+mc('The concert was ___ because the singer was ill.', ['called off', 'called for', 'put out', 'cut off'], 0, [T.pv, T.conf]);
+mc('«This job is getting me down» significa…', ['me está desanimando', 'me está despidiendo', 'me está cansando la espalda', 'me está gustando'], 0, [T.pv]);
+mc('What does «call for» mean in «The report calls for urgent action»?', ['exige', 'cancela', 'telefonea', 'aplaza'], 0, [T.pv]);
+match([['put out', 'apagar'], ['call off', 'cancelar'], ['tear down', 'derribar'], ['run over', 'atropellar'], ['keep up', 'seguir el ritmo']], [T.pv]);
+match([['die down', 'amainar'], ['clear up', 'despejarse'], ['set in', 'instalarse (mal tiempo)'], ['cut off', 'cortar, aislar'], ['stand for', 'significar']], [T.pv]);
+order('The meeting was a complete waste of time', 'La reunión fue una completa pérdida de tiempo', [T.expr]);
+forms('to tear', 'tear', 'tore', 'torn');
+forms('to stand', 'stand', 'stood', 'stood');
+forms('to lose', 'lose', 'lost', 'lost');
+forms('to cut', 'cut', 'cut', 'cut');
+forms('to keep', 'keep', 'kept', 'kept');
+
 for (const c of cards) if (c.type === 'cloze') {
   c.hint = HINTS[c.d.text];
   if (!c.hint) console.log('SIN PISTA:', c.d.text);

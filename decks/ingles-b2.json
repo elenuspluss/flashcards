@@ -3704,6 +3704,1085 @@
     "medio ambiente"
    ],
    "lid": "c62ba4df301f"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "shallow",
+    "back": "poco profundo; superficial",
+    "example": "The river is quite shallow here."
+   },
+   "tags": [
+    "vocabulario",
+    "paisaje"
+   ],
+   "lid": "5cc460a61183"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The children can swim here because the water is very {{shallow}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "vocabulario",
+    "paisaje"
+   ],
+   "hint": "Un adjetivo: lo contrario de «profundo».",
+   "lid": "b6e93a213981"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "extinct",
+    "back": "extinto, extinguido",
+    "example": "Dinosaurs have been extinct for millions of years."
+   },
+   "tags": [
+    "medio ambiente",
+    "vocabulario"
+   ],
+   "lid": "28cc6e663db6"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Many species could become {{extinct}} if we do nothing.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "medio ambiente",
+    "vocabulario"
+   ],
+   "hint": "Un adjetivo: que ya no existe ningún ejemplar.",
+   "lid": "49acf394c798"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "clear up (cleared up)",
+    "back": "despejarse (el tiempo); aclarar; recoger",
+    "example": "I hope the weather clears up."
+   },
+   "tags": [
+    "phrasal verbs",
+    "clima"
+   ],
+   "lid": "5137c432e3f1"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "It was cloudy in the morning, but it {{cleared up}} after lunch.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "clima"
+   ],
+   "hint": "Dos palabras, en pasado: se despejó.",
+   "lid": "da461d71633c"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "die down",
+    "back": "amainar, calmarse (viento, tormenta, ruido)",
+    "example": "Let's wait for the wind to die down."
+   },
+   "tags": [
+    "phrasal verbs",
+    "clima"
+   ],
+   "lid": "7ad88fa8637a"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "We'll go out when the storm begins to {{die down}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "clima"
+   ],
+   "hint": "Dos palabras: amainar, perder fuerza.",
+   "lid": "abf41859b6f4"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "call for (calling for)",
+    "back": "exigir, pedir; requerir",
+    "example": "Protesters are calling for change."
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "44cc11d32925"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Thousands of people are {{calling for}} a change in the law.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "hint": "Dos palabras, en -ing: exigir públicamente.",
+   "lid": "266aa1fd170c"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "face up to",
+    "back": "afrontar, enfrentarse a (un problema)",
+    "example": "You have to face up to your responsibilities."
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "067f7a6bb3cb"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "It's time you {{faced up to}} your problems.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "hint": "Tres palabras, en pasado: afrontar.",
+   "lid": "b379e2a80b22"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "put out",
+    "back": "apagar (un fuego, un cigarrillo)",
+    "example": "Firefighters put out the fire."
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "f98481b9ce2b"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "It took the firefighters two hours to {{put out}} the fire.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "hint": "Dos palabras: apagar las llamas.",
+   "lid": "98c01ccb3c96"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "call off",
+    "back": "cancelar, suspender",
+    "example": "The match was called off."
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "44a8c30620ad"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The match was {{called off}} because of the heavy rain.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "hint": "Dos palabras, participio: cancelado.",
+   "lid": "c0652593c7a6"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "demonstration",
+    "back": "manifestación; demostración",
+    "example": "Thousands joined the demonstration."
+   },
+   "tags": [
+    "vocabulario"
+   ],
+   "lid": "8483a4cc7656"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Thousands of students took part in the {{demonstration}} against the new law.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "vocabulario"
+   ],
+   "hint": "Un sustantivo largo: gente protestando en la calle.",
+   "lid": "b965394559bb"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "cut off",
+    "back": "cortar (la luz, el agua, la llamada); aislar",
+    "example": "Our electricity was cut off."
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "53ea6b657b2b"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The village was {{cut off}} by the snow for three days.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "hint": "Dos palabras: quedarse aislado (participio igual que el presente).",
+   "lid": "19e41162fbdc"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "do up",
+    "back": "reformar, arreglar (una casa); abrocharse",
+    "example": "They're doing up an old house."
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "db827e7cd48b"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "They bought an old cottage and they're going to {{do it up}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "hint": "Tres palabras, con «it» en medio: reformarla.",
+   "lid": "e394deddcae7"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "get sb down",
+    "back": "deprimir, desanimar a alguien",
+    "example": "This weather gets me down."
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "d062877b949e"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "All this grey weather is starting to {{get me down}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "hint": "Tres palabras, con «me» en medio: deprimirme.",
+   "lid": "b42aef8de176"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "stand for",
+    "back": "significar (unas siglas); representar; tolerar",
+    "example": "What does UN stand for?"
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "40ed2973825e"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "What do the letters BBC {{stand for}}?",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "hint": "Dos palabras: lo que significan unas siglas.",
+   "lid": "f1078135725f"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "tear down",
+    "back": "derribar, demoler",
+    "example": "They tore down the old cinema."
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "14dc595c88e9"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "They're going to {{tear down}} the old factory and build flats.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "hint": "Dos palabras: demoler un edificio.",
+   "lid": "c1e6342a9160"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "set in",
+    "back": "instalarse, empezar y durar (mal tiempo, invierno)",
+    "example": "The rain has set in for the day."
+   },
+   "tags": [
+    "phrasal verbs",
+    "clima"
+   ],
+   "lid": "455a5dadbba3"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "It looks as if the rain has {{set in}} for the whole afternoon.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "clima"
+   ],
+   "hint": "Dos palabras: ha llegado para quedarse.",
+   "lid": "11594823dd4b"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "put sth down to",
+    "back": "atribuir algo a",
+    "example": "I put his mistakes down to tiredness."
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "ad6ac8fc0682"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "She {{put her success down to}} hard work.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "hint": "Cinco palabras, en pasado, con «her success» en medio: atribuir.",
+   "lid": "ecc7c24af6c0"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "under the weather",
+    "back": "pachucho, un poco enfermo",
+    "example": "I'm feeling under the weather."
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "lid": "9454d750a7f0"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "I won't go to work today; I'm feeling a bit {{under the weather}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "hint": "Expresión de tres palabras relacionada con el tiempo: encontrarse mal.",
+   "lid": "381b037e2faf"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "have a good / bad effect on",
+    "back": "tener un efecto bueno / malo en",
+    "example": "Exercise has a good effect on your mood."
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "lid": "4f2d2d2dee68"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Lack of sleep can {{have a bad effect on}} your health.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "hint": "Cinco palabras: perjudicar.",
+   "lid": "47cd374a28e3"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "cause a bad / good effect on",
+    "back": "causar un efecto malo / bueno en (lo más natural: «have an effect on»)",
+    "example": "Pollution has a bad effect on wildlife."
+   },
+   "tags": [
+    "expresiones",
+    "confusiones"
+   ],
+   "lid": "fc359b65066a"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Smoking has a very bad {{effect}} on your lungs.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones",
+    "confusiones"
+   ],
+   "hint": "Un sustantivo: «efecto» (ojo, no es el verbo «affect»).",
+   "lid": "7848c27a3a1f"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "take / have a look (at)",
+    "back": "echar un vistazo (a)",
+    "example": "Can you have a look at this?"
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "lid": "4a93dcdfdf16"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Could you {{have a look}} at my essay before I hand it in?",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "hint": "Tres palabras: echar un vistazo.",
+   "lid": "fc686d6bdb9e"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "take a long time to",
+    "back": "tardar mucho en",
+    "example": "It took a long time to get there."
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "lid": "6f376c9c1a36"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "It {{took a long time}} to find a parking space.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "hint": "Cuatro palabras, en pasado: se tardó mucho.",
+   "lid": "568f72f0a463"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "a waste of time",
+    "back": "una pérdida de tiempo",
+    "example": "That meeting was a waste of time."
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "lid": "6f6523162c02"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Waiting for him was {{a waste of time}}; he never came.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "hint": "Cuatro palabras: no sirvió para nada.",
+   "lid": "f59f6a7fc4c3"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "in sight of",
+    "back": "a la vista de",
+    "example": "We camped in sight of the sea."
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "lid": "829992058178"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "At last we were {{in sight of}} the coast.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "hint": "Tres palabras: ya se podía ver.",
+   "lid": "cd5fa6fd83f6"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "lose control of",
+    "back": "perder el control de",
+    "example": "He lost control of the car."
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "lid": "c20e984ca219"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The driver {{lost control of}} the car on the icy road.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "hint": "Tres palabras, en pasado: no pudo dominar el coche.",
+   "lid": "a03bd8ae36f4"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "come to an end",
+    "back": "llegar a su fin, terminar",
+    "example": "All good things come to an end."
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "lid": "f563039aa494"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "The summer holidays have {{come to an end}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "hint": "Cuatro palabras, participio: terminar.",
+   "lid": "c56fb5cb4d5e"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "run over",
+    "back": "atropellar",
+    "example": "He was run over by a bus."
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "13276bfe731c"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Be careful crossing the road or you could get {{run over}}.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "hint": "Dos palabras: lo que puede hacerte un coche.",
+   "lid": "557cd075e56e"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "keep up (with)",
+    "back": "seguir el ritmo; mantener",
+    "example": "Slow down, I can't keep up!"
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "e9cb51886780"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "You're walking so fast that I can't {{keep up}} with you.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "hint": "Dos palabras: ir al mismo ritmo.",
+   "lid": "278d6eab3caf"
+  },
+  {
+   "type": "classic",
+   "d": {
+    "front": "make for (= contribuir a)",
+    "back": "contribuir a, dar como resultado (además de «dirigirse a»)",
+    "example": "Good communication makes for a happy team."
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "c0fe7d103b01"
+  },
+  {
+   "type": "cloze",
+   "d": {
+    "text": "Regular breaks {{make for}} better concentration.",
+    "idx": 0,
+    "ignoreAccents": true,
+    "typo": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "hint": "Dos palabras: dar como resultado.",
+   "lid": "7e2b8cb630f4"
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "poco profundo",
+    "fo": "shallow",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "vocabulario"
+   ],
+   "lid": "1c25c007fdf5"
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "extinto",
+    "fo": "extinct",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "medio ambiente"
+   ],
+   "lid": "b2aef13f5f3b"
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "manifestación",
+    "fo": "demonstration",
+    "dir": "both",
+    "alts": "protest",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "vocabulario"
+   ],
+   "lid": "3ab48d2d9f0b"
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "pachucho, un poco enfermo",
+    "fo": "under the weather",
+    "dir": "both",
+    "alts": "",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "lid": "dd1a17add5ae"
+  },
+  {
+   "type": "write",
+   "d": {
+    "es": "una pérdida de tiempo",
+    "fo": "a waste of time",
+    "dir": "both",
+    "alts": "waste of time",
+    "ignoreAccents": true,
+    "ignoreCase": true,
+    "firstLetter": false,
+    "typo": true
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "lid": "15f1f14b986c"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "The concert was ___ because the singer was ill.",
+    "opts": [
+     "called off",
+     "called for",
+     "put out",
+     "cut off"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "phrasal verbs",
+    "confusiones"
+   ],
+   "lid": "e05bf8587a88"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "«This job is getting me down» significa…",
+    "opts": [
+     "me está desanimando",
+     "me está despidiendo",
+     "me está cansando la espalda",
+     "me está gustando"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "088766dace3f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "What does «call for» mean in «The report calls for urgent action»?",
+    "opts": [
+     "exige",
+     "cancela",
+     "telefonea",
+     "aplaza"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "32abc293d195"
+  },
+  {
+   "type": "match",
+   "d": {
+    "pairs": [
+     [
+      "put out",
+      "apagar"
+     ],
+     [
+      "call off",
+      "cancelar"
+     ],
+     [
+      "tear down",
+      "derribar"
+     ],
+     [
+      "run over",
+      "atropellar"
+     ],
+     [
+      "keep up",
+      "seguir el ritmo"
+     ]
+    ]
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "7f6536d2eb36"
+  },
+  {
+   "type": "match",
+   "d": {
+    "pairs": [
+     [
+      "die down",
+      "amainar"
+     ],
+     [
+      "clear up",
+      "despejarse"
+     ],
+     [
+      "set in",
+      "instalarse (mal tiempo)"
+     ],
+     [
+      "cut off",
+      "cortar, aislar"
+     ],
+     [
+      "stand for",
+      "significar"
+     ]
+    ]
+   },
+   "tags": [
+    "phrasal verbs"
+   ],
+   "lid": "ef5314dd22c8"
+  },
+  {
+   "type": "order",
+   "d": {
+    "text": "The meeting was a complete waste of time",
+    "trans": "La reunión fue una completa pérdida de tiempo",
+    "traps": false
+   },
+   "tags": [
+    "expresiones"
+   ],
+   "lid": "5a80c37c42eb"
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to tear",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "tear"
+     ],
+     [
+      "Pasado",
+      "tore"
+     ],
+     [
+      "Participio",
+      "torn"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ],
+   "lid": "27b8e1fb6a4e"
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to stand",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "stand"
+     ],
+     [
+      "Pasado",
+      "stood"
+     ],
+     [
+      "Participio",
+      "stood"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ],
+   "lid": "14ac17dec793"
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to lose",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "lose"
+     ],
+     [
+      "Pasado",
+      "lost"
+     ],
+     [
+      "Participio",
+      "lost"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ],
+   "lid": "03d8ae82de21"
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to cut",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "cut"
+     ],
+     [
+      "Pasado",
+      "cut"
+     ],
+     [
+      "Participio",
+      "cut"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ],
+   "lid": "844886bb36bf"
+  },
+  {
+   "type": "conj",
+   "d": {
+    "verb": "to keep",
+    "tense": "Formas irregulares",
+    "rows": [
+     [
+      "Infinitivo",
+      "keep"
+     ],
+     [
+      "Pasado",
+      "kept"
+     ],
+     [
+      "Participio",
+      "kept"
+     ]
+    ]
+   },
+   "tags": [
+    "verbos irregulares"
+   ],
+   "lid": "21a2c43d2e00"
   }
  ]
 }
