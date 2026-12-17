@@ -5,5 +5,12 @@
   "emoji": "🇬🇧",
   "desc": "Phrasal verbs, viajes, cocina, clima, compras…",
   "count": 314
+ },
+ {
+  "file": "examen-cisco.json",
+  "name": "Examen Cisco",
+  "emoji": "📝",
+  "desc": "Tema 4 · Evaluación de programas · tipo test",
+  "count": 98
  }
 ]

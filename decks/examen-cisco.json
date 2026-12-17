@@ -1,0 +1,1764 @@
+{
+ "app": "flashcards-deck",
+ "v": 1,
+ "name": "Examen Cisco",
+ "emoji": "📝",
+ "color": "#0a84ff",
+ "lang": "es-ES",
+ "cards": [
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad principal de la evaluación de un programa de intervención?",
+    "opts": [
+     "Poner una nota a los participantes del programa.",
+     "Comprobar si el programa consigue los objetivos propuestos y valorar su calidad.",
+     "Controlar únicamente el trabajo de los profesionales.",
+     "Comparar a los participantes entre sí."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "d3bcf237ca65"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuándo se realiza la evaluación formativa?",
+    "opts": [
+     "Antes de comenzar el programa.",
+     "Únicamente cuando termina el programa.",
+     "Durante el desarrollo del programa, para introducir mejoras.",
+     "Después de entregar los resultados finales."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "2e596943214c"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué diferencia existe entre la evaluación y la calificación?",
+    "opts": [
+     "Son exactamente lo mismo.",
+     "La evaluación es más amplia y la calificación expresa una valoración mediante una nota o resultado.",
+     "La calificación sirve para mejorar los programas y la evaluación solo para poner notas.",
+     "La evaluación solo se realiza al alumnado."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "2a82bfdec642"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son los tres tipos de evaluación según el momento en que se realizan?",
+    "opts": [
+     "Interna, externa y mixta.",
+     "Global, parcial y final.",
+     "Diagnóstica, formativa y sumativa.",
+     "Inicial, procesual y final."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "85cc901f0fd6"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿A quién va dirigida la evaluación de un programa de intervención?",
+    "opts": [
+     "Únicamente a los responsables del programa.",
+     "Exclusivamente a los profesionales que lo aplican.",
+     "A los responsables, aplicadores, beneficiarios, empresas y sociedad.",
+     "Solamente a las personas que reciben la intervención."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "1047ef70ffea"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son los tipos de evaluación según el momento en que se realizan?",
+    "opts": [
+     "Inicial, procesual y final.",
+     "Global, parcial y sumativa.",
+     "Interna, externa y mixta."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "37fe554946d2"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza a la evaluación formativa?",
+    "opts": [
+     "Se realiza antes de comenzar el proceso.",
+     "Se realiza únicamente al finalizar el programa.",
+     "Se realiza durante el proceso para orientar y mejorar su desarrollo."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "81077546b4c6"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad principal de la evaluación de un programa de intervención?",
+    "opts": [
+     "Identificar los aspectos positivos, negativos y mejorables del programa.",
+     "Establecer una nota final para los participantes.",
+     "Comprobar únicamente si se han utilizado todos los recursos disponibles."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "681820158c0f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué aspectos deben tenerse en cuenta al evaluar un programa de intervención?",
+    "opts": [
+     "Únicamente los resultados obtenidos.",
+     "Las necesidades, el diseño, la planificación, la aplicación y los resultados del programa.",
+     "Solamente la opinión de los profesionales."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "2ee25a2f5b80"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué tipos de evaluación existen según el sujeto que la realiza?",
+    "opts": [
+     "Inicial, procesual y final.",
+     "Global, parcial y sumativa.",
+     "Autoevaluación, heteroevaluación y coevaluación."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "8aaa4eff9c23"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según la distinción conceptual planteada por De la Orden (1989) en el tema, ¿qué rasgo esencial diferencia a la evaluación frente a la investigación educativa?",
+    "opts": [
+     "Busca formular leyes y teorías generalizables a otros contextos educativos",
+     "Se centra en un fenómeno particular para tomar decisiones inmediatas",
+     "Exige una aplicación inmediata en el aula y rechaza cualquier juicio de valor",
+     "Se limita a expresar cuantitativa o cualitativamente los logros del alumno"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "f882b41af851"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el cuadro de definiciones sobre evaluación de programas, ¿qué autor o autores la conciben como un examen sistemático de los acontecimientos durante su aplicación y sus consecuencias, con el fin de mejorar tanto ese programa como otros de propósito similar?",
+    "opts": [
+     "Ralph Tyler (1950), al centrarse en el grado de realización de los objetivos educativos.",
+     "Michael Scriven (1980), al reducirla a determinar el valor y la calidad de algo.",
+     "Lee Cronbach y colaboradores (1980), al enfocarse en el proceso y su transferencia.",
+     "Ramón Pérez Juste (2000), al vincularla exclusivamente con la mejora del personal implicado."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "1c707dbbc03e"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "De acuerdo con la tabla comparativa entre evaluación formativa y evaluación sumativa de un programa, ¿en qué aspecto comparten exactamente las mismas exigencias de diseño?",
+    "opts": [
+     "En requerir medidas válidas y fiables, muestreo suficiente y resultados a tiempo.",
+     "En realizar una recogida de información frecuente a lo largo de todo el proceso.",
+     "En dirigirse principalmente a los consumidores potenciales para certificar la calidad.",
+     "En ser ejecutadas preferentemente por un evaluador externo ajeno al profesorado."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "29b468ace3e4"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En la evaluación de programas de intervención, ¿qué finalidad cumple específicamente la denominada «función psicológica y sociopolítica»?",
+    "opts": [
+     "Ejercer la autoridad institucional para acreditar y sancionar el cumplimiento normativo.",
+     "Motivar conductas deseadas, promover apoyo público y difundir actividades especiales.",
+     "Delimitar los objetivos operativos del programa cuando no están bien articulados.",
+     "Contrastar las diferencias entre el diseño teórico del programa y su aplicación real."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "97cc3e5b3826"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el modelo de «Evaluación Respondiente» de Stake (de enfoque naturista y doce pasos interactivos), ¿qué procedimiento específico se realiza inmediatamente antes de presentar los resultados a las audiencias?",
+    "opts": [
+     "Enunciar las metas del programa en términos de conducta observable y medible.",
+     "Evaluar los ritmos del programa mediante el juicio exclusivo de expertos externos.",
+     "Elaborar informes finales diferenciados antes de consultar a los participantes.",
+     "Validar la información recogida contrastándola con los distintos grupos implicados."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "5b31931bef42"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La característica que diferencia principalmente la evaluación de la investigación educativa es que la evaluación:",
+    "opts": [
+     "Utiliza metodologías menos sistemáticas.",
+     "Persigue conocimiento generalizable.",
+     "Está orientada a la toma de decisiones sobre una realidad concreta.",
+     "Se basa principalmente en métodos cualitativos."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "ca08acf89290"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según Pérez Juste, la evaluación de programas requiere información:",
+    "opts": [
+     "Subjetiva y flexible.",
+     "Rigurosa, válida y fiable.",
+     "Exclusivamente cualitativa.",
+     "Recogida al final del proceso."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "34e3f4abb99b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Una evaluación formativa difiere de una sumativa porque la primera:",
+    "opts": [
+     "Analiza el grado de consecución de los objetivos.",
+     "Facilita la toma de decisiones durante la implementación del programa.",
+     "Valora la rentabilidad de la intervención.",
+     "Determina la continuidad o cancelación del programa."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7223f5a8c2e3"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La evaluación externa aporta principalmente:",
+    "opts": [
+     "Mayor conocimiento contextual.",
+     "Mayor independencia en los juicios emitidos.",
+     "Mejor acceso a la información informal.",
+     "Mayor implicación emocional."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "637e6d5951d1"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según la procedencia de los evaluadores, la evaluación puede ser:",
+    "opts": [
+     "Inicial o final.",
+     "Global o parcial.",
+     "Interna, externa, mixta o autoevaluación.",
+     "Diagnóstica o sumativa."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "af87546deb14"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué se entiende por evaluación?",
+    "opts": [
+     "Un proceso para asignar calificaciones a los estudiantes.",
+     "Un proceso de recogida de información para determinar el valor y la calidad de algo y tomar decisiones.",
+     "Una técnica de observación exclusivamente educativa.",
+     "Un procedimiento de investigación científica generalizable."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "da8fa9bd59ef"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál de las siguientes funciones corresponde a la evaluación formativa?",
+    "opts": [
+     "Certificar la calidad final del programa.",
+     "Rendir cuentas una vez finalizado el programa.",
+     "Recoger información durante el desarrollo para introducir mejoras.",
+     "Determinar el impacto económico exclusivamente."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "e915143ac9e6"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el momento en que se realiza, la evaluación diagnóstica es:",
+    "opts": [
+     "Final.",
+     "Inicial.",
+     "Procesual.",
+     "De impacto."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "c6d2d42c9838"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál de los siguientes aspectos forma parte de la evaluación de programas?",
+    "opts": [
+     "Únicamente los resultados finales.",
+     "Solo las necesidades iniciales.",
+     "Las necesidades, el diseño, la implementación, el proceso y los resultados.",
+     "Exclusivamente el trabajo de los profesionales implicados."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "4856392ff71f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué tipo de evaluación realiza el propio alumno sobre su aprendizaje?",
+    "opts": [
+     "Heteroevaluación.",
+     "Coevaluación.",
+     "Evaluación externa.",
+     "Autoevaluación."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "2cb4c9f0b4ed"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué es la coevaluación?",
+    "opts": [
+     "La evaluación realizada conjuntamente por profesor y alumno.",
+     "La evaluación que realiza una persona sobre sí misma.",
+     "La evaluación realizada exclusivamente por la Administración Educativa.",
+     "La evaluación realizada únicamente por un experto independiente."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "33d15b72e87a"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué diferencia fundamental existe entre evaluación e investigación?",
+    "opts": [
+     "La investigación busca decisiones inmediatas y la evaluación de leyes generales.",
+     "Ambas tienen como finalidad exclusiva obtener calificaciones.",
+     "La evaluación busca valorar y tomar decisiones sobre un fenómeno particular; la investigación busca conocimiento generalizable.",
+     "La evaluación no necesita recoger información sistemática."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "313ab479a450"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según Ralph Tyler, ¿en qué debe centrarse principalmente la evaluación?",
+    "opts": [
+     "En determinar si se han cumplido los objetivos educativos.",
+     "En conocer exclusivamente la satisfacción de los beneficiarios.",
+     "En estudiar las opiniones de los evaluadores externos.",
+     "En analizar únicamente los recursos económicos utilizados."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "9bdbf7326d91"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad principal de la evaluación de un programa de intervención?",
+    "opts": [
+     "Asignar una calificación a los participantes.",
+     "Comprobar si consigue las necesidades y cambios previstos y con qué calidad.",
+     "Controlar exclusivamente el trabajo de los profesionales.",
+     "Determinar únicamente el coste económico del programa."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "69d8cde5d13a"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Una evaluación realizada al comienzo de un programa para identificar necesidades y conocer la situación de partida es:",
+    "opts": [
+     "Evaluación sumativa.",
+     "Evaluación procesual.",
+     "Evaluación de impacto.",
+     "Evaluación inicial o diagnóstica."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "22e1a38703aa"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad principal de la evaluación de un programa de intervención?",
+    "opts": [
+     "Determinar únicamente la calificación de los participantes.",
+     "Comprobar si consigue los cambios previstos y con qué calidad.",
+     "Investigar conocimientos que puedan generalizarse a otras situaciones.",
+     "Controlar exclusivamente el trabajo de los profesionales."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "34c98f9c985f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza principalmente a la evaluación formativa de un programa?",
+    "opts": [
+     "Valorar la eficacia del programa cuando ha terminado.",
+     "Certificar la calidad definitiva del programa.",
+     "Recoger información durante el desarrollo para introducir mejoras.",
+     "Determinar exclusivamente el impacto final del programa."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "8640ac831b1f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué afirmaciones sobre la evaluación de programas son correctas?",
+    "opts": [
+     "Permite conocer las necesidades que originan el programa.",
+     "Analiza la planificación y los recursos necesarios.",
+     "Valora los resultados y el impacto del programa.",
+     "Todas son correctas."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "bbef9b2c6c63"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál de las siguientes afirmaciones sobre los destinatarios de la evaluación es correcta?",
+    "opts": [
+     "La evaluación está dirigida exclusivamente a los responsables del programa.",
+     "Los beneficiarios son los únicos destinatarios de la evaluación.",
+     "Las empresas y la sociedad no forman parte de los grupos destinatarios.",
+     "Todas son falsas."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "a7f4589686e0"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué término se define como la verificación de resultados sin llegar a emitir una valoración sobre ellos?",
+    "opts": [
+     "Medición",
+     "Estimación",
+     "Seguimiento",
+     "Control"
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "a2e2901ceddd"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es una característica propia de la evaluación sumativa frente a la formativa?",
+    "opts": [
+     "Su propósito principal es mejorar el programa durante su ejecución",
+     "Su realización por parte de un evaluador externo",
+     "La recogida frecuente de información sobre el terreno",
+     "Su audiencia principal son los administradores y el personal del programa."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7904e071b23b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué modalidad combina la evaluación interna y la externa para contrastar divergencias o concordancias?",
+    "opts": [
+     "Autoevaluación",
+     "Evaluación mixta (o coevaluación)",
+     "Evaluación de impacto",
+     "Evaluación procesual"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "d6640967d695"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿A qué error o vicio de la evaluación corresponde el «principio de indeterminación» descrito en el tema?",
+    "opts": [
+     "A evaluar sin criterios previos («tirar el dardo y poner la diana después»)",
+     "A convertir la evaluación en un trámite formal y rutinario",
+     "A la relación inversa entre exactitud y amplitud al captar la realidad sociocultural",
+     "A confundir los intereses de los distintos niveles implicados"
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "ccb67290a90b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué rasgo distingue el enfoque de «evaluación respondiente» de Stake frente al enfoque orientado al logro de objetivos de Tyler?",
+    "opts": [
+     "La formulación exclusiva de metas en términos de conducta observable en cinco fases fijas",
+     "La asunción de la pluralidad de valores y un orden no lineal e iterativo.",
+     "La renuncia a contrastar la información con los grupos implicados",
+     "La restricción del análisis únicamente a los resultados finales cuantitativos."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "5bb3e5b8f0cd"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La evaluación inicial es:",
+    "opts": [
+     "Diagnóstica, pronóstica y previsora",
+     "Orientadora, reguladora y motivadora",
+     "Integradora, promocional y acreditativa",
+     "Diagnóstica, orientadora e integradora"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "1cab8ab9857d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué es la investigación?",
+    "opts": [
+     "Es un proceso que busca información para la valoración y la toma de decisiones inmediatas.",
+     "Es la expresión cualitativa o cuantitativa del juicio de valor que emitimos sobre la actividad y logros del alumno.",
+     "Es un procedimiento que busca conocimiento generalizable y conclusiones, no tiene una aplicación inmediata.",
+     "Es una actividad inherente a toda actividad humana intencional, cuyo objetivo es determinar el valor de algo."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "5d9867c45773"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según la procedencia de los evaluadores, la evaluación puede ser:",
+    "opts": [
+     "Formativa, sumativa o de impacto",
+     "Externa, interna, mixta o autoevaluación",
+     "Inicial, procesual o final",
+     "Inicial, formativa o externa"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7c64b5fa2341"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según Scriven (1980), la evaluación de programas es:",
+    "opts": [
+     "“El proceso para determinar en qué medida los objetivos educativos han sido realizados”",
+     "“El proceso de determinar el valor y la calidad de algo, siendo las evaluaciones el resultado de dicho proceso”",
+     "“Un examen sistemático de los acontecimientos que ocurren durante el proceso de aplicación de un programa y las consecuencias que derivan del mismo, con el fin de ayudar a su mejora y a la de otros programas”",
+     "“El proceso sistemático de recogida de información rigurosa orientado a valorar la calidad y los logros de un programa, como base para la posterior toma de decisiones de mejora”"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "740827f59912"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La finalidad de la evaluación es:",
+    "opts": [
+     "Comprobar si un plan, proyecto o un programa, elaborado para dar respuesta a unas necesidades determinadas y producir el cambio pretendido lo consigue y la calidad con que lo haga.",
+     "Motivar e incentivar una conducta deseada, promover apoyo público e incrementar el conocimiento de unas actividades especiales",
+     "Proporcionar un plan preciso de evaluación que incluya estrategias de información y formación para lograr la colaboración e implicación de todos.",
+     "Informar a todos los implicados en la institución y en el programa de la intención de la evaluación, de sus objetivos y de los ámbitos en los que se va a centrar."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "39185f639a35"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué es la evaluación?",
+    "opts": [
+     "El proceso de establecer normas.",
+     "El proceso de transmitir información.",
+     "El proceso de determinar el valor y la calidad de algo.",
+     "El proceso de organizar actividades."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "dddbed54d924"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué aspectos se deben evaluar?",
+    "opts": [
+     "El grado de desarrollo de las capacidades.",
+     "La adquisición de capacidades, procedimientos y actividades.",
+     "Los agentes, los procesos y los resultados.",
+     "Todas las anteriores."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "393fbda09ec2"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es el objetivo principal de la evaluación?",
+    "opts": [
+     "Determinar el valor de algo mediante una actividad sistemática.",
+     "Realizar actividades humanas sin planificación.",
+     "Conseguir resultados sin analizar el proceso.",
+     "Identificar únicamente los errores cometidos."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "fe724731b652"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué es la investigación?",
+    "opts": [
+     "Es un procedimiento simple sin ningún fin.",
+     "Es un procedimiento que busca conocimiento generalizable, conclusiones y no tiene aplicación inmediata.",
+     "Es una manera de buscar información y tarda mucho su proceso.",
+     "Es un procedimiento que no busca conocimiento, solo conclusiones."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "e9ff23dc7297"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad de la evaluación formativa?",
+    "opts": [
+     "Valorar únicamente los resultados finales del programa.",
+     "Recoger información durante el desarrollo del programa para introducir mejoras y cambios.",
+     "Determinar si se han alcanzado los objetivos al finalizar el programa.",
+     "Comparar los resultados de diferentes programas."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "9a515222bd32"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza principalmente a la evaluación formativa?",
+    "opts": [
+     "Valorar los resultados finales.",
+     "Introducir mejoras durante el programa.",
+     "Comprobar el impacto social.",
+     "Justificar los recursos económicos."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "59cb03302abc"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué tipo de evaluación realizan profesionales del centro que no participan en el programa?",
+    "opts": [
+     "Externa.",
+     "Mixta.",
+     "Autoevaluación.",
+     "Interna."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "06b7744cffa2"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Confundir los datos numéricos con la valoración de los resultados se denomina:",
+    "opts": [
+     "Subjetivismo.",
+     "Sectarismo.",
+     "Identificación de la medida con la evaluación.",
+     "Burocratización."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "9e9bf718f5a7"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza al principio de indeterminación?",
+    "opts": [
+     "A mayor exactitud, menor amplitud del conocimiento.",
+     "A mayor participación, menor objetividad.",
+     "A mayor información, mayor subjetividad.",
+     "A menor planificación, mayor precisión."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "200b73511422"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué función busca conseguir mejores resultados utilizando el mínimo de recursos?",
+    "opts": [
+     "Sistematizadora.",
+     "Adaptativa.",
+     "Motivadora.",
+     "Optimizadora."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "b7e7fe290e90"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad principal del Aprendizaje Basado en Problemas (ABP)?",
+    "opts": [
+     "Transmitir los conocimientos mediante explicaciones del profesor.",
+     "Desarrollar aprendizajes activos a través de la resolución de problemas.",
+     "Evaluar los conocimientos mediante pruebas individuales.",
+     "Fomentar el aprendizaje mediante la memorización de contenidos."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "0240f5c541e8"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el modelo Flipped Classroom o clase invertida, ¿qué actividad se realiza principalmente fuera del aula?",
+    "opts": [
+     "La resolución de dudas mediante un debate grupal.",
+     "La realización de actividades cooperativas.",
+     "El visionado de materiales digitales para trabajar los contenidos.",
+     "La reflexión colectiva sobre los aprendizajes adquiridos."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7675eaa5415d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza al aprendizaje cooperativo?",
+    "opts": [
+     "La realización de actividades individuales con objetivos personales.",
+     "La transmisión de conocimientos por parte del docente.",
+     "La distribución de tareas sin interacción entre los integrantes.",
+     "La consecución de un objetivo común mediante el trabajo conjunto."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "ba1a7e61bfec"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En un Scape Room educativo, ¿qué función cumplen las pistas preparadas por el docente?",
+    "opts": [
+     "Facilitar la resolución de los retos cuando el alumnado necesita ayuda.",
+     "Sustituir las actividades relacionadas con los contenidos curriculares.",
+     "Establecer las calificaciones finales de los participantes.",
+     "Organizar los grupos según el nivel de conocimientos."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "136512ec70c4"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es uno de los beneficios del Aprendizaje Basado en Proyectos?",
+    "opts": [
+     "Favorecer exclusivamente el aprendizaje individual.",
+     "Desarrollar habilidades de colaboración y toma de decisiones.",
+     "Centrar el aprendizaje en la memorización de contenidos.",
+     "Trabajar las distintas áreas de forma independiente."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "d87f231f619f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La característica que distingue la evaluación de la medición es:",
+    "opts": [
+     "La cuantificación de los resultados obtenidos.",
+     "La emisión de juicios de valor fundamentados que orientan la toma de decisiones.",
+     "El registro sistemático de datos durante la intervención.",
+     "La comprobación de los resultados alcanzados."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "0a88d769feab"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La evaluación formativa tiene como finalidad principal:",
+    "opts": [
+     "Certificar la calidad del programa una vez finalizado.",
+     "Valorar la repercusión del programa sobre el entorno.",
+     "Identificar las necesidades existentes antes de iniciar el programa.",
+     "Proporcionar información durante el desarrollo del programa para introducir mejoras."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "a52e780211eb"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La evaluación externa se caracteriza por:",
+    "opts": [
+     "Ser realizada por profesionales ajenos a la institución que se evalúa.",
+     "Ser realizada exclusivamente por los responsables del programa.",
+     "Combinar la participación de evaluadores internos y externos.",
+     "Ser realizada por los propios participantes sobre sus actuaciones."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "fa06a596debf"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En la evaluación de programas de intervención, el sectarismo consiste en:",
+    "opts": [
+     "Reducir la evaluación a la cuantificación de los resultados.",
+     "Confundir los diferentes niveles y objetos de evaluación.",
+     "Introducir parcialidad en la selección y difusión de la información debido a prejuicios o intereses.",
+     "Establecer los criterios de evaluación después de finalizar el programa."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "e8834ad224d4"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Los destinatarios de la evaluación de un programa de intervención son:",
+    "opts": [
+     "Los profesionales encargados de ejecutar el programa.",
+     "Los diferentes grupos implicados en el programa, sus beneficiarios y la sociedad.",
+     "Los responsables institucionales que financian el programa.",
+     "Los evaluadores encargados de analizar los resultados."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "5b7200040da8"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el marco de la intervención educativa, ¿cuál es la característica principal que distingue a la calificación respecto a la evaluación?",
+    "opts": [
+     "Es un proceso global e integral que abarca el análisis del contexto y la toma de decisiones institucionales.",
+     "Consiste exclusivamente en la expresión cualitativa o cuantitativa del juicio de valor sobre los logros del alumno.",
+     "Se realiza de forma externa al centro educativo mediante la Administración Educativa.",
+     "Constituye la fase previa del diagnóstico orientada a prever las necesidades del programa."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "4f8484b80c1e"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad primordial de la evaluación formativa durante el desarrollo de un programa?",
+    "opts": [
+     "Certificar formalmente la calidad del programa ante consumidores o audiencias externas.",
+     "Asignar una calificación acreditativa final al alumnado participante para decidir su promoción.",
+     "Recoger información útil y a tiempo para introducir cambios y mejoras en el funcionamiento del programa.",
+     "Evaluar únicamente los costos económicos finales en relación con los beneficios financieros obtenidos."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "091926d42eb0"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el modelo de «Evaluación orientada al logro de los objetivos» de Ralph Tyler, ¿cuál es la primera fase del proceso evaluativo?",
+    "opts": [
+     "Recoger los datos de la realidad mediante observaciones cuantitativas.",
+     "Identificar y enunciar las metas del programa en términos de conducta observable.",
+     "Contrastar los hallazgos con los diferentes grupos de audiencias implicados.",
+     "Seleccionar comités externos y jueces evaluadores independientes."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "e452025a0695"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Dentro del proceso de evaluación de programas, ¿qué aspecto se analiza específicamente en la dimensión de implantación?",
+    "opts": [
+     "La valoración de los efectos secundarios y el retorno económico a largo plazo.",
+     "La adecuación de las estrategias, actividades, secuencias y recursos a la situación de partida.",
+     "El estudio exclusivo del contexto sociocultural anterior al diseño del proyecto.",
+     "La acreditación de la cualificación profesional del personal en el informe de cierre."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "9f98e4ccb555"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué condición previa es indispensable para que la evaluación de un programa de intervención sea factible y rigurosa?",
+    "opts": [
+     "Que el programa haya sido diseñado e implementado por un evaluador externo de forma exclusiva.",
+     "Que los objetivos estén articulados adecuadamente para derivar indicadores medibles y el programa esté aplicado en su mayoría.",
+     "Que la evaluación sea de carácter sumativo y se enfoque únicamente en los rendimientos finales del alumnado.",
+     "Que se hayan eliminado por completo los efectos no planificados durante la ejecución."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "3cf9f6506592"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según Scriven (1980), ¿qué es la evaluación?",
+    "opts": [
+     "Un proceso de recogida de datos cuantitativos para medir resultados.",
+     "Un proceso de determinar el valor y la calidad de algo, cuyo resultado es una valoración.",
+     "Una técnica de control para comprobar si se han cumplido los objetivos.",
+     "Un procedimiento para comparar los resultados económicos de un programa."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "1bcbb62b3f1e"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la principal diferencia entre la evaluación formativa y la evaluación sumativa?",
+    "opts": [
+     "La formativa la realizan siempre evaluadores externos y la sumativa evaluadores internos.",
+     "La formativa se centra en los resultados finales y la sumativa en el desarrollo del programa.",
+     "La formativa busca mejorar el programa durante su desarrollo y la sumativa valorar sus resultados finales.",
+     "Ambas tienen la misma finalidad, pero utilizan diferentes instrumentos de recogida de datos."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "5013ebfee2ba"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza principalmente a la evaluación procesual?",
+    "opts": [
+     "Se realiza antes de comenzar el programa para detectar necesidades.",
+     "Se lleva a cabo durante la ejecución del programa, recogiendo información continua y sistemática.",
+     "Se realiza únicamente al finalizar el programa para valorar sus resultados.",
+     "La llevan a cabo exclusivamente evaluadores externos."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "c1a7f177a46d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué diferencia existe entre la evaluación externa y la evaluación interna?",
+    "opts": [
+     "La externa la realizan los responsables del programa y la interna, personas ajenas a la institución.",
+     "La externa la realizan evaluadores ajenos a la institución y la interna, profesionales de la institución que no intervienen en el programa.",
+     "Ambas las realizan exclusivamente los responsables directos del programa.",
+     "La interna se realiza al finalizar el programa y la externa, antes de iniciarlo."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "4b9a6a6bd1df"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué debe tenerse en cuenta para realizar adecuadamente una evaluación de programas?",
+    "opts": [
+     "Recoger únicamente los resultados finales y compararlos con los objetivos iniciales.",
+     "Centrarse en el trabajo del evaluador y evitar la participación de los beneficiarios.",
+     "Analizar necesidades y contexto, diseño, aplicación y resultados; planificar la recogida de información y utilizarla para orientar decisiones y mejoras.",
+     "Realizar una medición de resultados sin necesidad de analizar el proceso ni las condiciones de aplicación."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "3422024c43f3"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Para qué se evalúa un programa de intervención?",
+    "opts": [
+     "Para elegir el nombre del programa.",
+     "Para valorar su funcionamiento y tomar decisiones de mejora.",
+     "Para preparar la lista de participantes.",
+     "Para organizar el calendario de actividades."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "de3419522c74"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es el primer paso del proceso de evaluación?",
+    "opts": [
+     "Formular juicios.",
+     "Tomar decisiones.",
+     "Presentar los resultados.",
+     "Recoger información."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "4a13d577e31f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿En qué momento se realiza la evaluación inicial o diagnóstica?",
+    "opts": [
+     "Antes de aplicar el programa.",
+     "A mitad del programa.",
+     "Al terminar el programa.",
+     "Durante el seguimiento posterior."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "753af36b8c7f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué se comprueba al analizar los resultados de un programa?",
+    "opts": [
+     "Cómo se redactaron las actividades.",
+     "Qué materiales se eligieron al inicio.",
+     "En qué medida se alcanzaron los objetivos.",
+     "Cómo se asignaron las tareas al equipo."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "61b95c2177cb"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad principal de la evaluación de programas?",
+    "opts": [
+     "Comprobar si el programa responde a las necesidades planteadas y valorar la calidad de sus resultados.",
+     "Establecer una calificación numérica para las personas participantes.",
+     "Controlar exclusivamente el trabajo de los profesionales que aplican el programa.",
+     "Determinar los recursos económicos necesarios para iniciar una intervención."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "800feb3a9687"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza a la evaluación formativa?",
+    "opts": [
+     "Se realiza únicamente cuando el programa ha terminado.",
+     "Se desarrolla desde el inicio y durante la aplicación del programa para introducir mejoras.",
+     "Su finalidad principal es certificar la calidad final del programa.",
+     "Se centra exclusivamente en valorar los resultados económicos."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "bcb51eaeb8fa"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el sujeto que realiza la evaluación, ¿qué es la coevaluación?",
+    "opts": [
+     "La evaluación realizada exclusivamente por el profesor.",
+     "La evaluación realizada por una persona externa a la institución.",
+     "La evaluación realizada conjuntamente por el profesor y el alumno.",
+     "La evaluación que realiza cada alumno sobre su propio aprendizaje."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "8f9062d0aa9a"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué elementos se incluyen en la evaluación de un programa de intervención?",
+    "opts": [
+     "Únicamente los resultados obtenidos al finalizar el programa.",
+     "Solamente los objetivos y los recursos económicos.",
+     "Exclusivamente las actividades desarrolladas por los participantes.",
+     "Las necesidades del contexto, el diseño, la planificación, la aplicación y los resultados del programa."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7b4d7f8a084a"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza a la evaluación sumativa?",
+    "opts": [
+     "Valora la eficacia del programa en su totalidad una vez que ha finalizado.",
+     "Identifica las necesidades iniciales antes de diseñar el programa.",
+     "Recoge información durante el desarrollo para introducir cambios de mejora.",
+     "Se centra en modificar los objetivos antes de comenzar la intervención."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "dba0b3d83da8"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según la evaluación de Scriven (1980), la evaluación es un proceso cuyo objetivo principal es:",
+    "opts": [
+     "Determinar el valor y la calidad de algo, siendo las evaluaciones el resultado de dicho proceso.",
+     "Medir cuantitativamente los conocimientos teóricos del alumnado al final de una etapa escolar.",
+     "Analizar los efectos producidos por una intervención educativa.",
+     "Obtener información para fundamentar decisiones sobre un programa."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7ceae744588b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La función de evaluación formativa se caracteriza por:",
+    "opts": [
+     "Valorar la eficacia global del programa una vez finalizado.",
+     "Comparar los resultados obtenidos con los de otros programas similares.",
+     "Recoger información durante el desarrollo del programa para favorecer su mejora.",
+     "Certificar oficialmente la calidad alcanzada por el programa."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "f33ca5bb1d7d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La calificación puede entenderse como:",
+    "opts": [
+     "Un proceso amplio de valoración y toma de decisiones.",
+     "La recogida sistemática de información para mejorar programas.",
+     "La expresión cualitativa o cuantitativa de un juicio de valor.",
+     "Un procedimiento de investigación educativa."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7e7be16719c3"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La evaluación formativa y sumativa se diferencian fundamentalmente en:",
+    "opts": [
+     "La persona que la realiza.",
+     "La finalidad que persiguen.",
+     "Los instrumentos que utilizan.",
+     "El lugar donde se desarrolla."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "0c19be6da7b5"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La evaluación diagnóstica tiene como propósito principal:",
+    "opts": [
+     "Certificar los resultados alcanzados.",
+     "Comprobar la satisfacción de los participantes.",
+     "Valorar el impacto final del programa.",
+     "Detectar necesidades y conocer la situación de partida."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7e67322e6e05"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son las tres fases secuenciales que integran el proceso de evaluación?",
+    "opts": [
+     "Medir la conducta, aplicar un examen y clasificar a los participantes.",
+     "Obtener información, formular juicios y tomar decisiones.",
+     "Diagnosticar necesidades, sancionar las deficiencias y emitir una certificación."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "8a1be1ee164b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el temario, ¿qué caracteriza a la calificación a diferencia de la evaluación?",
+    "opts": [
+     "Es la expresión cualitativa o cuantitativa del juicio de valor emitido sobre los logros del alumnado.",
+     "Es un proceso amplio y sistemático para determinar el valor general de cualquier actividad humana.",
+     "Es la recogida inicial de necesidades antes de diseñar una intervención."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "a7492a2894ee"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cómo se define un \"programa\" en el ámbito de la evaluación de intervenciones?",
+    "opts": [
+     "Un título formal emitido por la Administración Educativa para acreditar a los alumnos.",
+     "Un conjunto especificado de acciones humanas y recursos materiales organizados para resolver un problema social o personal.",
+     "Un examen sistemático que realiza únicamente un evaluador externo al finalizar un proyecto."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "b66a3dfa7e43"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En las dimensiones de la evaluación, ¿cuáles son los rasgos distintivos de la evaluación formativa?",
+    "opts": [
+     "Su propósito es certificar la calidad del programa y la realiza un evaluador externo.",
+     "Su propósito es mejorar el programa y la lleva a cabo un evaluador interno.",
+     "Su finalidad principal es rendir cuentas a los consumidores potenciales al terminar el proceso."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "032b5d5ff008"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el enfoque de \"Evaluación orientada al logro de los objetivos\" de Ralph Tyler, ¿cuál es la primera fase del proceso?",
+    "opts": [
+     "Identificar y enunciar las metas del programa en términos de conducta observable.",
+     "Elaborar los instrumentos de recogida de datos.",
+     "Interpretar los hallazgos y elaborar recomendaciones de mejora."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7d30d879c3fb"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según su extensión, ¿cómo se clasifica la evaluación?",
+    "opts": [
+     "Inicial y final.",
+     "Interna y externa.",
+     "Global y parcial.",
+     "Formativa y sumativa."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "3aab3af13315"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué funciones tiene la evaluación inicial?",
+    "opts": [
+     "Diagnóstica, pronóstica y previsora.",
+     "Orientadora, reguladora y motivadora.",
+     "Integradora, promocional y acreditativa.",
+     "Administrativa y participativa."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "3f7f0e037d9e"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué dos situaciones se comparan al evaluar un programa de intervención?",
+    "opts": [
+     "La situación familiar y la escolar.",
+     "La situación económica y la social.",
+     "La situación del profesor y del alumno.",
+     "La situación prevista y la situación real."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7898d392d6b5"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según Scriven, ¿en qué consiste la evaluación?",
+    "opts": [
+     "En comprobar únicamente si se han alcanzado los objetivos.",
+     "En determinar el valor y la calidad de algo.",
+     "En establecer nuevas teorías educativas.",
+     "En recoger exclusivamente datos numéricos."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "d702fce81a43"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la primera actuación que debe realizarse al abordar la evaluación de un programa?",
+    "opts": [
+     "Comprobar los resultados finales.",
+     "Valorar la satisfacción de los participantes.",
+     "Estudiar las necesidades y el contexto que han originado el programa.",
+     "Realizar el seguimiento de su aplicación."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "c578bae5f39b"
+  }
+ ]
+}

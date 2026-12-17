@@ -426,7 +426,14 @@ cards.forEach(c => { c.lid = crypto.createHash('md5').update(c.type + JSON.strin
 const deck = { app: 'flashcards-deck', v: 1, name: 'Inglés B2', emoji: '🇬🇧', color: '#5e5ce6', lang: 'en-US', cards };
 fs.mkdirSync(out, { recursive: true });
 fs.writeFileSync(out + '/ingles-b2.json', JSON.stringify(deck, null, 1));
-fs.writeFileSync(out + '/index.json', JSON.stringify([{ file: 'ingles-b2.json', name: deck.name, emoji: deck.emoji, desc: 'Phrasal verbs, viajes, cocina, clima, compras…', count: cards.length }], null, 1));
+{ // actualiza solo la entrada de este mazo en el índice de la Biblioteca
+  const idxFile = out + '/index.json';
+  const idx = fs.existsSync(idxFile) ? JSON.parse(fs.readFileSync(idxFile, 'utf8')) : [];
+  const entry = { file: 'ingles-b2.json', name: deck.name, emoji: deck.emoji, desc: 'Phrasal verbs, viajes, cocina, clima, compras…', count: cards.length };
+  const i = idx.findIndex(x => x.file === entry.file);
+  if (i >= 0) idx[i] = entry; else idx.push(entry);
+  fs.writeFileSync(idxFile, JSON.stringify(idx, null, 1));
+}
 const byType = cards.reduce((a, c) => (a[c.type] = (a[c.type] || 0) + 1, a), {});
 console.log(cards.length, JSON.stringify(byType));
 // comprobaciones
