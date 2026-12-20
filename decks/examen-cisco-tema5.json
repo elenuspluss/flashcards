@@ -1,0 +1,1147 @@
+{
+ "app": "flashcards-deck",
+ "v": 1,
+ "name": "Examen Cisco · Tema 5",
+ "emoji": "📗",
+ "color": "#30d158",
+ "lang": "es-ES",
+ "cards": [
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es uno de los principales objetivos de la educación inclusiva?",
+    "opts": [
+     "Atender exclusivamente al alumnado con NEEs.",
+     "Garantizar la equidad y la calidad educativa para todos.",
+     "Separar al alumnado según sus capacidades.",
+     "Priorizar los resultados académicos individuales."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "1376cb499da2"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la primera etapa del proceso de aplicación del Index for Inclusion?",
+    "opts": [
+     "Elaboración de un plan de mejora escolar.",
+     "Evaluación del proceso del Index.",
+     "Implementación de los aspectos susceptibles de desarrollo.",
+     "Inicio del proceso del Index."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "b2d0eb9be28b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la principal diferencia entre integración e inclusión?",
+    "opts": [
+     "La integración se dirige a todos los alumnos y la inclusión solo a los alumnos con NEE.",
+     "Ambas tienen exactamente los mismos objetivos.",
+     "La integración se centra en el alumno, mientras que la inclusión implica transformar el centro y la comunidad educativa.",
+     "La inclusión se centra exclusivamente en los profesores de apoyo."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "999e01869cd6"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es el objetivo principal de la herramienta HORA?",
+    "opts": [
+     "Evaluar únicamente el rendimiento académico del alumnado.",
+     "Clasificar a los alumnos según sus necesidades educativas.",
+     "Analizar la realidad del centro y orientar posibles planes de mejora inclusiva.",
+     "Sustituir las funciones del profesorado de apoyo."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "6faa70aed19f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿En cuántas fases se estructura la Guía REINE?",
+    "opts": [
+     "Tres fases.",
+     "Cinco fases.",
+     "Cuatro fases.",
+     "Seis fases."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "d447a8aa05d6"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el cuadro comparativo del tema entre el enfoque de la integración y el de la inclusividad, ¿qué rasgo diferencia al modelo inclusivo frente al integrador?",
+    "opts": [
+     "Se percibe como una innovación dirigida específicamente al alumnado con NEE",
+     "Plantea un currículo común y concibe el proceso como reforma educativa",
+     "Configura la práctica educativa alrededor de un continuo de integración",
+     "Centra la intervención en el alumno mediante servicios de apoyo externo"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "8c7710a00d52"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el Plan Nacional de Educación Especial de 1978, ¿qué implicación concreta se asocia al principio de «normalización de servicios»?",
+    "opts": [
+     "Aplicar directamente el principio de normalización al ámbito de la educación",
+     "Garantizar una enseñanza adaptada a las características de cada estudiante",
+     "Aceptar a las personas y hacerlas beneficiarias del sistema ordinario",
+     "Responder a las necesidades educativas específicas sectorizando la atención"
+    ],
+    "a": 2,
+    "shuffle": true,
+    "expl": "Se ha aclarado el enunciado histórico. El Plan Nacional corresponde a España y el Informe Warnock al Reino Unido; ambos son de 1978."
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "6408da5cc4a3"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué diferencia metodológica y de alcance distingue al «LEA Review Framework» frente al kit de herramientas «ILFE» de la UNESCO?",
+    "opts": [
+     "Evalúa políticas de la administración educativa local con datos mixtos",
+     "Se estructura en seis cuadernillos de reflexión y autoevaluación interna del aula",
+     "Utiliza exclusivamente entrevistas cualitativas dirigidas al equipo directivo",
+     "Está diseñado únicamente para centros específicos de educación especial"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "831308fc0197"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En la estructura de la Guía REINE («Reflexión Ética sobre la Inclusión en la Escuela»), ¿cómo se organizan sus cinco fases y qué producto exige la constitución del grupo de trabajo en la fase de preparación?",
+    "opts": [
+     "En cuatro dimensiones curriculares y un informe de diagnóstico del claustro",
+     "En tres bloques de intervención y un proyecto curricular actualizado",
+     "En cinco indicadores operativos y una memoria anual de convivencia",
+     "En seis áreas organizativas y un acta firmada por el grupo transversal"
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "ac5a28ffd1d3"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Dentro del «Index for Inclusion» de Booth y Ainscow, ¿en qué dimensión y sección específica se evalúa que «la diversidad del alumnado se utilice como un recurso para la enseñanza y el aprendizaje»?",
+    "opts": [
+     "En la Dimensión A (Culturas inclusivas), dentro de construir comunidad.",
+     "En la Dimensión C (Prácticas inclusivas), dentro de movilizar recursos.",
+     "En la Dimensión B (Políticas inclusivas), dentro de organizar el apoyo.",
+     "En la Dimensión C (Prácticas inclusivas), dentro de orquestar el aprendizaje."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "a29b9825f75e"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En relación con las barreras para el aprendizaje y la participación, la perspectiva inclusiva sostiene que:",
+    "opts": [
+     "Las dificultades surgen principalmente de las limitaciones individuales del alumnado.",
+     "Las necesidades específicas del alumnado son el principal factor explicativo de la exclusión escolar.",
+     "Las dificultades aparecen en la interacción entre el alumnado y los contextos educativos, sociales y culturales.",
+     "La identificación diagnóstica constituye el elemento central para garantizar la inclusión."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "9968e0ad2872"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Una diferencia fundamental entre el modelo de integración y el modelo de inclusión es que:",
+    "opts": [
+     "La integración persigue la adaptación del sistema educativo a la diversidad, mientras que la inclusión se centra en la adaptación individual.",
+     "La integración pretende incorporar al alumnado al sistema existente, mientras que la inclusión impulsa la transformación del sistema para responder a toda la diversidad.",
+     "La integración y la inclusión comparten los mismos principios, diferenciándose únicamente en la terminología empleada.",
+     "La integración prioriza la participación de todo el alumnado, mientras que la inclusión se centra en colectivos concretos."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "da91eb280258"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Dentro del Index for Inclusion, la dimensión «Crear culturas inclusivas» se caracteriza por:",
+    "opts": [
+     "Favorecer el desarrollo de una comunidad acogedora y la consolidación de valores inclusivos compartidos.",
+     "Diseñar las adaptaciones curriculares individualizadas más adecuadas para cada estudiante.",
+     "Coordinar los servicios especializados externos que apoyan al centro educativo.",
+     "Evaluar el rendimiento escolar mediante indicadores de calidad educativa."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "ef20df4f62f1"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Cuando un centro utiliza el Index for Inclusion como instrumento de mejora, su finalidad principal consiste en:",
+    "opts": [
+     "Clasificar los niveles de inclusión alcanzados por los distintos centros educativos.",
+     "Determinar qué alumnado requiere apoyos especializados permanentes.",
+     "Promover procesos de reflexión, participación y cambio orientados a reducir barreras y aumentar la participación de todo el alumnado.",
+     "Establecer estándares universales para evaluar la eficacia de los programas de educación especial."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "1b09f6b9ba2d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el enfoque de la inclusión, la intervención educativa gira en torno a:",
+    "opts": [
+     "Los servicios de apoyo externos exclusivamente.",
+     "El alumnado con NEE de manera específica.",
+     "El centro y la comunidad educativa, con un currículo común para todos.",
+     "La clasificación del alumnado según sus necesidades."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "63ddf0295d03"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál de las siguientes herramientas tiene como objetivo analizar exhaustivamente las posibilidades de un centro para mejorar la enseñanza-aprendizaje y la participación de toda la comunidad educativa?",
+    "opts": [
+     "LEA Review Framework.",
+     "Guía REINE.",
+     "Herramienta HORA.",
+     "Index for Inclusion."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "19e8d02d98d4"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el Index for Inclusion, ¿cuál es una de las tres dimensiones principales de autoevaluación de los centros?",
+    "opts": [
+     "Recursos económicos.",
+     "Infraestructuras tecnológicas.",
+     "Crear culturas inclusivas.",
+     "Competencias digitales."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "9e2b9a1bd9f1"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Quiénes fueron los autores del Index for Inclusion y en qué año se desarrolló?",
+    "opts": [
+     "UNESCO, en 1994.",
+     "Tony Booth y Mel Ainscow, en el año 2000.",
+     "Blanco y Flecha, en 2003.",
+     "Ainscow y Warnock, en 1978."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "aee77a8125ee"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué son las barreras para el aprendizaje y la participación según el Index for Inclusion?",
+    "opts": [
+     "Las dificultades que se producen exclusivamente por las deficiencias personales del alumno.",
+     "Los problemas relacionados únicamente con la falta de recursos económicos.",
+     "Las dificultades que aparecen en la interacción entre los estudiantes y sus contextos.",
+     "Las limitaciones que impiden al profesorado desarrollar su trabajo."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "a8fe6022dc7b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuántas dimensiones se delimitaron inicialmente para construir el cuestionario EVADIE?",
+    "opts": [
+     "Cinco dimensiones.",
+     "Seis dimensiones.",
+     "Ocho dimensiones.",
+     "Diez dimensiones."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "59be44e46d6f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es el objetivo fundamental de la educación inclusiva?",
+    "opts": [
+     "Defender la equidad y la calidad educativa para todos los alumnos.",
+     "Evitar la exclusión y la segregación en la educación.",
+     "Fomentar la participación de toda la comunidad educativa.",
+     "Todas son correctas."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "93132c0fd68a"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la principal diferencia entre integración e inclusión?",
+    "opts": [
+     "La integración se dirige a todos los alumnos sin excepción.",
+     "La inclusión se centra exclusivamente en los alumnos con necesidades educativas especiales.",
+     "La integración busca una reforma educativa de todo el centro y la inclusión se centra únicamente en el alumno.",
+     "Todas son falsas."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "2f8bf0bf9f8d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son las tres dimensiones principales del Index for Inclusion?",
+    "opts": [
+     "Crear culturas inclusivas, elaborar políticas inclusivas y desarrollar prácticas inclusivas.",
+     "Evaluar, planificar y calificar.",
+     "Integración, normalización y segregación.",
+     "Cultura, evaluación y resultados."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "6c40240c4c3b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son las fases del proceso del Index for Inclusion?",
+    "opts": [
+     "Inicio del proceso y análisis del centro educativo.",
+     "Elaboración de un plan de mejora escolar e implementación de los aspectos susceptibles de desarrollo.",
+     "Evaluación del proceso del Index.",
+     "Todas son correctas."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "7e6116bec11b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué documento de 1978 en el Reino Unido consolidó el movimiento a favor de la normalización y dio mayor peso al contexto que al déficit?",
+    "opts": [
+     "La Declaración de Salamanca",
+     "El Informe Warnock",
+     "La Ley 13/1982 (LISMI)",
+     "La Ley Orgánica de Educación (LOE)"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "beec07fa3246"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el Index for Inclusion de Booth y Ainscow, ¿qué dimensión se centra en transformar el centro mediante cambios organizativos y curriculares que eviten la exclusión?",
+    "opts": [
+     "Dimensión A: Crear culturas inclusivas",
+     "Dimensión B: Elaborar políticas inclusivas",
+     "Dimensión C: Desarrollar prácticas inclusivas",
+     "Dimensión D: Evaluar el impacto comunitario"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "30e7bcd284c3"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿En cuántas etapas secuenciales se organiza el proceso de trabajo con el Index for Inclusion según el documento?",
+    "opts": [
+     "Tres etapas",
+     "Cuatro etapas",
+     "Cinco etapas",
+     "Seis etapas"
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "e0dc23dc9347"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál de las siguientes herramientas está estructurada en seis bloques generales de intervención, incluyendo titularidad, equipo directivo, profesionales, alumnado, familia y comunidad/entorno?",
+    "opts": [
+     "LEA Review Framework",
+     "Guía REINE",
+     "Herramienta HORA",
+     "Cuestionario AVACO-EVADIE."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "12de6c605626"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Tras el Informe Warnock (Reino Unido, 1978), ¿qué ley sobre integración de personas con discapacidad se promulgó en España en 1982?",
+    "opts": [
+     "La Ley 13/1982, de 7 de abril, de Integración Social de Minusválidos (LISMI)",
+     "La Ley Orgánica 2/2006, para las enseñanzas no universitarias (LOE)",
+     "La Ley 2/2003, que establece el marco normativo del Sistema Universitario (LOSU)",
+     "La ORDEN EDU/849/2010, de 18 de marzo, para la atención a la diversidad en el ámbito educativo"
+    ],
+    "a": 0,
+    "shuffle": true,
+    "expl": "La LISMI es una ley española de 1982. El Informe Warnock se publicó en el Reino Unido en 1978."
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "5a5ab5e249bb"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "El Index for inclusion es:",
+    "opts": [
+     "Un instrumento de autoevaluación que ayuda a las escuelas a reflexionar sobre su práctica educativa, con el fin de hacer avanzar el pensamiento y la práctica hacia medidas más inclusivas.",
+     "Un conjunto de seis cuadernillos que contienen herramientas y actividades que pueden ser usados por las escuelas para llevar a cabo procesos de reflexión y de debate que permiten una auto-evaluación de su situación.",
+     "Una serie de indicadores que tratan de definir operacionalmente las características de una política inclusiva.",
+     "Una herramienta que analiza la realidad y el contexto orientándose hacia posibles planes de mejora, siendo cada centro quien seleccione las prácticas y marque sus propios plazos de acción que le permiten avanzar hacia los objetivos planteados."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "6b41ab2b643c"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La educación inclusiva supone…",
+    "opts": [
+     "Desarrollar y facilitar el proceso de enseñanza-aprendizaje por parte de todos, fomentando la participación en la escuela.",
+     "Ayudar a construir hábitos de disciplina, constancia y esfuerzo personal, dejando poco espacio a la creatividad y el pensamiento crítico.",
+     "Cultivar principios éticos, cívicos y morales para convivir, tomar decisiones responsables y construir una sociedad más justa y respetuosa.",
+     "Trabajar habilidades sociales y emocionales, participación ciudadana y hábitos saludables a través de proyectos y talleres."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "d1bfc6bee5cc"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿En qué se basa la educación inclusiva según INICO (2009)?",
+    "opts": [
+     "La educación inclusiva apuesta por una educación de calidad para todos.",
+     "La educación inclusiva promueve la participación de toda la comunidad.",
+     "La educación inclusiva busca el éxito de todos los alumnos en una escuela para todos.",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "8686029dd429"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es el objetivo principal del Index for Inclusion?",
+    "opts": [
+     "Impulsar cambios hacia una mayor inclusión educativa en los centros escolares.",
+     "Evaluar únicamente el rendimiento académico del alumnado.",
+     "Establecer normas de disciplina para mejorar la convivencia escolar.",
+     "Seleccionar al alumnado según sus capacidades de aprendizaje."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "630be9bd6425"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cómo aparecen las barreras del aprendizaje y la participación?",
+    "opts": [
+     "A través de la interacción entre los estudiantes y sus contextos.",
+     "Por la falta de capacidad intelectual de los estudiantes.",
+     "Por las dificultades individuales de cada alumno.",
+     "Por la falta de interés del alumnado en aprender."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "dbe447293104"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son las fases del proceso del Index for Inclusion?",
+    "opts": [
+     "Inicio del proceso, análisis del centro, elaboración de un plan de mejora, implementación y evaluación.",
+     "Evaluación inicial, selección del alumnado, aplicación de pruebas y calificación.",
+     "Diagnóstico, intervención individual, adaptación curricular y evaluación final.",
+     "Planificación, selección de contenidos, enseñanza y evaluación del alumnado."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "a12c55402b14"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son los cuatro principios rectores del Plan Nacional de Educación Especial de 1978 en España?",
+    "opts": [
+     "Normalización de servicios, Individualización de la enseñanza, Integración escolar y Sectorización de la atención educativa.",
+     "Exclusión, Segregación, Integración e Inclusión escolar.",
+     "Preparación, Planificación, Actuación y Comunicación contextual.",
+     "Titularidad, Equipo directivo, Profesionales y Alumnado."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "1e10aba7f94f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué hito marco en el Reino Unido (1978) introdujo el concepto de Necesidades Educativas Especiales (NEE) impulsando el modelo inclusivo?",
+    "opts": [
+     "La Guía REINE.",
+     "El Informe Warnock.",
+     "La Ley LISMI 13/1982.",
+     "El Marco LEA Review."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "2f6518f6f1f4"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿A qué corresponden las siglas de la herramienta HORA orientada a la evaluación en centros de Educación Especial?",
+    "opts": [
+     "Herramienta Orientada a la Reflexión y la Acción para el desarrollo de la Inclusión.",
+     "Hoja Organizada de Recursos y Adaptaciones Curriculares.",
+     "Habilidades Organizadas para la Revisión de Aulas Inclusivas.",
+     "Heterogeneidad y Orientación en la Red de Aprendizaje."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "7a293ed146af"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En la Guía REINE (Reflexión Ética sobre la Inclusión en la Escuela), ¿cómo se organiza procedimentalmente la evaluación del centro?",
+    "opts": [
+     "En 3 dimensiones con un máximo de 12 indicadores cada una.",
+     "En 5 fases (Preparación, Planificación, Actuación/Reflexión, Comunicación, Seguimiento/Evaluación) organizadas en 6 áreas cada una.",
+     "En 6 bloques generales orientados únicamente a la titularidad del centro.",
+     "En 4 principios generales sin áreas de actuación definidas."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "710ff79b86e7"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son los dos objetivos fundamentales de la educación inclusiva?",
+    "opts": [
+     "Mejorar las calificaciones y aumentar la competitividad.",
+     "Defender la equidad y la calidad educativa, y luchar contra la exclusión y la segregación.",
+     "Separar al alumnado según sus capacidades.",
+     "Priorizar la educación individual frente a la colectiva."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "590f89c8a29a"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son los tres conceptos clave en los que se basa el Index?",
+    "opts": [
+     "Educación inclusiva, eficacia y mejora escolar, y barreras para el aprendizaje y la participación.",
+     "Diagnóstico, intervención y tratamiento.",
+     "Currículo, evaluación y calificaciones.",
+     "Normalización, segregación y clasificación."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "98172fb5639b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es el objetivo de la guía REINE?",
+    "opts": [
+     "Organizar un proceso que oriente las prácticas educativas hacia una educación inclusiva desde una reflexión ética.",
+     "Evaluar únicamente el rendimiento del alumnado.",
+     "Clasificar los centros educativos.",
+     "Sustituir las adaptaciones curriculares."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "eac5510cde8c"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el enfoque de evaluación orientada al logro de los objetivos de Tyler, ¿cuál es una de las fases del proceso de evaluación?",
+    "opts": [
+     "Organizar los grupos de trabajo del alumnado.",
+     "Seleccionar los recursos materiales del programa.",
+     "Identificar y enunciar las metas del programa en términos de conducta observable.",
+     "Elaborar las actividades de intervención."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "ce55b190f1ed"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué se analiza durante la fase de análisis de necesidades de un programa?",
+    "opts": [
+     "Las personas y sus contextos.",
+     "Los resultados finales del programa.",
+     "La satisfacción del alumnado con las actividades.",
+     "La estructura de las actividades de intervención."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "4a4409144d45"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué aspecto se tiene en cuenta durante la fase de diseño del programa?",
+    "opts": [
+     "La satisfacción del alumnado con los resultados.",
+     "La participación del alumnado durante la implantación.",
+     "La valoración de los logros alcanzados.",
+     "La calidad del programa y la adecuación de sus metas al contexto."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "bcc8fbd03b91"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué se evalúa principalmente durante el análisis de los resultados de un programa?",
+    "opts": [
+     "La planificación de las actividades.",
+     "La medida de los logros y su valoración.",
+     "La organización de los recursos humanos.",
+     "La adecuación de las estrategias a la situación inicial."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "347dd8cb40cd"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "El principio de equidad en la educación inclusiva consiste en:",
+    "opts": [
+     "Proporcionar los mismos recursos educativos a todo el alumnado.",
+     "Establecer una metodología de enseñanza uniforme para garantizar la igualdad.",
+     "Proporcionar a cada alumno los recursos y apoyos necesarios en función de sus características y necesidades individuales.",
+     "Centrar los apoyos educativos exclusivamente en el alumnado con discapacidad."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "ceca43200c9c"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En la segunda etapa del proceso de trabajo con el Index for Inclusion, denominada análisis del centro, se pretende:",
+    "opts": [
+     "Constituir el grupo coordinador y familiarizarlo con los indicadores.",
+     "Recoger las aportaciones de la comunidad educativa e identificar las prioridades de mejora.",
+     "Incorporar las prioridades detectadas al plan de mejora escolar.",
+     "Poner en práctica las actuaciones de mejora y registrar su progreso."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "25511f858e09"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es uno de los objetivos fundamentales de la educación inclusiva según el material de estudio?",
+    "opts": [
+     "Centrar las actuaciones exclusivamente en la atención individualizada del alumnado con necesidades educativas especiales fuera del aula ordinaria.",
+     "Garantizar una educación de calidad y equitativa para todo el alumnado mediante la participación activa de toda la comunidad.",
+     "Reemplazar el currículo general del centro por programas de estudio independientes para cada grupo de estudiantes.",
+     "Restringir la provisión de apoyos pedagógicos únicamente al profesorado especialista de orientación externa."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "ee9bc0314859"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el marco teórico del Index for Inclusion y el modelo social, ¿cómo se definen las dificultades que experimenta el alumnado en la escuela?",
+    "opts": [
+     "Surgen como barreras para el aprendizaje y la participación producidas en la interacción del estudiante con su contexto.",
+     "Derivan de déficits biológicos e intelectuales inherentes y de carácter exclusivo de cada individuo.",
+     "Constituyen un problema personal del alumno que debe solucionarse antes de acceder al currículo ordinario.",
+     "Representan limitaciones absolutas que impiden la flexibilización de los contenidos curriculares."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "bb6bb00a1569"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la principal diferencia entre integración e inclusión educativa?",
+    "opts": [
+     "La integración se dirige a todos, mientras que la inclusión solo al alumnado con NEEs.",
+     "Ambas se centran exclusivamente en el alumno.",
+     "La integración se centra en alumnos con NEEs, mientras que la inclusión se dirige a todos y gira en torno al centro y la comunidad educativa.",
+     "La inclusión da más importancia a los apoyos externos que la integración."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "0e3c34c5aa9a"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué objetivo persigue la educación inclusiva?",
+    "opts": [
+     "Organiza al alumnado en grupos fijos según su rendimiento.",
+     "Favorece la participación y el aprendizaje de todo el alumnado.",
+     "Centra la intervención en el alumnado con necesidades educativas especiales.",
+     "Prioriza el rendimiento académico como criterio de participación."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "9cd5e6e76e64"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Para qué se utiliza el Index for Inclusion en un centro escolar?",
+    "opts": [
+     "Sirve para asignar las calificaciones del alumnado.",
+     "Sirve para comparar los resultados académicos de distintos centros.",
+     "Sirve para determinar qué alumnado necesita una adaptación curricular individual.",
+     "Sirve para que el centro evalúe su situación e identifique mejoras en inclusión."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "efe502a1e732"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Un centro organiza los apoyos para atender a la diversidad del alumnado. ¿A qué dimensión del Index for Inclusion corresponde esta actuación?",
+    "opts": [
+     "A la elaboración de políticas inclusivas.",
+     "A la creación de culturas inclusivas.",
+     "Al desarrollo de prácticas inclusivas.",
+     "A la evaluación de los resultados académicos."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "f540241af324"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué se hace en la fase de análisis del centro según el Index for Inclusion?",
+    "opts": [
+     "Se constituye el grupo coordinador.",
+     "Se ponen en práctica las prioridades de mejora.",
+     "Se recogen las aportaciones de la comunidad educativa y se deciden las prioridades de mejora.",
+     "Se evalúan las innovaciones que ya se han aplicado."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "7ec0ed0c9ccd"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿En qué año se publicó en el Reino Unido el Informe Warnock, hito fundamental en el desarrollo de la educación especial e inclusiva?",
+    "opts": [
+     "1975",
+     "1978",
+     "1982",
+     "1990"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "6fd1c9455766"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La Guía REINE (“Reflexión Ética sobre la Inclusión en la Escuela”) organiza su camino de trabajo a través de:",
+    "opts": [
+     "Tres dimensiones enfocadas exclusivamente en la arquitectura universal.",
+     "Cuatro indicadores de evaluación cuantitativa.",
+     "Cinco fases: proceso de preparación, planificación, actuación y reflexión, comunicación, y seguimiento y evaluación.",
+     "Seis cuadernillos dirigidos de manera exclusiva a la administración educativa local."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "242be961e763"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el modelo de educación inclusiva, ¿cuál es el cambio fundamental en la forma de conceptualizar las dificultades de aprendizaje en comparación con modelos tradicionales?",
+    "opts": [
+     "Considerar que las barreras se deben únicamente a la falta de motivación personal del estudiante.",
+     "Considerar que el problema no radica en el estudiante, sino en las barreras del propio sistema educativo.",
+     "Desplazar la responsabilidad educativa por completo hacia los especialistas de apoyo externo.",
+     "Atribuir el origen de las dificultades exclusivamente a un déficit intelectual o biológico del alumno."
+    ],
+    "a": 1,
+    "shuffle": true,
+    "expl": "El modelo social analiza las barreras que surgen en la interacción del alumnado con sus contextos."
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "0fdd64f36de6"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "De acuerdo con el esquema del proceso de cambio hacia la inclusión (UNESCO, 2005), ¿qué consecuencia organizativa se deriva de la fase de 'Aceptación' sustentada en la benevolencia o caridad?",
+    "opts": [
+     "Integración.",
+     "Educación inclusiva.",
+     "Exclusión.",
+     "Segregación."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "73f094c897ea"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Entre las aportaciones esenciales del concepto de inclusión educativa se destaca el 'Diálogo igualitario'. ¿Qué principio define a esta aportación?",
+    "opts": [
+     "Priorizar únicamente las decisiones académicas formuladas por expertos y técnicos externos.",
+     "Reconocer que todas las personas son iguales y que todas las opiniones tienen el mismo valor en la comunidad.",
+     "Limitar las discusiones sobre inclusión al profesorado de apoyo especializado.",
+     "Establecer una jerarquía estricta en la que la voz del equipo directivo prevalece sobre las familias."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "6e9faa44c927"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué supuso la aprobación del Informe Warnock en 1978?",
+    "opts": [
+     "La eliminación de la educación especial.",
+     "La creación del principio de sectorización.",
+     "La introducción del concepto de necesidades educativas especiales.",
+     "La implantación de la educación inclusiva en España."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "3e8420f2d2aa"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el modelo social o sociocrítico, ¿cómo aparecen las barreras para el aprendizaje y la participación?",
+    "opts": [
+     "Únicamente por las dificultades del alumnado.",
+     "Por la falta de motivación del profesorado.",
+     "Exclusivamente por la falta de recursos económicos.",
+     "A través de la interacción entre los estudiantes y sus contextos."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "a22af4c2813d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué se realiza en la segunda etapa del Index for Inclusion?",
+    "opts": [
+     "Se constituye el grupo coordinador.",
+     "Se analiza el centro educativo y se establecen las prioridades de mejora.",
+     "Se pone en práctica el plan de mejora.",
+     "Se realiza la evaluación final del proceso."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "8d17791d2418"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION = '28-11-2026 · 2';
+const APP_VERSION = '20-12-2026 · 1';
 /* =========================================================
    Flashcards — app web instalable (PWA)
    Los datos se guardan en IndexedDB, dentro del propio dispositivo.
@@ -310,13 +310,14 @@ const TYPES = [
     form: () => F.text('q', 'Pregunta', '¿Cómo se dice “sin embargo”?', 2) +
       `<div class="field"><label>Opciones</label><div id="optList">${[0, 1, 2, 3].map(i => ROW.opt('', i === 0)).join('')}</div>
        <div class="addrow"><span class="add" data-act="addRow" data-row="opt" data-into="optList">+ Añadir opción</span><span class="add" data-act="mcFill">✨ Rellenar con el mazo</span></div></div>` +
-      F.tgs([['shuffle', 'Mezclar el orden de las opciones', true]]),
-    fill: (root, d) => { fillForm(root, { q: d.q, shuffle: d.shuffle !== false }); $('#optList', root).innerHTML = d.opts.map((o, i) => ROW.opt(o, i === d.a)).join(''); },
+      F.tgs([['shuffle', 'Mezclar el orden de las opciones', true]]) +
+      F.text('expl', 'Explicación (opcional, se muestra al responder)', 'Por qué es la correcta', 2),
+    fill: (root, d) => { fillForm(root, { q: d.q, shuffle: d.shuffle !== false, expl: d.expl || '' }); $('#optList', root).innerHTML = d.opts.map((o, i) => ROW.opt(o, i === d.a)).join(''); },
     collect: (root, v) => {
       const opts = []; let a = -1;
       $$('#optList .optrow', root).forEach(r => { const t = r.querySelector('input').value.trim(); if (t) { if (r.querySelector('.radio.on')) a = opts.length; opts.push(t); } });
       need(v.q, 'Escribe la pregunta'); need(opts.length >= 2, 'Añade al menos 2 opciones'); need(a >= 0, 'Marca cuál es la opción correcta');
-      return [{ q: v.q, opts, a, shuffle: v.shuffle }];
+      return [{ q: v.q, opts, a, shuffle: v.shuffle, ...(v.expl?.trim() ? { expl: v.expl.trim() } : {}) }];
     },
     label: d => [d.q, d.opts[d.a]],
   },
@@ -435,7 +436,7 @@ async function toQ(c, exam) {
     case 'mc': {
       let order = d.opts.map((_, i) => i);
       if (d.shuffle !== false) order = shuffle(order);
-      return { ...base, k: 'mc', tag: 'Opción múltiple', promptHTML: esc(d.q), opts: order.map(i => d.opts[i]), a: order.indexOf(d.a) };
+      return { ...base, k: 'mc', tag: 'Opción múltiple', promptHTML: esc(d.q), opts: order.map(i => d.opts[i]), a: order.indexOf(d.a), after: d.expl ? esc(d.expl) : '' };
     }
     case 'tf':
       return { ...base, k: 'tf', tag: 'Verdadero o falso', promptHTML: esc(d.q), a: !!d.a, after: d.expl ? esc(d.expl) : '' };

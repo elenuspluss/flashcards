@@ -12,5 +12,19 @@
   "emoji": "📝",
   "desc": "Tema 4 · Evaluación de programas · tipo test",
   "count": 98
+ },
+ {
+  "file": "examen-cisco-tema5.json",
+  "name": "Examen Cisco · Tema 5",
+  "emoji": "📗",
+  "desc": "Tema 5 · Educación inclusiva · tipo test",
+  "count": 63
+ },
+ {
+  "file": "examen-cisco-temas-4-5.json",
+  "name": "Examen Cisco · Temas 4 y 5",
+  "emoji": "📚",
+  "desc": "Temas 4 y 5 juntos · versión revisada · tipo test",
+  "count": 152
  }
 ]

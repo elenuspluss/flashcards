@@ -1,0 +1,2748 @@
+{
+ "app": "flashcards-deck",
+ "v": 1,
+ "name": "Examen Cisco · Temas 4 y 5",
+ "emoji": "📚",
+ "color": "#ff9f0a",
+ "lang": "es-ES",
+ "cards": [
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad principal de la evaluación de un programa de intervención?",
+    "opts": [
+     "Poner una nota a los participantes del programa.",
+     "Comprobar si el programa consigue los objetivos propuestos y valorar su calidad.",
+     "Controlar únicamente el trabajo de los profesionales.",
+     "Comparar a los participantes entre sí."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "d3bcf237ca65"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuándo se realiza la evaluación formativa?",
+    "opts": [
+     "Antes de comenzar el programa.",
+     "Únicamente cuando termina el programa.",
+     "Durante el desarrollo del programa, para introducir mejoras.",
+     "Después de entregar los resultados finales."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "2e596943214c"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué diferencia existe entre la evaluación y la calificación?",
+    "opts": [
+     "Son exactamente lo mismo.",
+     "La evaluación es más amplia y la calificación expresa una valoración mediante una nota o resultado.",
+     "La calificación sirve para mejorar los programas y la evaluación solo para poner notas.",
+     "La evaluación solo se realiza al alumnado."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "2a82bfdec642"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son los tres tipos de evaluación según el momento en que se realizan?",
+    "opts": [
+     "Interna, externa y mixta.",
+     "Global, parcial y final.",
+     "Diagnóstica, formativa y sumativa.",
+     "Inicial, procesual y final."
+    ],
+    "a": 3,
+    "shuffle": true,
+    "expl": "En el temario, «inicial, procesual y final» se refiere al momento. «Diagnóstica, formativa y sumativa» se presenta como clasificación por función."
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "795cf7d2fcc2"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿A quién va dirigida la evaluación de un programa de intervención?",
+    "opts": [
+     "Únicamente a los responsables del programa.",
+     "Exclusivamente a los profesionales que lo aplican.",
+     "A los responsables, aplicadores, beneficiarios, empresas y sociedad.",
+     "Solamente a las personas que reciben la intervención."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "1047ef70ffea"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza a la evaluación formativa?",
+    "opts": [
+     "Se realiza antes de comenzar el proceso.",
+     "Se realiza únicamente al finalizar el programa.",
+     "Se realiza durante el proceso para orientar y mejorar su desarrollo."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "81077546b4c6"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad principal de la evaluación de un programa de intervención?",
+    "opts": [
+     "Identificar los aspectos positivos, negativos y mejorables del programa.",
+     "Establecer una nota final para los participantes.",
+     "Comprobar únicamente si se han utilizado todos los recursos disponibles."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "681820158c0f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué aspectos deben tenerse en cuenta al evaluar un programa de intervención?",
+    "opts": [
+     "Únicamente los resultados obtenidos.",
+     "Las necesidades, el diseño, la planificación, la aplicación y los resultados del programa.",
+     "Solamente la opinión de los profesionales."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "2ee25a2f5b80"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué tipos de evaluación existen según el sujeto que la realiza?",
+    "opts": [
+     "Inicial, procesual y final.",
+     "Global, parcial y sumativa.",
+     "Autoevaluación, heteroevaluación y coevaluación."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "8aaa4eff9c23"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según la distinción conceptual planteada por De la Orden (1989) en el tema, ¿qué rasgo esencial diferencia a la evaluación frente a la investigación educativa?",
+    "opts": [
+     "Busca formular leyes y teorías generalizables a otros contextos educativos",
+     "Se centra en un fenómeno particular para tomar decisiones inmediatas",
+     "Exige una aplicación inmediata en el aula y rechaza cualquier juicio de valor",
+     "Se limita a expresar cuantitativa o cualitativamente los logros del alumno"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "f882b41af851"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el cuadro de definiciones sobre evaluación de programas, ¿qué autor o autores la conciben como un examen sistemático de los acontecimientos durante su aplicación y sus consecuencias, con el fin de mejorar tanto ese programa como otros de propósito similar?",
+    "opts": [
+     "Ralph Tyler (1950), al centrarse en el grado de realización de los objetivos educativos.",
+     "Michael Scriven (1980), al reducirla a determinar el valor y la calidad de algo.",
+     "Lee Cronbach y colaboradores (1980), al enfocarse en el proceso y su transferencia.",
+     "Ramón Pérez Juste (2000), al vincularla exclusivamente con la mejora del personal implicado."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "1c707dbbc03e"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "De acuerdo con la tabla comparativa entre evaluación formativa y evaluación sumativa de un programa, ¿en qué aspecto comparten exactamente las mismas exigencias de diseño?",
+    "opts": [
+     "En requerir medidas válidas y fiables, muestreo suficiente y resultados a tiempo.",
+     "En realizar una recogida de información frecuente a lo largo de todo el proceso.",
+     "En dirigirse principalmente a los consumidores potenciales para certificar la calidad.",
+     "En ser ejecutadas preferentemente por un evaluador externo ajeno al profesorado."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "29b468ace3e4"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En la evaluación de programas de intervención, ¿qué finalidad cumple específicamente la denominada «función psicológica y sociopolítica»?",
+    "opts": [
+     "Ejercer la autoridad institucional para acreditar y sancionar el cumplimiento normativo.",
+     "Motivar conductas deseadas, promover apoyo público y difundir actividades especiales.",
+     "Delimitar los objetivos operativos del programa cuando no están bien articulados.",
+     "Contrastar las diferencias entre el diseño teórico del programa y su aplicación real."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "97cc3e5b3826"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el modelo de «Evaluación Respondiente» de Stake (de enfoque naturista y doce pasos interactivos), ¿qué procedimiento específico se realiza inmediatamente antes de presentar los resultados a las audiencias?",
+    "opts": [
+     "Enunciar las metas del programa en términos de conducta observable y medible.",
+     "Evaluar los ritmos del programa mediante el juicio exclusivo de expertos externos.",
+     "Elaborar informes finales diferenciados antes de consultar a los participantes.",
+     "Validar la información recogida contrastándola con los distintos grupos implicados."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "5b31931bef42"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La característica que diferencia principalmente la evaluación de la investigación educativa es que la evaluación:",
+    "opts": [
+     "Utiliza metodologías menos sistemáticas.",
+     "Persigue conocimiento generalizable.",
+     "Está orientada a la toma de decisiones sobre una realidad concreta.",
+     "Se basa principalmente en métodos cualitativos."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "ca08acf89290"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según Pérez Juste, la evaluación de programas requiere información:",
+    "opts": [
+     "Subjetiva y flexible.",
+     "Rigurosa, válida y fiable.",
+     "Exclusivamente cualitativa.",
+     "Recogida al final del proceso."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "34e3f4abb99b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Una evaluación formativa difiere de una sumativa porque la primera:",
+    "opts": [
+     "Analiza el grado de consecución de los objetivos.",
+     "Facilita la toma de decisiones durante la implementación del programa.",
+     "Valora la rentabilidad de la intervención.",
+     "Determina la continuidad o cancelación del programa."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7223f5a8c2e3"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La evaluación externa aporta principalmente:",
+    "opts": [
+     "Mayor conocimiento contextual.",
+     "Mayor independencia en los juicios emitidos.",
+     "Mejor acceso a la información informal.",
+     "Mayor implicación emocional."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "637e6d5951d1"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según la procedencia de los evaluadores, la evaluación puede ser:",
+    "opts": [
+     "Inicial o final.",
+     "Global o parcial.",
+     "Interna, externa, mixta o autoevaluación.",
+     "Diagnóstica o sumativa."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "af87546deb14"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué se entiende por evaluación?",
+    "opts": [
+     "Un proceso para asignar calificaciones a los estudiantes.",
+     "Un proceso de recogida de información para determinar el valor y la calidad de algo y tomar decisiones.",
+     "Una técnica de observación exclusivamente educativa.",
+     "Un procedimiento de investigación científica generalizable."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "da8fa9bd59ef"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál de las siguientes funciones corresponde a la evaluación formativa?",
+    "opts": [
+     "Certificar la calidad final del programa.",
+     "Rendir cuentas una vez finalizado el programa.",
+     "Recoger información durante el desarrollo para introducir mejoras.",
+     "Determinar el impacto económico exclusivamente."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "e915143ac9e6"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el momento en que se realiza, la evaluación diagnóstica es:",
+    "opts": [
+     "Final.",
+     "Inicial.",
+     "Procesual.",
+     "De impacto."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "c6d2d42c9838"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál de los siguientes aspectos forma parte de la evaluación de programas?",
+    "opts": [
+     "Únicamente los resultados finales.",
+     "Solo las necesidades iniciales.",
+     "Las necesidades, el diseño, la implementación, el proceso y los resultados.",
+     "Exclusivamente el trabajo de los profesionales implicados."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "4856392ff71f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué tipo de evaluación realiza el propio alumno sobre su aprendizaje?",
+    "opts": [
+     "Heteroevaluación.",
+     "Coevaluación.",
+     "Evaluación externa.",
+     "Autoevaluación."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "2cb4c9f0b4ed"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué es la coevaluación?",
+    "opts": [
+     "La evaluación realizada conjuntamente por profesor y alumno.",
+     "La evaluación que realiza una persona sobre sí misma.",
+     "La evaluación realizada exclusivamente por la Administración Educativa.",
+     "La evaluación realizada únicamente por un experto independiente."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "33d15b72e87a"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué diferencia fundamental existe entre evaluación e investigación?",
+    "opts": [
+     "La investigación busca decisiones inmediatas y la evaluación de leyes generales.",
+     "Ambas tienen como finalidad exclusiva obtener calificaciones.",
+     "La evaluación busca valorar y tomar decisiones sobre un fenómeno particular; la investigación busca conocimiento generalizable.",
+     "La evaluación no necesita recoger información sistemática."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "313ab479a450"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según Ralph Tyler, ¿en qué debe centrarse principalmente la evaluación?",
+    "opts": [
+     "En determinar si se han cumplido los objetivos educativos.",
+     "En conocer exclusivamente la satisfacción de los beneficiarios.",
+     "En estudiar las opiniones de los evaluadores externos.",
+     "En analizar únicamente los recursos económicos utilizados."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "9bdbf7326d91"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Una evaluación realizada al comienzo de un programa para identificar necesidades y conocer la situación de partida es:",
+    "opts": [
+     "Evaluación sumativa.",
+     "Evaluación procesual.",
+     "Evaluación de impacto.",
+     "Evaluación inicial o diagnóstica."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "22e1a38703aa"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza principalmente a la evaluación formativa de un programa?",
+    "opts": [
+     "Valorar la eficacia del programa cuando ha terminado.",
+     "Certificar la calidad definitiva del programa.",
+     "Recoger información durante el desarrollo para introducir mejoras.",
+     "Determinar exclusivamente el impacto final del programa."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "8640ac831b1f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué afirmaciones sobre la evaluación de programas son correctas?",
+    "opts": [
+     "Permite conocer las necesidades que originan el programa.",
+     "Analiza la planificación y los recursos necesarios.",
+     "Valora los resultados y el impacto del programa.",
+     "Todas son correctas."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "bbef9b2c6c63"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál de las siguientes afirmaciones sobre los destinatarios de la evaluación es correcta?",
+    "opts": [
+     "La evaluación está dirigida exclusivamente a los responsables del programa.",
+     "Los beneficiarios son los únicos destinatarios de la evaluación.",
+     "Las empresas y la sociedad no forman parte de los grupos destinatarios.",
+     "Todas son falsas."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "a7f4589686e0"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué término se define como la verificación de resultados sin llegar a emitir una valoración sobre ellos?",
+    "opts": [
+     "Medición",
+     "Estimación",
+     "Seguimiento",
+     "Control"
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "a2e2901ceddd"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es una característica propia de la evaluación sumativa frente a la formativa?",
+    "opts": [
+     "Su propósito principal es mejorar el programa durante su ejecución",
+     "Su realización por parte de un evaluador externo",
+     "La recogida frecuente de información sobre el terreno",
+     "Su audiencia principal son los administradores y el personal del programa."
+    ],
+    "a": 1,
+    "shuffle": true,
+    "expl": "Según el cuadro del temario se asocia la evaluación sumativa a un evaluador externo. También puede realizarla un evaluador interno. Lo que la distingue es que valora los resultados finales."
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "aa2a8cce2754"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué modalidad combina la evaluación interna y la externa para contrastar divergencias o concordancias?",
+    "opts": [
+     "Autoevaluación",
+     "Evaluación mixta (o coevaluación)",
+     "Evaluación de impacto",
+     "Evaluación procesual"
+    ],
+    "a": 1,
+    "shuffle": true,
+    "expl": "En evaluación de programas, «mixta» combina agentes internos y externos. En evaluación del aprendizaje, «coevaluación» también se usa para la evaluación conjunta o entre iguales."
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "5b25d2e3316e"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿A qué error o vicio de la evaluación corresponde el «principio de indeterminación» descrito en el tema?",
+    "opts": [
+     "A evaluar sin criterios previos («tirar el dardo y poner la diana después»)",
+     "A convertir la evaluación en un trámite formal y rutinario",
+     "A la relación inversa entre exactitud y amplitud al captar la realidad sociocultural",
+     "A confundir los intereses de los distintos niveles implicados"
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "ccb67290a90b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué rasgo distingue el enfoque de «evaluación respondiente» de Stake frente al enfoque orientado al logro de objetivos de Tyler?",
+    "opts": [
+     "La formulación exclusiva de metas en términos de conducta observable en cinco fases fijas",
+     "La asunción de la pluralidad de valores y un orden no lineal e iterativo.",
+     "La renuncia a contrastar la información con los grupos implicados",
+     "La restricción del análisis únicamente a los resultados finales cuantitativos."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "5bb3e5b8f0cd"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La evaluación inicial es:",
+    "opts": [
+     "Diagnóstica, pronóstica y previsora",
+     "Orientadora, reguladora y motivadora",
+     "Integradora, promocional y acreditativa",
+     "Diagnóstica, orientadora e integradora"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "1cab8ab9857d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué es la investigación?",
+    "opts": [
+     "Es un proceso que busca información para la valoración y la toma de decisiones inmediatas.",
+     "Es la expresión cualitativa o cuantitativa del juicio de valor que emitimos sobre la actividad y logros del alumno.",
+     "Es un procedimiento que busca conocimiento generalizable y conclusiones, no tiene necesariamente una aplicación inmediata.",
+     "Es una actividad inherente a toda actividad humana intencional, cuyo objetivo es determinar el valor de algo."
+    ],
+    "a": 2,
+    "shuffle": true,
+    "expl": "Se ha precisado la respuesta del documento: una investigación puede tener aplicación inmediata."
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "15ecfbd0111e"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según Scriven (1980), la evaluación de programas es:",
+    "opts": [
+     "“El proceso para determinar en qué medida los objetivos educativos han sido realizados”",
+     "“El proceso de determinar el valor y la calidad de algo, siendo las evaluaciones el resultado de dicho proceso”",
+     "“Un examen sistemático de los acontecimientos que ocurren durante el proceso de aplicación de un programa y las consecuencias que derivan del mismo, con el fin de ayudar a su mejora y a la de otros programas”",
+     "“El proceso sistemático de recogida de información rigurosa orientado a valorar la calidad y los logros de un programa, como base para la posterior toma de decisiones de mejora”"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "740827f59912"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La finalidad de la evaluación es:",
+    "opts": [
+     "Comprobar si un plan, proyecto o un programa, elaborado para dar respuesta a unas necesidades determinadas y producir el cambio pretendido lo consigue y la calidad con que lo haga.",
+     "Motivar e incentivar una conducta deseada, promover apoyo público e incrementar el conocimiento de unas actividades especiales",
+     "Proporcionar un plan preciso de evaluación que incluya estrategias de información y formación para lograr la colaboración e implicación de todos.",
+     "Informar a todos los implicados en la institución y en el programa de la intención de la evaluación, de sus objetivos y de los ámbitos en los que se va a centrar."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "39185f639a35"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué es la evaluación?",
+    "opts": [
+     "El proceso de establecer normas.",
+     "El proceso de transmitir información.",
+     "El proceso de determinar el valor y la calidad de algo.",
+     "El proceso de organizar actividades."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "dddbed54d924"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué aspectos se deben evaluar?",
+    "opts": [
+     "El grado de desarrollo de las capacidades.",
+     "La adquisición de capacidades, procedimientos y actividades.",
+     "Los agentes, los procesos y los resultados.",
+     "Todas las anteriores."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "393fbda09ec2"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es el objetivo principal de la evaluación?",
+    "opts": [
+     "Determinar el valor de algo mediante una actividad sistemática.",
+     "Realizar actividades humanas sin planificación.",
+     "Conseguir resultados sin analizar el proceso.",
+     "Identificar únicamente los errores cometidos."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "fe724731b652"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad de la evaluación formativa?",
+    "opts": [
+     "Valorar únicamente los resultados finales del programa.",
+     "Recoger información durante el desarrollo del programa para introducir mejoras y cambios.",
+     "Determinar si se han alcanzado los objetivos al finalizar el programa.",
+     "Comparar los resultados de diferentes programas."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "9a515222bd32"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué tipo de evaluación realizan profesionales del centro que no participan en el programa?",
+    "opts": [
+     "Externa.",
+     "Mixta.",
+     "Autoevaluación.",
+     "Interna."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "06b7744cffa2"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Confundir los datos numéricos con la valoración de los resultados se denomina:",
+    "opts": [
+     "Subjetivismo.",
+     "Sectarismo.",
+     "Identificación de la medida con la evaluación.",
+     "Burocratización."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "9e9bf718f5a7"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza al principio de indeterminación?",
+    "opts": [
+     "A mayor exactitud, menor amplitud del conocimiento.",
+     "A mayor participación, menor objetividad.",
+     "A mayor información, mayor subjetividad.",
+     "A menor planificación, mayor precisión."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "200b73511422"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué función busca conseguir mejores resultados utilizando el mínimo de recursos?",
+    "opts": [
+     "Sistematizadora.",
+     "Adaptativa.",
+     "Motivadora.",
+     "Optimizadora."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "b7e7fe290e90"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad principal del Aprendizaje Basado en Problemas (ABP)?",
+    "opts": [
+     "Transmitir los conocimientos mediante explicaciones del profesor.",
+     "Desarrollar aprendizajes activos a través de la resolución de problemas.",
+     "Evaluar los conocimientos mediante pruebas individuales.",
+     "Fomentar el aprendizaje mediante la memorización de contenidos."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "0240f5c541e8"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el modelo Flipped Classroom o clase invertida, ¿qué actividad se realiza principalmente fuera del aula?",
+    "opts": [
+     "La resolución de dudas mediante un debate grupal.",
+     "La realización de actividades cooperativas.",
+     "El visionado de materiales digitales para trabajar los contenidos.",
+     "La reflexión colectiva sobre los aprendizajes adquiridos."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7675eaa5415d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza al aprendizaje cooperativo?",
+    "opts": [
+     "La realización de actividades individuales con objetivos personales.",
+     "La transmisión de conocimientos por parte del docente.",
+     "La distribución de tareas sin interacción entre los integrantes.",
+     "La consecución de un objetivo común mediante el trabajo conjunto."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "ba1a7e61bfec"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En un Scape Room educativo, ¿qué función cumplen las pistas preparadas por el docente?",
+    "opts": [
+     "Facilitar la resolución de los retos cuando el alumnado necesita ayuda.",
+     "Sustituir las actividades relacionadas con los contenidos curriculares.",
+     "Establecer las calificaciones finales de los participantes.",
+     "Organizar los grupos según el nivel de conocimientos."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "136512ec70c4"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es uno de los beneficios del Aprendizaje Basado en Proyectos?",
+    "opts": [
+     "Favorecer exclusivamente el aprendizaje individual.",
+     "Desarrollar habilidades de colaboración y toma de decisiones.",
+     "Centrar el aprendizaje en la memorización de contenidos.",
+     "Trabajar las distintas áreas de forma independiente."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "d87f231f619f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La característica que distingue la evaluación de la medición es:",
+    "opts": [
+     "La cuantificación de los resultados obtenidos.",
+     "La emisión de juicios de valor fundamentados que orientan la toma de decisiones.",
+     "El registro sistemático de datos durante la intervención.",
+     "La comprobación de los resultados alcanzados."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "0a88d769feab"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La evaluación formativa tiene como finalidad principal:",
+    "opts": [
+     "Certificar la calidad del programa una vez finalizado.",
+     "Valorar la repercusión del programa sobre el entorno.",
+     "Identificar las necesidades existentes antes de iniciar el programa.",
+     "Proporcionar información durante el desarrollo del programa para introducir mejoras."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "a52e780211eb"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La evaluación externa se caracteriza por:",
+    "opts": [
+     "Ser realizada por profesionales ajenos a la institución que se evalúa.",
+     "Ser realizada exclusivamente por los responsables del programa.",
+     "Combinar la participación de evaluadores internos y externos.",
+     "Ser realizada por los propios participantes sobre sus actuaciones."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "fa06a596debf"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En la evaluación de programas de intervención, el sectarismo consiste en:",
+    "opts": [
+     "Reducir la evaluación a la cuantificación de los resultados.",
+     "Confundir los diferentes niveles y objetos de evaluación.",
+     "Introducir parcialidad en la selección y difusión de la información debido a prejuicios o intereses.",
+     "Establecer los criterios de evaluación después de finalizar el programa."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "e8834ad224d4"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Los destinatarios de la evaluación de un programa de intervención son:",
+    "opts": [
+     "Los profesionales encargados de ejecutar el programa.",
+     "Los diferentes grupos implicados en el programa, sus beneficiarios y la sociedad.",
+     "Los responsables institucionales que financian el programa.",
+     "Los evaluadores encargados de analizar los resultados."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "5b7200040da8"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el marco de la intervención educativa, ¿cuál es la característica principal que distingue a la calificación respecto a la evaluación?",
+    "opts": [
+     "Es un proceso global e integral que abarca el análisis del contexto y la toma de decisiones institucionales.",
+     "Consiste exclusivamente en la expresión cualitativa o cuantitativa del juicio de valor sobre los logros del alumno.",
+     "Se realiza de forma externa al centro educativo mediante la Administración Educativa.",
+     "Constituye la fase previa del diagnóstico orientada a prever las necesidades del programa."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "4f8484b80c1e"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad primordial de la evaluación formativa durante el desarrollo de un programa?",
+    "opts": [
+     "Certificar formalmente la calidad del programa ante consumidores o audiencias externas.",
+     "Asignar una calificación acreditativa final al alumnado participante para decidir su promoción.",
+     "Recoger información útil y a tiempo para introducir cambios y mejoras en el funcionamiento del programa.",
+     "Evaluar únicamente los costos económicos finales en relación con los beneficios financieros obtenidos."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "091926d42eb0"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el modelo de «Evaluación orientada al logro de los objetivos» de Ralph Tyler, ¿cuál es la primera fase del proceso evaluativo?",
+    "opts": [
+     "Recoger los datos de la realidad mediante observaciones cuantitativas.",
+     "Identificar y enunciar las metas del programa en términos de conducta observable.",
+     "Contrastar los hallazgos con los diferentes grupos de audiencias implicados.",
+     "Seleccionar comités externos y jueces evaluadores independientes."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "e452025a0695"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Dentro del proceso de evaluación de programas, ¿qué aspecto se analiza específicamente en la dimensión de implantación?",
+    "opts": [
+     "La valoración de los efectos secundarios y el retorno económico a largo plazo.",
+     "La adecuación de las estrategias, actividades, secuencias y recursos a la situación de partida.",
+     "El estudio exclusivo del contexto sociocultural anterior al diseño del proyecto.",
+     "La acreditación de la cualificación profesional del personal en el informe de cierre."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "9f98e4ccb555"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué condición previa es indispensable para que la evaluación de un programa de intervención sea factible y rigurosa?",
+    "opts": [
+     "Que el programa haya sido diseñado e implementado por un evaluador externo de forma exclusiva.",
+     "Que los objetivos estén articulados adecuadamente para derivar indicadores medibles y el programa esté aplicado en su mayoría.",
+     "Que la evaluación sea de carácter sumativo y se enfoque únicamente en los rendimientos finales del alumnado.",
+     "Que se hayan eliminado por completo los efectos no planificados durante la ejecución."
+    ],
+    "a": 1,
+    "shuffle": true,
+    "expl": "Que el programa se haya aplicado en su mayoría es un requisito para valorar sus resultados finales, no para realizar una evaluación inicial o formativa."
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "0853d8eb8025"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según Scriven (1980), ¿qué es la evaluación?",
+    "opts": [
+     "Un proceso de recogida de datos cuantitativos para medir resultados.",
+     "Un proceso de determinar el valor y la calidad de algo, cuyo resultado es una valoración.",
+     "Una técnica de control para comprobar si se han cumplido los objetivos.",
+     "Un procedimiento para comparar los resultados económicos de un programa."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "1bcbb62b3f1e"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la principal diferencia entre la evaluación formativa y la evaluación sumativa?",
+    "opts": [
+     "La formativa la realizan siempre evaluadores externos y la sumativa evaluadores internos.",
+     "La formativa se centra en los resultados finales y la sumativa en el desarrollo del programa.",
+     "La formativa busca mejorar el programa durante su desarrollo y la sumativa valorar sus resultados finales.",
+     "Ambas tienen la misma finalidad, pero utilizan diferentes instrumentos de recogida de datos."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "5013ebfee2ba"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza principalmente a la evaluación procesual?",
+    "opts": [
+     "Se realiza antes de comenzar el programa para detectar necesidades.",
+     "Se lleva a cabo durante la ejecución del programa, recogiendo información continua y sistemática.",
+     "Se realiza únicamente al finalizar el programa para valorar sus resultados.",
+     "La llevan a cabo exclusivamente evaluadores externos."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "c1a7f177a46d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué diferencia existe entre la evaluación externa y la evaluación interna?",
+    "opts": [
+     "La externa la realizan los responsables del programa y la interna, personas ajenas a la institución.",
+     "La externa la realizan evaluadores ajenos a la institución y la interna, profesionales de la institución que no intervienen en el programa.",
+     "Ambas las realizan exclusivamente los responsables directos del programa.",
+     "La interna se realiza al finalizar el programa y la externa, antes de iniciarlo."
+    ],
+    "a": 1,
+    "shuffle": true,
+    "expl": "La evaluación interna también puede incluir a personas que participan en el propio programa. La opción marcada es la que mejor diferencia la procedencia de los evaluadores."
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "fd97ca2a94c0"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué debe tenerse en cuenta para realizar adecuadamente una evaluación de programas?",
+    "opts": [
+     "Recoger únicamente los resultados finales y compararlos con los objetivos iniciales.",
+     "Centrarse en el trabajo del evaluador y evitar la participación de los beneficiarios.",
+     "Analizar necesidades y contexto, diseño, aplicación y resultados; planificar la recogida de información y utilizarla para orientar decisiones y mejoras.",
+     "Realizar una medición de resultados sin necesidad de analizar el proceso ni las condiciones de aplicación."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "3422024c43f3"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Para qué se evalúa un programa de intervención?",
+    "opts": [
+     "Para elegir el nombre del programa.",
+     "Para valorar su funcionamiento y tomar decisiones de mejora.",
+     "Para preparar la lista de participantes.",
+     "Para organizar el calendario de actividades."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "de3419522c74"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es el primer paso del proceso de evaluación?",
+    "opts": [
+     "Formular juicios.",
+     "Tomar decisiones.",
+     "Presentar los resultados.",
+     "Recoger información."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "4a13d577e31f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿En qué momento se realiza la evaluación inicial o diagnóstica?",
+    "opts": [
+     "Antes de aplicar el programa.",
+     "A mitad del programa.",
+     "Al terminar el programa.",
+     "Durante el seguimiento posterior."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "753af36b8c7f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué se comprueba al analizar los resultados de un programa?",
+    "opts": [
+     "Cómo se redactaron las actividades.",
+     "Qué materiales se eligieron al inicio.",
+     "En qué medida se alcanzaron los objetivos.",
+     "Cómo se asignaron las tareas al equipo."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "61b95c2177cb"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la finalidad principal de la evaluación de programas?",
+    "opts": [
+     "Comprobar si el programa responde a las necesidades planteadas y valorar la calidad de sus resultados.",
+     "Establecer una calificación numérica para las personas participantes.",
+     "Controlar exclusivamente el trabajo de los profesionales que aplican el programa.",
+     "Determinar los recursos económicos necesarios para iniciar una intervención."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "800feb3a9687"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué elementos se incluyen en la evaluación de un programa de intervención?",
+    "opts": [
+     "Únicamente los resultados obtenidos al finalizar el programa.",
+     "Solamente los objetivos y los recursos económicos.",
+     "Exclusivamente las actividades desarrolladas por los participantes.",
+     "Las necesidades del contexto, el diseño, la planificación, la aplicación y los resultados del programa."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7b4d7f8a084a"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué caracteriza a la evaluación sumativa?",
+    "opts": [
+     "Valora la eficacia del programa en su totalidad una vez que ha finalizado.",
+     "Identifica las necesidades iniciales antes de diseñar el programa.",
+     "Recoge información durante el desarrollo para introducir cambios de mejora.",
+     "Se centra en modificar los objetivos antes de comenzar la intervención."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "dba0b3d83da8"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según la evaluación de Scriven (1980), la evaluación es un proceso cuyo objetivo principal es:",
+    "opts": [
+     "Determinar el valor y la calidad de algo, siendo las evaluaciones el resultado de dicho proceso.",
+     "Medir cuantitativamente los conocimientos teóricos del alumnado al final de una etapa escolar.",
+     "Analizar los efectos producidos por una intervención educativa.",
+     "Obtener información para fundamentar decisiones sobre un programa."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7ceae744588b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La función de evaluación formativa se caracteriza por:",
+    "opts": [
+     "Valorar la eficacia global del programa una vez finalizado.",
+     "Comparar los resultados obtenidos con los de otros programas similares.",
+     "Recoger información durante el desarrollo del programa para favorecer su mejora.",
+     "Certificar oficialmente la calidad alcanzada por el programa."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "f33ca5bb1d7d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La calificación puede entenderse como:",
+    "opts": [
+     "Un proceso amplio de valoración y toma de decisiones.",
+     "La recogida sistemática de información para mejorar programas.",
+     "La expresión cualitativa o cuantitativa de un juicio de valor.",
+     "Un procedimiento de investigación educativa."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7e7be16719c3"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La evaluación formativa y sumativa se diferencian fundamentalmente en:",
+    "opts": [
+     "La persona que la realiza.",
+     "La finalidad que persiguen.",
+     "Los instrumentos que utilizan.",
+     "El lugar donde se desarrolla."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "0c19be6da7b5"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La evaluación diagnóstica tiene como propósito principal:",
+    "opts": [
+     "Certificar los resultados alcanzados.",
+     "Comprobar la satisfacción de los participantes.",
+     "Valorar el impacto final del programa.",
+     "Detectar necesidades y conocer la situación de partida."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7e67322e6e05"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son las tres fases secuenciales que integran el proceso de evaluación?",
+    "opts": [
+     "Medir la conducta, aplicar un examen y clasificar a los participantes.",
+     "Obtener información, formular juicios y tomar decisiones.",
+     "Diagnosticar necesidades, sancionar las deficiencias y emitir una certificación."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "8a1be1ee164b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el temario, ¿qué caracteriza a la calificación a diferencia de la evaluación?",
+    "opts": [
+     "Es la expresión cualitativa o cuantitativa del juicio de valor emitido sobre los logros del alumnado.",
+     "Es un proceso amplio y sistemático para determinar el valor general de cualquier actividad humana.",
+     "Es la recogida inicial de necesidades antes de diseñar una intervención."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "a7492a2894ee"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cómo se define un \"programa\" en el ámbito de la evaluación de intervenciones?",
+    "opts": [
+     "Un título formal emitido por la Administración Educativa para acreditar a los alumnos.",
+     "Un conjunto especificado de acciones humanas y recursos materiales organizados para resolver un problema social o personal.",
+     "Un examen sistemático que realiza únicamente un evaluador externo al finalizar un proyecto."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "b66a3dfa7e43"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En las dimensiones de la evaluación, ¿cuáles son los rasgos distintivos de la evaluación formativa?",
+    "opts": [
+     "Su propósito es certificar la calidad del programa y la realiza un evaluador externo.",
+     "Su propósito es mejorar el programa y la lleva a cabo un evaluador interno.",
+     "Su finalidad principal es rendir cuentas a los consumidores potenciales al terminar el proceso."
+    ],
+    "a": 1,
+    "shuffle": true,
+    "expl": "El cuadro del tema vincula la evaluación formativa con un evaluador interno. En la práctica, el carácter formativo depende de su finalidad de mejora y puede intervenir un evaluador externo."
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "36da4b88e2b5"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según su extensión, ¿cómo se clasifica la evaluación?",
+    "opts": [
+     "Inicial y final.",
+     "Interna y externa.",
+     "Global y parcial.",
+     "Formativa y sumativa."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "3aab3af13315"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué funciones tiene la evaluación inicial?",
+    "opts": [
+     "Diagnóstica, pronóstica y previsora.",
+     "Orientadora, reguladora y motivadora.",
+     "Integradora, promocional y acreditativa.",
+     "Administrativa y participativa."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "3f7f0e037d9e"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué dos situaciones se comparan al evaluar un programa de intervención?",
+    "opts": [
+     "La situación familiar y la escolar.",
+     "La situación económica y la social.",
+     "La situación del profesor y del alumno.",
+     "La situación prevista y la situación real."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "7898d392d6b5"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según Scriven, ¿en qué consiste la evaluación?",
+    "opts": [
+     "En comprobar únicamente si se han alcanzado los objetivos.",
+     "En determinar el valor y la calidad de algo.",
+     "En establecer nuevas teorías educativas.",
+     "En recoger exclusivamente datos numéricos."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "d702fce81a43"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la primera actuación que debe realizarse al abordar la evaluación de un programa?",
+    "opts": [
+     "Comprobar los resultados finales.",
+     "Valorar la satisfacción de los participantes.",
+     "Estudiar las necesidades y el contexto que han originado el programa.",
+     "Realizar el seguimiento de su aplicación."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 4"
+   ],
+   "lid": "c578bae5f39b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es uno de los principales objetivos de la educación inclusiva?",
+    "opts": [
+     "Atender exclusivamente al alumnado con NEEs.",
+     "Garantizar la equidad y la calidad educativa para todos.",
+     "Separar al alumnado según sus capacidades.",
+     "Priorizar los resultados académicos individuales."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "1376cb499da2"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la primera etapa del proceso de aplicación del Index for Inclusion?",
+    "opts": [
+     "Elaboración de un plan de mejora escolar.",
+     "Evaluación del proceso del Index.",
+     "Implementación de los aspectos susceptibles de desarrollo.",
+     "Inicio del proceso del Index."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "b2d0eb9be28b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la principal diferencia entre integración e inclusión?",
+    "opts": [
+     "La integración se dirige a todos los alumnos y la inclusión solo a los alumnos con NEE.",
+     "Ambas tienen exactamente los mismos objetivos.",
+     "La integración se centra en el alumno, mientras que la inclusión implica transformar el centro y la comunidad educativa.",
+     "La inclusión se centra exclusivamente en los profesores de apoyo."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "999e01869cd6"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es el objetivo principal de la herramienta HORA?",
+    "opts": [
+     "Evaluar únicamente el rendimiento académico del alumnado.",
+     "Clasificar a los alumnos según sus necesidades educativas.",
+     "Analizar la realidad del centro y orientar posibles planes de mejora inclusiva.",
+     "Sustituir las funciones del profesorado de apoyo."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "6faa70aed19f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿En cuántas fases se estructura la Guía REINE?",
+    "opts": [
+     "Tres fases.",
+     "Cinco fases.",
+     "Cuatro fases.",
+     "Seis fases."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "d447a8aa05d6"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el cuadro comparativo del tema entre el enfoque de la integración y el de la inclusividad, ¿qué rasgo diferencia al modelo inclusivo frente al integrador?",
+    "opts": [
+     "Se percibe como una innovación dirigida específicamente al alumnado con NEE",
+     "Plantea un currículo común y concibe el proceso como reforma educativa",
+     "Configura la práctica educativa alrededor de un continuo de integración",
+     "Centra la intervención en el alumno mediante servicios de apoyo externo"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "8c7710a00d52"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el Plan Nacional de Educación Especial de 1978, ¿qué implicación concreta se asocia al principio de «normalización de servicios»?",
+    "opts": [
+     "Aplicar directamente el principio de normalización al ámbito de la educación",
+     "Garantizar una enseñanza adaptada a las características de cada estudiante",
+     "Aceptar a las personas y hacerlas beneficiarias del sistema ordinario",
+     "Responder a las necesidades educativas específicas sectorizando la atención"
+    ],
+    "a": 2,
+    "shuffle": true,
+    "expl": "Se ha aclarado el enunciado histórico. El Plan Nacional corresponde a España y el Informe Warnock al Reino Unido; ambos son de 1978."
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "6408da5cc4a3"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué diferencia metodológica y de alcance distingue al «LEA Review Framework» frente al kit de herramientas «ILFE» de la UNESCO?",
+    "opts": [
+     "Evalúa políticas de la administración educativa local con datos mixtos",
+     "Se estructura en seis cuadernillos de reflexión y autoevaluación interna del aula",
+     "Utiliza exclusivamente entrevistas cualitativas dirigidas al equipo directivo",
+     "Está diseñado únicamente para centros específicos de educación especial"
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "831308fc0197"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En la estructura de la Guía REINE («Reflexión Ética sobre la Inclusión en la Escuela»), ¿cómo se organizan sus cinco fases y qué producto exige la constitución del grupo de trabajo en la fase de preparación?",
+    "opts": [
+     "En cuatro dimensiones curriculares y un informe de diagnóstico del claustro",
+     "En tres bloques de intervención y un proyecto curricular actualizado",
+     "En cinco indicadores operativos y una memoria anual de convivencia",
+     "En seis áreas organizativas y un acta firmada por el grupo transversal"
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "ac5a28ffd1d3"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Dentro del «Index for Inclusion» de Booth y Ainscow, ¿en qué dimensión y sección específica se evalúa que «la diversidad del alumnado se utilice como un recurso para la enseñanza y el aprendizaje»?",
+    "opts": [
+     "En la Dimensión A (Culturas inclusivas), dentro de construir comunidad.",
+     "En la Dimensión C (Prácticas inclusivas), dentro de movilizar recursos.",
+     "En la Dimensión B (Políticas inclusivas), dentro de organizar el apoyo.",
+     "En la Dimensión C (Prácticas inclusivas), dentro de orquestar el aprendizaje."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "a29b9825f75e"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En relación con las barreras para el aprendizaje y la participación, la perspectiva inclusiva sostiene que:",
+    "opts": [
+     "Las dificultades surgen principalmente de las limitaciones individuales del alumnado.",
+     "Las necesidades específicas del alumnado son el principal factor explicativo de la exclusión escolar.",
+     "Las dificultades aparecen en la interacción entre el alumnado y los contextos educativos, sociales y culturales.",
+     "La identificación diagnóstica constituye el elemento central para garantizar la inclusión."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "9968e0ad2872"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Una diferencia fundamental entre el modelo de integración y el modelo de inclusión es que:",
+    "opts": [
+     "La integración persigue la adaptación del sistema educativo a la diversidad, mientras que la inclusión se centra en la adaptación individual.",
+     "La integración pretende incorporar al alumnado al sistema existente, mientras que la inclusión impulsa la transformación del sistema para responder a toda la diversidad.",
+     "La integración y la inclusión comparten los mismos principios, diferenciándose únicamente en la terminología empleada.",
+     "La integración prioriza la participación de todo el alumnado, mientras que la inclusión se centra en colectivos concretos."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "da91eb280258"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Dentro del Index for Inclusion, la dimensión «Crear culturas inclusivas» se caracteriza por:",
+    "opts": [
+     "Favorecer el desarrollo de una comunidad acogedora y la consolidación de valores inclusivos compartidos.",
+     "Diseñar las adaptaciones curriculares individualizadas más adecuadas para cada estudiante.",
+     "Coordinar los servicios especializados externos que apoyan al centro educativo.",
+     "Evaluar el rendimiento escolar mediante indicadores de calidad educativa."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "ef20df4f62f1"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Cuando un centro utiliza el Index for Inclusion como instrumento de mejora, su finalidad principal consiste en:",
+    "opts": [
+     "Clasificar los niveles de inclusión alcanzados por los distintos centros educativos.",
+     "Determinar qué alumnado requiere apoyos especializados permanentes.",
+     "Promover procesos de reflexión, participación y cambio orientados a reducir barreras y aumentar la participación de todo el alumnado.",
+     "Establecer estándares universales para evaluar la eficacia de los programas de educación especial."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "1b09f6b9ba2d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el enfoque de la inclusión, la intervención educativa gira en torno a:",
+    "opts": [
+     "Los servicios de apoyo externos exclusivamente.",
+     "El alumnado con NEE de manera específica.",
+     "El centro y la comunidad educativa, con un currículo común para todos.",
+     "La clasificación del alumnado según sus necesidades."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "63ddf0295d03"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál de las siguientes herramientas tiene como objetivo analizar exhaustivamente las posibilidades de un centro para mejorar la enseñanza-aprendizaje y la participación de toda la comunidad educativa?",
+    "opts": [
+     "LEA Review Framework.",
+     "Guía REINE.",
+     "Herramienta HORA.",
+     "Index for Inclusion."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "19e8d02d98d4"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el Index for Inclusion, ¿cuál es una de las tres dimensiones principales de autoevaluación de los centros?",
+    "opts": [
+     "Recursos económicos.",
+     "Infraestructuras tecnológicas.",
+     "Crear culturas inclusivas.",
+     "Competencias digitales."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "9e2b9a1bd9f1"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Quiénes fueron los autores del Index for Inclusion y en qué año se desarrolló?",
+    "opts": [
+     "UNESCO, en 1994.",
+     "Tony Booth y Mel Ainscow, en el año 2000.",
+     "Blanco y Flecha, en 2003.",
+     "Ainscow y Warnock, en 1978."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "aee77a8125ee"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué son las barreras para el aprendizaje y la participación según el Index for Inclusion?",
+    "opts": [
+     "Las dificultades que se producen exclusivamente por las deficiencias personales del alumno.",
+     "Los problemas relacionados únicamente con la falta de recursos económicos.",
+     "Las dificultades que aparecen en la interacción entre los estudiantes y sus contextos.",
+     "Las limitaciones que impiden al profesorado desarrollar su trabajo."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "a8fe6022dc7b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuántas dimensiones se delimitaron inicialmente para construir el cuestionario EVADIE?",
+    "opts": [
+     "Cinco dimensiones.",
+     "Seis dimensiones.",
+     "Ocho dimensiones.",
+     "Diez dimensiones."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "59be44e46d6f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es el objetivo fundamental de la educación inclusiva?",
+    "opts": [
+     "Defender la equidad y la calidad educativa para todos los alumnos.",
+     "Evitar la exclusión y la segregación en la educación.",
+     "Fomentar la participación de toda la comunidad educativa.",
+     "Todas son correctas."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "93132c0fd68a"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la principal diferencia entre integración e inclusión?",
+    "opts": [
+     "La integración se dirige a todos los alumnos sin excepción.",
+     "La inclusión se centra exclusivamente en los alumnos con necesidades educativas especiales.",
+     "La integración busca una reforma educativa de todo el centro y la inclusión se centra únicamente en el alumno.",
+     "Todas son falsas."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "2f8bf0bf9f8d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son las tres dimensiones principales del Index for Inclusion?",
+    "opts": [
+     "Crear culturas inclusivas, elaborar políticas inclusivas y desarrollar prácticas inclusivas.",
+     "Evaluar, planificar y calificar.",
+     "Integración, normalización y segregación.",
+     "Cultura, evaluación y resultados."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "6c40240c4c3b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son las fases del proceso del Index for Inclusion?",
+    "opts": [
+     "Inicio del proceso y análisis del centro educativo.",
+     "Elaboración de un plan de mejora escolar e implementación de los aspectos susceptibles de desarrollo.",
+     "Evaluación del proceso del Index.",
+     "Todas son correctas."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "7e6116bec11b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué documento de 1978 en el Reino Unido consolidó el movimiento a favor de la normalización y dio mayor peso al contexto que al déficit?",
+    "opts": [
+     "La Declaración de Salamanca",
+     "El Informe Warnock",
+     "La Ley 13/1982 (LISMI)",
+     "La Ley Orgánica de Educación (LOE)"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "beec07fa3246"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el Index for Inclusion de Booth y Ainscow, ¿qué dimensión se centra en transformar el centro mediante cambios organizativos y curriculares que eviten la exclusión?",
+    "opts": [
+     "Dimensión A: Crear culturas inclusivas",
+     "Dimensión B: Elaborar políticas inclusivas",
+     "Dimensión C: Desarrollar prácticas inclusivas",
+     "Dimensión D: Evaluar el impacto comunitario"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "30e7bcd284c3"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿En cuántas etapas secuenciales se organiza el proceso de trabajo con el Index for Inclusion según el documento?",
+    "opts": [
+     "Tres etapas",
+     "Cuatro etapas",
+     "Cinco etapas",
+     "Seis etapas"
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "e0dc23dc9347"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál de las siguientes herramientas está estructurada en seis bloques generales de intervención, incluyendo titularidad, equipo directivo, profesionales, alumnado, familia y comunidad/entorno?",
+    "opts": [
+     "LEA Review Framework",
+     "Guía REINE",
+     "Herramienta HORA",
+     "Cuestionario AVACO-EVADIE."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "12de6c605626"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Tras el Informe Warnock (Reino Unido, 1978), ¿qué ley sobre integración de personas con discapacidad se promulgó en España en 1982?",
+    "opts": [
+     "La Ley 13/1982, de 7 de abril, de Integración Social de Minusválidos (LISMI)",
+     "La Ley Orgánica 2/2006, para las enseñanzas no universitarias (LOE)",
+     "La Ley 2/2003, que establece el marco normativo del Sistema Universitario (LOSU)",
+     "La ORDEN EDU/849/2010, de 18 de marzo, para la atención a la diversidad en el ámbito educativo"
+    ],
+    "a": 0,
+    "shuffle": true,
+    "expl": "La LISMI es una ley española de 1982. El Informe Warnock se publicó en el Reino Unido en 1978."
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "5a5ab5e249bb"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "El Index for inclusion es:",
+    "opts": [
+     "Un instrumento de autoevaluación que ayuda a las escuelas a reflexionar sobre su práctica educativa, con el fin de hacer avanzar el pensamiento y la práctica hacia medidas más inclusivas.",
+     "Un conjunto de seis cuadernillos que contienen herramientas y actividades que pueden ser usados por las escuelas para llevar a cabo procesos de reflexión y de debate que permiten una auto-evaluación de su situación.",
+     "Una serie de indicadores que tratan de definir operacionalmente las características de una política inclusiva.",
+     "Una herramienta que analiza la realidad y el contexto orientándose hacia posibles planes de mejora, siendo cada centro quien seleccione las prácticas y marque sus propios plazos de acción que le permiten avanzar hacia los objetivos planteados."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "6b41ab2b643c"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La educación inclusiva supone…",
+    "opts": [
+     "Desarrollar y facilitar el proceso de enseñanza-aprendizaje por parte de todos, fomentando la participación en la escuela.",
+     "Ayudar a construir hábitos de disciplina, constancia y esfuerzo personal, dejando poco espacio a la creatividad y el pensamiento crítico.",
+     "Cultivar principios éticos, cívicos y morales para convivir, tomar decisiones responsables y construir una sociedad más justa y respetuosa.",
+     "Trabajar habilidades sociales y emocionales, participación ciudadana y hábitos saludables a través de proyectos y talleres."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "d1bfc6bee5cc"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿En qué se basa la educación inclusiva según INICO (2009)?",
+    "opts": [
+     "La educación inclusiva apuesta por una educación de calidad para todos.",
+     "La educación inclusiva promueve la participación de toda la comunidad.",
+     "La educación inclusiva busca el éxito de todos los alumnos en una escuela para todos.",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 3,
+    "shuffle": false
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "8686029dd429"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es el objetivo principal del Index for Inclusion?",
+    "opts": [
+     "Impulsar cambios hacia una mayor inclusión educativa en los centros escolares.",
+     "Evaluar únicamente el rendimiento académico del alumnado.",
+     "Establecer normas de disciplina para mejorar la convivencia escolar.",
+     "Seleccionar al alumnado según sus capacidades de aprendizaje."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "630be9bd6425"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cómo aparecen las barreras del aprendizaje y la participación?",
+    "opts": [
+     "A través de la interacción entre los estudiantes y sus contextos.",
+     "Por la falta de capacidad intelectual de los estudiantes.",
+     "Por las dificultades individuales de cada alumno.",
+     "Por la falta de interés del alumnado en aprender."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "dbe447293104"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son las fases del proceso del Index for Inclusion?",
+    "opts": [
+     "Inicio del proceso, análisis del centro, elaboración de un plan de mejora, implementación y evaluación.",
+     "Evaluación inicial, selección del alumnado, aplicación de pruebas y calificación.",
+     "Diagnóstico, intervención individual, adaptación curricular y evaluación final.",
+     "Planificación, selección de contenidos, enseñanza y evaluación del alumnado."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "a12c55402b14"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son los cuatro principios rectores del Plan Nacional de Educación Especial de 1978 en España?",
+    "opts": [
+     "Normalización de servicios, Individualización de la enseñanza, Integración escolar y Sectorización de la atención educativa.",
+     "Exclusión, Segregación, Integración e Inclusión escolar.",
+     "Preparación, Planificación, Actuación y Comunicación contextual.",
+     "Titularidad, Equipo directivo, Profesionales y Alumnado."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "1e10aba7f94f"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué hito marco en el Reino Unido (1978) introdujo el concepto de Necesidades Educativas Especiales (NEE) impulsando el modelo inclusivo?",
+    "opts": [
+     "La Guía REINE.",
+     "El Informe Warnock.",
+     "La Ley LISMI 13/1982.",
+     "El Marco LEA Review."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "2f6518f6f1f4"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿A qué corresponden las siglas de la herramienta HORA orientada a la evaluación en centros de Educación Especial?",
+    "opts": [
+     "Herramienta Orientada a la Reflexión y la Acción para el desarrollo de la Inclusión.",
+     "Hoja Organizada de Recursos y Adaptaciones Curriculares.",
+     "Habilidades Organizadas para la Revisión de Aulas Inclusivas.",
+     "Heterogeneidad y Orientación en la Red de Aprendizaje."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "7a293ed146af"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En la Guía REINE (Reflexión Ética sobre la Inclusión en la Escuela), ¿cómo se organiza procedimentalmente la evaluación del centro?",
+    "opts": [
+     "En 3 dimensiones con un máximo de 12 indicadores cada una.",
+     "En 5 fases (Preparación, Planificación, Actuación/Reflexión, Comunicación, Seguimiento/Evaluación) organizadas en 6 áreas cada una.",
+     "En 6 bloques generales orientados únicamente a la titularidad del centro.",
+     "En 4 principios generales sin áreas de actuación definidas."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "710ff79b86e7"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son los dos objetivos fundamentales de la educación inclusiva?",
+    "opts": [
+     "Mejorar las calificaciones y aumentar la competitividad.",
+     "Defender la equidad y la calidad educativa, y luchar contra la exclusión y la segregación.",
+     "Separar al alumnado según sus capacidades.",
+     "Priorizar la educación individual frente a la colectiva."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "590f89c8a29a"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuáles son los tres conceptos clave en los que se basa el Index?",
+    "opts": [
+     "Educación inclusiva, eficacia y mejora escolar, y barreras para el aprendizaje y la participación.",
+     "Diagnóstico, intervención y tratamiento.",
+     "Currículo, evaluación y calificaciones.",
+     "Normalización, segregación y clasificación."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "98172fb5639b"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es el objetivo de la guía REINE?",
+    "opts": [
+     "Organizar un proceso que oriente las prácticas educativas hacia una educación inclusiva desde una reflexión ética.",
+     "Evaluar únicamente el rendimiento del alumnado.",
+     "Clasificar los centros educativos.",
+     "Sustituir las adaptaciones curriculares."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "eac5510cde8c"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el enfoque de evaluación orientada al logro de los objetivos de Tyler, ¿cuál es una de las fases del proceso de evaluación?",
+    "opts": [
+     "Organizar los grupos de trabajo del alumnado.",
+     "Seleccionar los recursos materiales del programa.",
+     "Identificar y enunciar las metas del programa en términos de conducta observable.",
+     "Elaborar las actividades de intervención."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "ce55b190f1ed"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué se analiza durante la fase de análisis de necesidades de un programa?",
+    "opts": [
+     "Las personas y sus contextos.",
+     "Los resultados finales del programa.",
+     "La satisfacción del alumnado con las actividades.",
+     "La estructura de las actividades de intervención."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "4a4409144d45"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué aspecto se tiene en cuenta durante la fase de diseño del programa?",
+    "opts": [
+     "La satisfacción del alumnado con los resultados.",
+     "La participación del alumnado durante la implantación.",
+     "La valoración de los logros alcanzados.",
+     "La calidad del programa y la adecuación de sus metas al contexto."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "bcc8fbd03b91"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué se evalúa principalmente durante el análisis de los resultados de un programa?",
+    "opts": [
+     "La planificación de las actividades.",
+     "La medida de los logros y su valoración.",
+     "La organización de los recursos humanos.",
+     "La adecuación de las estrategias a la situación inicial."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "347dd8cb40cd"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "El principio de equidad en la educación inclusiva consiste en:",
+    "opts": [
+     "Proporcionar los mismos recursos educativos a todo el alumnado.",
+     "Establecer una metodología de enseñanza uniforme para garantizar la igualdad.",
+     "Proporcionar a cada alumno los recursos y apoyos necesarios en función de sus características y necesidades individuales.",
+     "Centrar los apoyos educativos exclusivamente en el alumnado con discapacidad."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "ceca43200c9c"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En la segunda etapa del proceso de trabajo con el Index for Inclusion, denominada análisis del centro, se pretende:",
+    "opts": [
+     "Constituir el grupo coordinador y familiarizarlo con los indicadores.",
+     "Recoger las aportaciones de la comunidad educativa e identificar las prioridades de mejora.",
+     "Incorporar las prioridades detectadas al plan de mejora escolar.",
+     "Poner en práctica las actuaciones de mejora y registrar su progreso."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "25511f858e09"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es uno de los objetivos fundamentales de la educación inclusiva según el material de estudio?",
+    "opts": [
+     "Centrar las actuaciones exclusivamente en la atención individualizada del alumnado con necesidades educativas especiales fuera del aula ordinaria.",
+     "Garantizar una educación de calidad y equitativa para todo el alumnado mediante la participación activa de toda la comunidad.",
+     "Reemplazar el currículo general del centro por programas de estudio independientes para cada grupo de estudiantes.",
+     "Restringir la provisión de apoyos pedagógicos únicamente al profesorado especialista de orientación externa."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "ee9bc0314859"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el marco teórico del Index for Inclusion y el modelo social, ¿cómo se definen las dificultades que experimenta el alumnado en la escuela?",
+    "opts": [
+     "Surgen como barreras para el aprendizaje y la participación producidas en la interacción del estudiante con su contexto.",
+     "Derivan de déficits biológicos e intelectuales inherentes y de carácter exclusivo de cada individuo.",
+     "Constituyen un problema personal del alumno que debe solucionarse antes de acceder al currículo ordinario.",
+     "Representan limitaciones absolutas que impiden la flexibilización de los contenidos curriculares."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "bb6bb00a1569"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Cuál es la principal diferencia entre integración e inclusión educativa?",
+    "opts": [
+     "La integración se dirige a todos, mientras que la inclusión solo al alumnado con NEEs.",
+     "Ambas se centran exclusivamente en el alumno.",
+     "La integración se centra en alumnos con NEEs, mientras que la inclusión se dirige a todos y gira en torno al centro y la comunidad educativa.",
+     "La inclusión da más importancia a los apoyos externos que la integración."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "0e3c34c5aa9a"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué objetivo persigue la educación inclusiva?",
+    "opts": [
+     "Organiza al alumnado en grupos fijos según su rendimiento.",
+     "Favorece la participación y el aprendizaje de todo el alumnado.",
+     "Centra la intervención en el alumnado con necesidades educativas especiales.",
+     "Prioriza el rendimiento académico como criterio de participación."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "9cd5e6e76e64"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Para qué se utiliza el Index for Inclusion en un centro escolar?",
+    "opts": [
+     "Sirve para asignar las calificaciones del alumnado.",
+     "Sirve para comparar los resultados académicos de distintos centros.",
+     "Sirve para determinar qué alumnado necesita una adaptación curricular individual.",
+     "Sirve para que el centro evalúe su situación e identifique mejoras en inclusión."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "efe502a1e732"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Un centro organiza los apoyos para atender a la diversidad del alumnado. ¿A qué dimensión del Index for Inclusion corresponde esta actuación?",
+    "opts": [
+     "A la elaboración de políticas inclusivas.",
+     "A la creación de culturas inclusivas.",
+     "Al desarrollo de prácticas inclusivas.",
+     "A la evaluación de los resultados académicos."
+    ],
+    "a": 0,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "f540241af324"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué se hace en la fase de análisis del centro según el Index for Inclusion?",
+    "opts": [
+     "Se constituye el grupo coordinador.",
+     "Se ponen en práctica las prioridades de mejora.",
+     "Se recogen las aportaciones de la comunidad educativa y se deciden las prioridades de mejora.",
+     "Se evalúan las innovaciones que ya se han aplicado."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "7ec0ed0c9ccd"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿En qué año se publicó en el Reino Unido el Informe Warnock, hito fundamental en el desarrollo de la educación especial e inclusiva?",
+    "opts": [
+     "1975",
+     "1978",
+     "1982",
+     "1990"
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "6fd1c9455766"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "La Guía REINE (“Reflexión Ética sobre la Inclusión en la Escuela”) organiza su camino de trabajo a través de:",
+    "opts": [
+     "Tres dimensiones enfocadas exclusivamente en la arquitectura universal.",
+     "Cuatro indicadores de evaluación cuantitativa.",
+     "Cinco fases: proceso de preparación, planificación, actuación y reflexión, comunicación, y seguimiento y evaluación.",
+     "Seis cuadernillos dirigidos de manera exclusiva a la administración educativa local."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "242be961e763"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "En el modelo de educación inclusiva, ¿cuál es el cambio fundamental en la forma de conceptualizar las dificultades de aprendizaje en comparación con modelos tradicionales?",
+    "opts": [
+     "Considerar que las barreras se deben únicamente a la falta de motivación personal del estudiante.",
+     "Considerar que el problema no radica en el estudiante, sino en las barreras del propio sistema educativo.",
+     "Desplazar la responsabilidad educativa por completo hacia los especialistas de apoyo externo.",
+     "Atribuir el origen de las dificultades exclusivamente a un déficit intelectual o biológico del alumno."
+    ],
+    "a": 1,
+    "shuffle": true,
+    "expl": "El modelo social analiza las barreras que surgen en la interacción del alumnado con sus contextos."
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "0fdd64f36de6"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "De acuerdo con el esquema del proceso de cambio hacia la inclusión (UNESCO, 2005), ¿qué consecuencia organizativa se deriva de la fase de 'Aceptación' sustentada en la benevolencia o caridad?",
+    "opts": [
+     "Integración.",
+     "Educación inclusiva.",
+     "Exclusión.",
+     "Segregación."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "73f094c897ea"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Entre las aportaciones esenciales del concepto de inclusión educativa se destaca el 'Diálogo igualitario'. ¿Qué principio define a esta aportación?",
+    "opts": [
+     "Priorizar únicamente las decisiones académicas formuladas por expertos y técnicos externos.",
+     "Reconocer que todas las personas son iguales y que todas las opiniones tienen el mismo valor en la comunidad.",
+     "Limitar las discusiones sobre inclusión al profesorado de apoyo especializado.",
+     "Establecer una jerarquía estricta en la que la voz del equipo directivo prevalece sobre las familias."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "6e9faa44c927"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué supuso la aprobación del Informe Warnock en 1978?",
+    "opts": [
+     "La eliminación de la educación especial.",
+     "La creación del principio de sectorización.",
+     "La introducción del concepto de necesidades educativas especiales.",
+     "La implantación de la educación inclusiva en España."
+    ],
+    "a": 2,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "3e8420f2d2aa"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "Según el modelo social o sociocrítico, ¿cómo aparecen las barreras para el aprendizaje y la participación?",
+    "opts": [
+     "Únicamente por las dificultades del alumnado.",
+     "Por la falta de motivación del profesorado.",
+     "Exclusivamente por la falta de recursos económicos.",
+     "A través de la interacción entre los estudiantes y sus contextos."
+    ],
+    "a": 3,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "a22af4c2813d"
+  },
+  {
+   "type": "mc",
+   "d": {
+    "q": "¿Qué se realiza en la segunda etapa del Index for Inclusion?",
+    "opts": [
+     "Se constituye el grupo coordinador.",
+     "Se analiza el centro educativo y se establecen las prioridades de mejora.",
+     "Se pone en práctica el plan de mejora.",
+     "Se realiza la evaluación final del proceso."
+    ],
+    "a": 1,
+    "shuffle": true
+   },
+   "tags": [
+    "tema 5"
+   ],
+   "lid": "8d17791d2418"
+  }
+ ]
+}
