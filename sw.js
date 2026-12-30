@@ -1,6 +1,6 @@
 // Service worker: permite abrir la app sin conexión.
 // Estrategia "red primero": si hay internet se carga la última versión; si no, la copia guardada.
-const CACHE = 'flashcards-v3';
+const CACHE = 'flashcards-v4';
 const FILES = ['./', './index.html', './styles.css', './app.js', './writing.js', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

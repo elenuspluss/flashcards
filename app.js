@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION = '30-12-2026 · 1';
+const APP_VERSION = '30-12-2026 · 2';
 /* =========================================================
    Flashcards — app web instalable (PWA)
    Los datos se guardan en IndexedDB, dentro del propio dispositivo.
@@ -567,7 +567,7 @@ function render() {
   el.scrollTop = 0;
   const tabFor = { home: 'home', deck: 'home', settings: 'home', library: 'home', examSetup: 'home', examResult: 'home', stats: 'stats', editor: 'create', study: 'today', summary: 'today', writing: 'writing', writingResult: 'writing' };
   $$('#tabbar .tab').forEach(t => t.classList.toggle('on', t.dataset.v === tabFor[S.view]));
-  $('#tabbar').hidden = ['study', 'exam', 'editor', 'deckEdit', 'writingNew', 'writingWait', 'writingManual'].includes(S.view);
+  $('#tabbar').hidden = ['study', 'exam', 'editor', 'deckEdit', 'writingNew', 'writingWait'].includes(S.view);
   v.after?.();
 }
 
@@ -742,9 +742,6 @@ const VIEWS = {
         ${F.seg('newPerDay', 'Tarjetas nuevas por día', [[5, '5'], [10, '10'], [20, '20'], [50, '50'], [9999, 'Todas']], db.settings.newPerDay)}
         ${F.tgs([['sound', '🔊 Sonidos (aciertos, fallos…)', db.settings.sound !== false]])}
         <p class="info" style="margin-top:-6px">Con el iPhone en modo silencio no se oyen. No cortan tu música.</p>
-        <div class="lbl">Corrección de writings</div>
-        <div id="wKeyBox"></div>
-        <p class="info">Sin clave puedes corregir gratis pasando por la app de Claude. Con tu clave es automático, pero lo pagas tú: se crea en platform.claude.com, y conviene ponerle caducidad y un límite de gasto. Se guarda solo en este dispositivo y no va en la copia de seguridad. Al corregir, tu foto o tu texto, el enunciado y el vocabulario de tus mazos se envían a Claude (Anthropic).</p>
         <div class="lbl">Copia de seguridad</div>
         <div class="list"><button class="rowbtn" data-act="exportData"><span>📤 Exportar copia</span><span>›</span></button>
           <label class="rowbtn"><span>📥 Importar copia</span><span>›</span><input type="file" accept=".json,application/json" hidden data-chg="importData"></label></div>
@@ -755,11 +752,10 @@ const VIEWS = {
         <div class="list"><div class="rowbtn"><span>Versión</span><span>${APP_VERSION}</span></div>
           <button class="rowbtn" data-act="forceUpdate"><span>🔄 Buscar actualización</span><span>›</span></button></div>
         <p class="info">Tus mazos y tu progreso no se borran al actualizar.</p>
-        <p class="info">El diccionario consulta servicios gratuitos en internet (dictionaryapi.dev y MyMemory) solo con la palabra que buscas.</p>
+        <p class="info">El diccionario consulta servicios gratuitos en internet (dictionaryapi.dev y MyMemory) solo con la palabra que buscas. Al revisar un writing, su texto se envía a LanguageTool (languagetool.org).</p>
         <button class="danger" data-act="wipe">Borrar todos los datos</button>`;
     },
     async after() {
-      wKeyBox();
       try { const e = await navigator.storage.estimate(); $('#usage').textContent = (e.usage / 1048576).toFixed(1) + ' MB'; } catch (_) { $('#usage').textContent = '—'; }
     },
   },
@@ -1367,7 +1363,7 @@ const ACT = {
   wipe() {
     if (!confirm('¿Borrar TODOS los mazos, tarjetas, writings y estadísticas? No se puede deshacer.')) return;
     if (!confirm('¿Seguro? Si no tienes una copia exportada, se perderá todo.')) return;
-    db = freshDB(); S.wr = null; save(); kv.del('apikey'); cleanImages().catch(() => {}); toast('Datos borrados'); go('home');
+    db = freshDB(); S.wr = null; wKeep(); save(); cleanImages().catch(() => {}); toast('Datos borrados'); go('home');
   },
 };
 
@@ -1436,7 +1432,7 @@ function setupUpdates() {
   const hadController = !!navigator.serviceWorker.controller;
   let reloading = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (!hadController || reloading || ['study', 'exam', 'editor', 'deckEdit', 'writingNew', 'writingWait', 'writingManual'].includes(S.view)) return;
+    if (!hadController || reloading || ['study', 'exam', 'editor', 'deckEdit', 'writingNew', 'writingWait'].includes(S.view)) return;
     reloading = true;
     location.reload();
   });
@@ -1459,6 +1455,7 @@ async function forceUpdate() {
   db.settings = { newPerDay: 20, ...(db.settings || {}) };
   db.log ??= [];
   render();
+  kv.del('apikey').catch(() => {}); // las versiones anteriores podían guardar aquí una clave que ya no se usa
   // Sonidos: modo "ambient" en iOS = respeta el modo silencio y no corta la música que estés escuchando
   try { if (navigator.audioSession) navigator.audioSession.type = 'ambient'; } catch (_) {}
   ['pointerdown', 'touchstart', 'keydown'].forEach(ev => document.addEventListener(ev, () => sfx.unlock(), { once: true, passive: true }));
