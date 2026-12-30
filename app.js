@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION = '20-12-2026 · 1';
+const APP_VERSION = '30-12-2026 · 1';
 /* =========================================================
    Flashcards — app web instalable (PWA)
    Los datos se guardan en IndexedDB, dentro del propio dispositivo.
@@ -170,21 +170,22 @@ async function getImg(id) {
   return imgCache[id];
 }
 async function putImg(id, data) { imgCache[id] = data; await kv.set('img:' + id, data); }
+const usedImages = () => [...db.cards.flatMap(c => [c.img, c.d.imgId]), ...(db.writings || []).flatMap(w => w.photos)].filter(Boolean);
 async function cleanImages() {
-  const used = new Set(db.cards.flatMap(c => [c.img, c.d.imgId]).filter(Boolean));
+  const used = new Set(usedImages());
   for (const k of await kv.keys()) if (String(k).startsWith('img:') && !used.has(k.slice(4))) { await kv.del(k); delete imgCache[k.slice(4)]; }
 }
-function readImage(file) {
+function readImage(file, max = 1200, q = 0.82) {
   return new Promise((res, rej) => {
     const fr = new FileReader();
     fr.onload = () => {
       const im = new Image();
       im.onload = () => {
-        const max = 1200, sc = Math.min(1, max / Math.max(im.width, im.height));
+        const sc = Math.min(1, max / Math.max(im.width, im.height));
         const cv = document.createElement('canvas');
         cv.width = Math.round(im.width * sc); cv.height = Math.round(im.height * sc);
         cv.getContext('2d').drawImage(im, 0, 0, cv.width, cv.height);
-        res(cv.toDataURL('image/jpeg', 0.82));
+        res(cv.toDataURL('image/jpeg', q));
       };
       im.onerror = rej; im.src = fr.result;
     };
@@ -564,9 +565,9 @@ function render() {
   const el = $('#view');
   el.innerHTML = v.html();
   el.scrollTop = 0;
-  const tabFor = { home: 'home', deck: 'home', settings: 'home', library: 'home', examSetup: 'home', examResult: 'home', stats: 'stats', editor: 'create', study: 'today', summary: 'today' };
+  const tabFor = { home: 'home', deck: 'home', settings: 'home', library: 'home', examSetup: 'home', examResult: 'home', stats: 'stats', editor: 'create', study: 'today', summary: 'today', writing: 'writing', writingResult: 'writing' };
   $$('#tabbar .tab').forEach(t => t.classList.toggle('on', t.dataset.v === tabFor[S.view]));
-  $('#tabbar').hidden = ['study', 'exam', 'editor', 'deckEdit'].includes(S.view);
+  $('#tabbar').hidden = ['study', 'exam', 'editor', 'deckEdit', 'writingNew', 'writingWait', 'writingManual'].includes(S.view);
   v.after?.();
 }
 
@@ -741,6 +742,9 @@ const VIEWS = {
         ${F.seg('newPerDay', 'Tarjetas nuevas por día', [[5, '5'], [10, '10'], [20, '20'], [50, '50'], [9999, 'Todas']], db.settings.newPerDay)}
         ${F.tgs([['sound', '🔊 Sonidos (aciertos, fallos…)', db.settings.sound !== false]])}
         <p class="info" style="margin-top:-6px">Con el iPhone en modo silencio no se oyen. No cortan tu música.</p>
+        <div class="lbl">Corrección de writings</div>
+        <div id="wKeyBox"></div>
+        <p class="info">Sin clave puedes corregir gratis pasando por la app de Claude. Con tu clave es automático, pero lo pagas tú: se crea en platform.claude.com, y conviene ponerle caducidad y un límite de gasto. Se guarda solo en este dispositivo y no va en la copia de seguridad. Al corregir, tu foto o tu texto, el enunciado y el vocabulario de tus mazos se envían a Claude (Anthropic).</p>
         <div class="lbl">Copia de seguridad</div>
         <div class="list"><button class="rowbtn" data-act="exportData"><span>📤 Exportar copia</span><span>›</span></button>
           <label class="rowbtn"><span>📥 Importar copia</span><span>›</span><input type="file" accept=".json,application/json" hidden data-chg="importData"></label></div>
@@ -755,6 +759,7 @@ const VIEWS = {
         <button class="danger" data-act="wipe">Borrar todos los datos</button>`;
     },
     async after() {
+      wKeyBox();
       try { const e = await navigator.storage.estimate(); $('#usage').textContent = (e.usage / 1048576).toFixed(1) + ' MB'; } catch (_) { $('#usage').textContent = '—'; }
     },
   },
@@ -1039,7 +1044,7 @@ function finishExam() {
 /* ---------- Copia de seguridad ---------- */
 async function exportData() {
   const images = {};
-  for (const id of new Set(db.cards.flatMap(c => [c.img, c.d.imgId]).filter(Boolean))) images[id] = await getImg(id);
+  for (const id of new Set(usedImages())) images[id] = await getImg(id);
   const json = JSON.stringify({ app: 'flashcards', v: 1, date: new Date().toISOString(), db, images });
   const name = `flashcards-${new Date().toISOString().slice(0, 10)}.json`;
   const file = new File([json], name, { type: 'application/json' });
@@ -1170,6 +1175,7 @@ const ACT = {
     const v = el.dataset.v;
     if (v === 'home') go('home');
     else if (v === 'stats') go('stats');
+    else if (v === 'writing') go('writing');
     else if (v === 'today') { if (!db.cards.length) return toast('Primero crea un mazo con tarjetas'); startStudy({ back: 'home' }); }
     else if (v === 'create') openEditor();
   },
@@ -1359,9 +1365,9 @@ const ACT = {
   exportData,
   forceUpdate,
   wipe() {
-    if (!confirm('¿Borrar TODOS los mazos, tarjetas y estadísticas? No se puede deshacer.')) return;
+    if (!confirm('¿Borrar TODOS los mazos, tarjetas, writings y estadísticas? No se puede deshacer.')) return;
     if (!confirm('¿Seguro? Si no tienes una copia exportada, se perderá todo.')) return;
-    db = freshDB(); save(); cleanImages().catch(() => {}); toast('Datos borrados'); go('home');
+    db = freshDB(); S.wr = null; save(); kv.del('apikey'); cleanImages().catch(() => {}); toast('Datos borrados'); go('home');
   },
 };
 
@@ -1430,7 +1436,7 @@ function setupUpdates() {
   const hadController = !!navigator.serviceWorker.controller;
   let reloading = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (!hadController || reloading || ['study', 'exam', 'editor', 'deckEdit'].includes(S.view)) return;
+    if (!hadController || reloading || ['study', 'exam', 'editor', 'deckEdit', 'writingNew', 'writingWait', 'writingManual'].includes(S.view)) return;
     reloading = true;
     location.reload();
   });
