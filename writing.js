@@ -6,7 +6,9 @@
    · Sugerencias con lo estudiado: tabla propia de equivalencias (W_SYN), solo con lo
      que está en los mazos de inglés de quien usa la app.
    · Lo que pide el examen B2 First: comprobaciones de forma (longitud, párrafos, registro…).
-   No da nota: ninguna de estas comprobaciones entiende el contenido.
+   · Nota orientativa sobre 20: Language, Organisation y Communicative Achievement salen de
+     lo que se puede medir (variedad, control, cohesión y formato); Content lo valora quien escribe,
+     porque ninguna de estas comprobaciones entiende el contenido.
    ========================================================= */
 const W_TASKS = {
   essay: ['Essay', 'Parte 1 (obligatoria). Registro neutro o formal. Hay que tratar las dos ideas dadas y añadir una tercera propia.'],
@@ -33,6 +35,8 @@ const W_RULES = [
   [/\baccording to me\b/, 'in my opinion', 'linking', '«According to» solo se usa con la opinión de otras personas.'],
   [/\bfor finish\b|\bto finish,/, m => m.endsWith(',') ? 'to conclude,' : 'to conclude', 'linking', 'Para cerrar un texto se usa «to conclude» o «in conclusion».'],
   [/\bpeoples? (uses|thinks|likes|wants|needs|goes|has|does|says|works|lives|knows|believes|prefers|spends|buys|makes|takes|travels|feels|tries|enjoys|loves|hates|eats|plays|visits)\b/, (m, v) => 'people ' + ({ goes: 'go', has: 'have', does: 'do', tries: 'try' }[v.toLowerCase()] || v.slice(0, -1)), 'grammar', '«People» es plural y no lleva -s: el verbo tampoco lleva la -s de he/she/it.'],
+  [/\bpeople (is|was)\b/, function (m, v) { return /(^|[.!?,\n]|\b(because|that|and|but|when|if|many|the)) *$/i.test(this.text.slice(0, this.i)) && !/\bof (the )?$/i.test(this.text.slice(0, this.i)) ? 'people ' + (v.toLowerCase() === 'is' ? 'are' : 'were') : m; }, 'grammar', '«People» es plural: el verbo va en plural.'],
+  [/\b(he|she|it) (dont|don't|don’t)(?=\W|$)/, (m, p) => p + " doesn't", 'grammar', 'Con «he/she/it» la negación es «doesn\'t».'],
   [/\b(it|he|she|that|this) depends? (of|in|from)\b/, (m, p) => p + ' depends on', 'grammar', 'Con «he/she/it» el verbo lleva -s, y «depend» va con «on».'],
   [/\b(arrive|arrives|arrived|arriving) to (?=(the |my |our |this |that )?(city|town|village|country|spain|england|london|madrid|barcelona|malaga|paris)\b)/, (m, v) => v + ' in ', 'grammar', '«Arrive» nunca va con «to»: con ciudades y países es «arrive in».'],
   [/\bpeoples\b/, 'people', 'grammar', '«People» ya es plural: no lleva -s.'],
@@ -231,7 +235,7 @@ function wUsed(text) {
 const wWords = t => (String(t || '').match(/[\p{L}\p{N}]+(?:['’\-][\p{L}\p{N}]+)*/gu) || []).length;
 const W_LINK = ['however', 'moreover', 'furthermore', 'in addition', 'besides', 'therefore', 'as a result', 'consequently', 'although', 'even though', 'despite', 'in spite of', 'whereas', 'while', 'on the one hand', 'on the other hand', 'for example', 'for instance', 'such as', 'firstly', 'first of all', 'to begin with', 'secondly', 'finally', 'in conclusion', 'to conclude', 'to sum up', 'on the whole', 'above all', 'in my opinion', 'from my point of view', 'because', 'since', 'so that', 'in order to', 'unless', 'as well as', 'not only', 'what is more', 'anyway', 'by the way'];
 const W_GRAM = [
-  ['pasiva', /\b(is|are|was|were|been|being|be) (?:\w+ly )?(?:\w{3,}ed|made|done|built|given|taken|seen|known|written|spoken|found|held|sold|told|shown)\b/i],
+  ['pasiva', /\b(is|are|was|were|been|being|be) (?:not )?(?:\w+ly )?(?:\w{3,}ed|paid|made|done|built|given|taken|seen|known|written|spoken|found|held|sold|told|shown)\b/i],
   ['condicionales', /\bif\b[^.!?]*\b(would|could|might|will|can|should)\b|\b(would|could|might|will)\b[^.!?]*\b(if|unless)\b/i],
   ['relativos', /\b(which|who|whose|where)\b(?![^.!?]*\?)/i],
   ['present o past perfect', /\b(have|has|had|'ve) (?:\w+ )?(?:\w{3,}ed|been|gone|done|made|seen|taken|had|become|given|found|written|got|known)\b/i],
@@ -240,18 +244,22 @@ const W_GRAM = [
 ];
 const W_STOP = new Set('about after again also another because been before being between both could does doing down during each even every from have having here into just like many more most much only other over people really same should some such than that their them then there these they thing things this those through very want were what when where which while will with would your make made think good because'.split(' '));
 function wExam(text, w) {
-  const out = [], add = (ok, t, x = '') => out.push({ ok, t, x });
+  const out = [], add = (ok, t, x = '', k = 'format', n = 0) => out.push({ ok, t, x, k, n });
   const n = wWords(text), paras = text.split(/\n\s*\n|\n/).map(p => p.trim()).filter(Boolean), low = text.toLowerCase().replace(/’/g, "'");
   const mail = w.task === 'informal' || w.task === 'formal', first = paras[0] || '', last2 = paras.slice(-3).join(' ');
-  add(n >= 140 && n <= 190, `${n} palabras`, n < 140 ? `Faltan ${140 - n} para el mínimo de 140.` : n > 190 ? `Te pasas en ${n - 190}: el máximo es 190.` : 'Entre 140 y 190, como pide el examen.');
+  add(n >= 140 && n <= 190, `${n} palabras`, n < 140 ? `Faltan ${140 - n} para el mínimo de 140.` : n > 190 ? `Te pasas en ${n - 190}: el máximo es 190.` : 'Entre 140 y 190, como pide el examen.', 'words', n);
   const body = paras.filter(p => wWords(p) >= 12).length;
-  add(body >= 3, plural(body, 'párrafo'), body >= 3 ? 'Bien repartido.' : 'Separa el texto en 3 o 4 párrafos, uno por idea.');
+  add(body >= 3, plural(body, 'párrafo'), body >= 3 ? 'Bien repartido.' : 'Separa el texto en 3 o 4 párrafos, uno por idea.', 'paras', body);
   const links = W_LINK.filter(l => new RegExp(`\\b${l}\\b`).test(low));
-  add(links.length >= 5, plural(links.length, 'conector distinto', 'conectores distintos'), links.length ? `Has usado: ${links.join(', ')}.${links.length < 5 ? ` Prueba con: ${(wFormal(w.task) ? ['however', 'in addition', 'therefore', 'whereas', 'for instance'] : ['besides', 'although', 'for example', 'above all', 'anyway']).filter(l => !links.includes(l)).join(', ')}.` : ''}` : 'Usa conectores para unir las ideas: however, in addition, for example…');
+  add(links.length >= 5, plural(links.length, 'conector distinto', 'conectores distintos'), links.length ? `Has usado: ${links.join(', ')}.${links.length < 5 ? ` Prueba con: ${(wFormal(w.task) ? ['however', 'in addition', 'therefore', 'whereas', 'for instance'] : ['besides', 'although', 'for example', 'above all', 'anyway']).filter(l => !links.includes(l)).join(', ')}.` : ''}` : 'Usa conectores para unir las ideas: however, in addition, for example…', 'links', links.length);
   const gram = W_GRAM.filter(g => g[1].test(text)).map(g => g[0]), miss = W_GRAM.filter(g => !g[1].test(text)).map(g => g[0]);
-  add(gram.length >= 4, 'Gramática variada', `${gram.length ? `Aparecen: ${gram.join(', ')}. ` : ''}${miss.length ? `No veo: ${miss.join(', ')}.` : ''}`);
+  add(gram.length >= 4, 'Gramática variada', `${gram.length ? `Aparecen: ${gram.join(', ')}. ` : ''}${miss.length ? `No veo: ${miss.join(', ')}.` : ''}`, 'gram', gram.length);
   const con = [...new Set((low.match(/\b(?:\w+n't|i'm|\w+'(?:re|ve|ll|d)|it's|that's|he's|she's|there's|let's)\b/g) || []))];
-  if (wFormal(w.task)) add(!con.length, 'Registro formal: sin contracciones', con.length ? `Escríbelas enteras: ${con.join(', ')}.` : '');
+  if (wFormal(w.task)) {
+    const col = [...new Set(low.match(/\b(yeah|yep|gonna|wanna|gotta|kinda|stuff|guys|cool|awesome|ok|okay|lol|btw)\b/g) || [])];
+    add(!col.length, 'Registro', col.length ? `Demasiado coloquial: ${col.join(', ')}.` : 'No veo palabras coloquiales.');
+    add(!con.length, 'Sin contracciones', con.length ? `Mejor enteras en un texto formal: ${con.join(', ')}.` : '', w.task === 'formal' ? 'format' : 'extra');
+  }
   if (w.task === 'informal') add(con.length > 0, 'Tono cercano', con.length ? 'Usas contracciones, como toca.' : 'En un email a un amigo usa contracciones: I\'m, don\'t, it\'s…');
   if (mail) {
     const inf = w.task === 'informal';
@@ -259,13 +267,13 @@ function wExam(text, w) {
     const bye = inf ? /\b(best wishes|love|lots of love|see you|take care|all the best|write soon|bye)\b/i : /\b(yours (sincerely|faithfully)|kind regards|best regards|regards)\b/i;
     add(bye.test(last2), 'Despedida', bye.test(last2) ? '' : `Termina con «${inf ? 'Best wishes,' : 'Yours faithfully,'}» y tu nombre.`);
   }
-  if (['article', 'report', 'review'].includes(w.task)) { const ok = wWords(first) <= 12 && !/[.,]$/.test(first) && paras.length > 1; add(ok, 'Título', ok ? '' : 'Pon un título corto en la primera línea, sin punto.'); }
+  if (['article', 'report', 'review'].includes(w.task)) { const ok = wWords(first) <= 12 && !/[.,]$/.test(first) && paras.length > 1; add(ok, 'Título', ok ? '' : 'Pon un título corto en la primera línea, sin punto.', w.task === 'report' ? 'format' : 'extra'); }
   if (w.task === 'report') { const h = paras.slice(1).filter(p => wWords(p) <= 6 && !/[.,!?]$/.test(p)).length; add(h >= 2, 'Apartados con título', h >= 2 ? '' : 'Divide el report con títulos: Introduction, Findings, Recommendations.'); }
-  if (w.task === 'essay') { const ok = /\b(in conclusion|to conclude|to sum up|all in all|on the whole|overall)\b/i.test(last2); add(ok, 'Conclusión', ok ? '' : 'Cierra con «In conclusion,» o «To sum up,».'); }
+  if (w.task === 'essay') { const ok = paras.length > 1 && /\b(in conclusion|to conclude|to sum up|all in all|on the whole|overall|in my opinion|i (?:do |strongly |personally |truly )?(?:think|believe)|so(?=,)|therefore|we (?:must|should|can))\b/i.test(paras[paras.length - 1]); add(ok, 'Conclusión', ok ? '' : 'Cierra con «In conclusion,» o «To sum up,».'); }
   if (['report', 'review'].includes(w.task)) { const ok = /\b(recommend|suggest|advis|should|worth)\w*/i.test(last2); add(ok, 'Recomendación', ok ? '' : 'Termina recomendando algo: «I would recommend…».'); }
   const freq = {}; (low.match(/[a-z]{4,}/g) || []).forEach(x => { if (!W_STOP.has(x) && !normA(w.prompt).includes(x)) freq[x] = (freq[x] || 0) + 1; });
   const rep = Object.entries(freq).filter(x => x[1] >= 5).sort((a, b) => b[1] - a[1]).slice(0, 4);
-  if (rep.length) add(false, 'Palabras muy repetidas', `${rep.map(([x, k]) => `${x} (${k} veces)`).join(', ')}. Busca sinónimos.`);
+  if (rep.length) add(false, 'Palabras muy repetidas', `${rep.map(([x, k]) => `${x} (${k} veces)`).join(', ')}. Busca sinónimos.`, 'repeat');
   return out;
 }
 
@@ -326,6 +334,100 @@ async function wCheck(text, variant, signal) {
 }
 const wFixed = (text, errors) => { let out = '', at = 0; for (const e of errors) { out += text.slice(at, e.i) + (e.fix === false ? e.o : e.c); at = e.e; } return out + text.slice(at); };
 
+/* ---------- Nota según la escala de B2 First ----------
+   Descriptores: «Assessment scale» del B2 First Handbook (Cambridge). Las bandas 4 y 2 comparten
+   rasgos con las vecinas. Como un examinador, se parte de la 3 y se sube o baja según variedad,
+   control y cohesión; no se resta por fallo. Los cortes numéricos NO son de Cambridge: están
+   ajustados con las 12 respuestas de ejemplo puntuadas del Handbook. */
+const W_BAND = {
+  content: { 5: 'Todo es relevante y quien lee queda completamente informado.', 3: 'Puede faltar o sobrar algo menor; quien lee queda informado en general.', 1: 'Hay partes irrelevantes o que no responden a la tarea; quien lee queda poco informado.', 0: 'No responde a la tarea.' },
+  communicative: { 5: 'Usa las convenciones del texto con eficacia y comunica ideas sencillas y complejas.', 3: 'Usa las convenciones del texto y comunica ideas sencillas.', 1: 'Usa las convenciones de forma solo aceptable.' },
+  organisation: { 5: 'Bien organizado, con variedad de recursos para unir las ideas.', 3: 'Organizado en general, con conectores variados.', 1: 'Conectado con enlaces básicos y pocos recursos.' },
+  language: { 5: 'Vocabulario amplio, también menos común, y gramática sencilla y compleja con control. Fallos ocasionales.', 3: 'Vocabulario cotidiano adecuado y algo de gramática compleja. Los fallos no impiden entender.', 1: 'Vocabulario cotidiano y gramática sencilla. Se notan los fallos, pero se entiende.' },
+};
+const wBand = (k, m) => W_BAND[k][m] || (m === 4 ? 'Entre las bandas 3 y 5.' : m === 2 ? 'Entre las bandas 1 y 3.' : 'Por debajo de la banda 1.');
+const W_BASIC = 'and|but|because|so|also|then|when|or|if|first of all|firstly|secondly|finally|to begin with|after that|for example'.split('|');
+const W_COH = 'however|moreover|furthermore|in addition|besides|therefore|as a result|consequently|thus|although|even though|though|despite|in spite of|whereas|while|nevertheless|on (?:the )?one hand|[oi]n the other hand|instead|otherwise|for instance|such as|in conclusion|to conclude|to sum up|all in all|on the whole|above all|most of all|in my opinion|from my point of view|according to|because of|thanks to|due to|in order to|so that|as well as|not only|apart from|needless to say|what is more|unless|until|since|later on|once|surprisingly|unfortunately|in this context|depending on|even more|what about|neither'.split('|');
+const W_REF = [/\b(this|these|that|those|such)(?: an?)? (?!is|are|was|were|will|can|the|i|we|you|they|he|she|it|a)\w{3,}/gi, /\b(which|who|whose|whom|where)\b/gi, /\b(it|they|them|he|she|him|its|their|one|ones|there)\b/gi];
+// Estructuras complejas según el glosario del Handbook
+const W_CPX = [['relativas',/\b(\w+,? (?:which|who|whose)|(?:the|a|an) \w+ (?:that|where)) (?!is that)\w+/gi],['pasiva',/\b(is|are|was|were|been|being|be) (?:not |also |\w+ly )?(?:\w{3,}ed|paid|made|done|built|given|taken|seen|known|written|spoken|found|held|sold|told|shown|born|put|worn)\b/gi],['condicional',/\bif\b/gi],['subordinadas',/\b(although|even though|though|while|whereas|unless|until|since|so that|in order to|because|when|before|after \w+ing)\b/gi],['ing',/(?:^|[,.;] |\bby |\bof |\bfor |\bwithout |\bin )\w{2,}ing\b/gim],['perfecto',/\b(have|has|had|'ve|’ve) (?:\w+ )?(?:\w{3,}ed|been|gone|done|made|seen|taken|become|given|found|written|got|known|heard|learnt)\b/gi],['modalperf',/\b(would|could|might|should|ought to|must)\b/gi],['noun',/\b(think|believe|say|says|said|know|claim|claimed|mean|find|found|told|understand|remember|agree|glad|sure|clear|fact|what|how) (?:that|what|how|why|whether)\b|\b(what|how|whether) \w+ (?:\w+ )?(?:is|are|can|to|like|we|they|i)\b/gi],['obj+inf',/\b(allow|help|ask|make|let|encourage|force|want|enable|expect)\w* (?:\w+ ){1,2}(?:to )?\w+/gi],['inversion',/\b(not only (?:is|are|do|does)|neither|such .{3,40} that|so \w+ that)\b/gi]];
+const W_SELF = ['¿Tratas todos los puntos que pide el enunciado?', '¿Todo lo que cuentas tiene que ver con la tarea?', '¿Quien lo lea se queda con toda la información, con motivos o ejemplos?'];
+const W_ANS = ['No', 'A medias', 'Sí'];
+function wMeasure(text, errors) {
+  const t = text.replace(/’/g, "'"), w = t.toLowerCase().match(/[a-z']+/g) || [], n = Math.max(w.length, 1);
+  const bad = new Set(errors.flatMap(e => e.o.toLowerCase().split(/\W+/)));
+  const hits = re => (t.match(re) || []).length, has = k => new RegExp(`\\b${k}\\b`, 'i').test(t);
+  return {
+    n,
+    err: new Set(errors.map(e => e.o.toLowerCase() + '|' + e.c.toLowerCase())).size, // un mismo fallo repetido cuenta una vez
+    lexis: [...new Set(w)].filter(x => x.length >= 8 && !bad.has(x)).length,
+    kinds: W_CPX.filter(c => hits(c[1])).length, complex: W_CPX.reduce((a, c) => a + hits(c[1]), 0),
+    coh: W_COH.filter(has).length, basic: W_BASIC.filter(has).length, ref: W_REF.map(hits),
+  };
+}
+function wMarks(d, self) {
+  const m = wMeasure(d.text, d.errors), per = x => x / m.n * 100, get = k => d.exam.find(e => e.k === k);
+  // Un texto muy corto no puede mostrar variedad suficiente
+  const max = m.n < 50 ? 2 : m.n < 100 ? 3 : 5, short = max < 5 ? ' Es demasiado corto para mostrar más variedad.' : '';
+  const e = per(m.err), lex = per(m.lexis), cx = per(m.complex), paras = get('paras').n;
+  let language = 3;
+  if (e <= .75 && lex >= 11 && m.kinds >= 7) language = 5;
+  else if (e <= 2.5 && lex >= 10 && m.kinds >= 7) language = 4;
+  else if (e > 20) language = 0;
+  else if (e > 12 || (e > 8 && cx < 6.5)) language = 1;
+  else if (e > 8 || (e >= 3 && cx < 6.5)) language = 2;
+  const refs = m.ref[0] + m.ref[1] + m.ref[2];
+  let organisation = 3;
+  if (m.coh >= 8 && m.ref[0] + m.ref[1] >= 6 && paras >= 3) organisation = 5;
+  else if (m.coh >= 5 && paras >= 3) organisation = 4;
+  else if (m.coh + m.basic < 3) organisation = 1;
+  else if (per(refs) < 4 || (m.coh === 0 && paras < 2)) organisation = 2;
+  const form = d.exam.filter(x => x.k === 'format'), ok = form.filter(x => x.ok).length, share = form.length ? ok / form.length : 1;
+  let communicative = share === 1 ? Math.max(3, language) : share >= .5 ? Math.max(3, language - 1) : 2;
+  if (language <= 1) communicative = Math.min(communicative, 2);
+  language = Math.min(language, max); organisation = Math.min(organisation, max); communicative = Math.min(communicative, max);
+  const done = Array.isArray(self) && W_SELF.every((_, i) => self[i] != null);
+  const content = done ? [0, 1, 1, 2, 3, 4, 5][self[0] + self[1] + self[2]] : null;
+  const say = (k, mark, why) => ({ mark, reason: `${wBand(k, mark)} ${why}`.trim() });
+  return {
+    content: done ? say('content', content, 'Según tus respuestas de abajo.') : { mark: null, reason: 'Responde a las 3 preguntas de abajo para completarla.' },
+    communicative: say('communicative', communicative, (form.length ? `En tu texto: ${ok} de ${form.length} convenciones de este tipo de texto.` : '') + short),
+    organisation: say('organisation', organisation, `En tu texto: ${plural(paras, 'párrafo')}, ${plural(m.basic, 'enlace básico', 'enlaces básicos')}, ${plural(m.coh, 'conector más elaborado', 'conectores más elaborados')} y ${plural(refs, 'referencia')} (it, this, which…).${short}`),
+    language: say('language', language, `En tu texto: ${plural(m.err, 'fallo distinto', 'fallos distintos')}, ${plural(m.kinds, 'tipo')} de estructura compleja de ${W_CPX.length} y ${plural(m.lexis, 'palabra larga o menos común', 'palabras largas o menos comunes')}.${short}`),
+  };
+}
+function wTotal(marks) {
+  const m = Object.values(marks).map(x => x.mark).filter(x => x != null);
+  return { sum: m.reduce((a, b) => a + b, 0), of: m.length * 5 };
+}
+const W_TIP = {
+  grammar: 'Gramática: repasa las correcciones y mira primero que cada verbo concuerde con su sujeto.', spelling: 'Ortografía: guarda un minuto al final para releer solo cómo están escritas las palabras.',
+  vocabulary: 'Vocabulario: apunta la expresión entera (have a party, take photos), no la palabra suelta.', punctuation: 'Puntuación: relee en voz baja y revisa comas, puntos y apóstrofos.', linking: 'Conectores: aprende cada uno con una frase de ejemplo.',
+};
+const W_EX = [['pasiva', 'The museum was built in 1990.'], ['condicionales', 'If I had more time, I would travel more.'], ['relativos', 'It is a place which I visit every year.'], ['present o past perfect', 'I have never been there.'], ['comparativos o superlativos', 'It is one of the best films I have seen.']];
+function wTips(d, w) {
+  const out = [], n = d.exam.find(e => e.k === 'words').n, count = {};
+  if (n < 140) out.push(`Alarga el texto hasta 140 palabras: añade un ejemplo o un motivo a cada idea.`);
+  if (n > 190) out.push('Recorta hasta 190 palabras: quita lo que repita una idea ya dicha.');
+  d.errors.forEach(e => { count[e.t] = (count[e.t] || 0) + 1; });
+  const top = Object.entries(count).filter(x => W_TIP[x[0]]).sort((a, b) => b[1] - a[1])[0];
+  if (top) out.push(`Lo que más fallas (${top[1]}). ${W_TIP[top[0]]}`);
+  const no = W_EX.filter(([name]) => !W_GRAM.find(g => g[0] === name)[1].test(d.text)).slice(0, 2);
+  if (no.length) out.push(`Enseña más gramática. Por ejemplo: ${no.map(([a, b]) => `${a} («${b}»)`).join(' y ')}.`);
+  if (d.sugg.length) out.push(`Usa lo que has estudiado: ${d.sugg.slice(0, 3).map(e => `«${e.c}» en vez de «${e.o}»`).join(', ')}.`);
+  d.exam.filter(e => !e.ok && e.x && ['format', 'extra', 'paras', 'links'].includes(e.k)).slice(0, 3).forEach(e => out.push(`${e.t}. ${e.x}`));
+  return out;
+}
+// Tu texto con los fallos corregidos y, marcadas, las sugerencias aplicadas
+function wImproved(d) {
+  let out = '', at = 0;
+  for (const p of [...d.errors, ...d.sugg.map(e => ({ ...e, s: 1 }))].sort((a, b) => a.i - b.i)) {
+    if (p.i < at) continue;
+    out += esc(d.text.slice(at, p.i)) + (p.s ? `<mark class="wsug">${esc(p.c)}</mark>` : esc(p.fix === false ? p.o : p.c)); at = p.e;
+  }
+  return out + esc(d.text.slice(at));
+}
+
 /* ---------- Mostrar ---------- */
 function wMarked(text, spots) {
   let out = '', at = 0;
@@ -340,7 +442,12 @@ const wOld = r => {
   const at = list => list.map(e => { const i = e.o ? r.text.indexOf(e.o) : -1; return { ...e, i: i < 0 ? 0 : i, e: i < 0 ? 0 : i + e.o.length }; });
   return { text: r.text, errors: at(r.errors), sugg: at(r.sugg), exam: [], used: [], fixed: r.improved, marks: r.marks };
 };
-const wData = x => x.r ? wOld(x.r) : x;
+const wData = x => {
+  if (x.r) return wOld(x.r);
+  const d = { ...x, exam: wExam(x.text, x) };
+  return { ...d, marks: wMarks(d, x.self) };
+};
+const wColor = t => t.sum / t.of >= .6 ? 'var(--green)' : t.sum / t.of >= .4 ? 'var(--accent)' : 'var(--red)';
 const wById = id => (db.writings || []).find(x => x.id === id);
 const wDraft = () => S.wr ??= { task: 'essay', prompt: '', text: '', variant: 'en-GB', from: null };
 function wKeep() { try { S.wr ? localStorage.setItem('fc:wdraft', JSON.stringify(S.wr)) : localStorage.removeItem('fc:wdraft'); } catch (_) {} }
@@ -355,9 +462,9 @@ Object.assign(VIEWS, {
         <p class="info" style="margin-top:-6px">Escanea o pega tu writing y lo reviso aquí mismo: fallos, lo que pide el B2 First y cómo usar lo que has estudiado.</p>
         <button class="primary" data-act="wNew">✏️ Revisar un writing</button>
         ${L.length ? `<div class="sectionH" style="margin-top:10px">Tus writings</div><div class="list">${L.map(x => {
-          const d = wData(x), n = d.errors.length;
-          return `<div class="crow" data-act="wOpen" data-id="${x.id}"><span class="wscore" style="color:${n ? 'var(--red)' : 'var(--green)'}">${n}<small>${n === 1 ? 'fallo' : 'fallos'}</small></span>
-            <div class="w"><b>${esc(W_TASKS[x.task][0])}${x.prompt ? ' · ' + esc(x.prompt) : ''}</b><span>${new Date(x.t).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' })} · ${plural(wWords(d.text), 'palabra')}</span></div><span class="chev">›</span></div>`;
+          const d = wData(x), n = d.errors.length, t = wTotal(d.marks);
+          return `<div class="crow" data-act="wOpen" data-id="${x.id}"><span class="wscore" style="color:${wColor(t)}">${t.sum}<small>de ${t.of}</small></span>
+            <div class="w"><b>${esc(W_TASKS[x.task][0])}${x.prompt ? ' · ' + esc(x.prompt) : ''}</b><span>${new Date(x.t).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' })} · ${plural(wWords(d.text), 'palabra')} · ${plural(n, 'fallo')}</span></div><span class="chev">›</span></div>`;
         }).join('')}</div>` : `<div class="list"><div class="empty">Aquí aparecerán tus writings revisados.</div></div>`}`;
     },
   },
@@ -386,11 +493,14 @@ Object.assign(VIEWS, {
     html() {
       const x = wById(S.wrId);
       if (!x) { setTimeout(() => go('writing')); return ''; }
-      const d = wData(x), n = d.errors.length, bad = d.exam.filter(e => !e.ok).length;
+      const d = wData(x), n = d.errors.length, bad = d.exam.filter(e => !e.ok).length, t = wTotal(d.marks), tips = x.r ? [] : wTips(d, x);
       const diff = x.before == null ? '' : n < x.before ? `Antes tenías ${x.before}: vas mejorando.` : n > x.before ? `Antes tenías ${x.before}.` : 'Los mismos que antes.';
       return `<div class="navrow"><button class="back" data-act="go" data-v="writing">‹ Writing</button><span style="color:var(--muted);font-size:15px">${esc(W_TASKS[x.task][0])}</span></div>
-        <div class="grade"><div class="big" style="color:${n ? 'var(--red)' : 'var(--green)'}">${n}</div><p>${n === 1 ? 'fallo encontrado' : 'fallos encontrados'}${diff ? '. ' + diff : ''}</p></div>
-        ${d.marks ? `<div class="list">${W_CRIT.map(([k, name]) => `<div class="wcrit"><div class="top"><b>${name}</b><span>${d.marks[k].mark}/5</span></div><p>${esc(d.marks[k].reason)}</p></div>`).join('')}</div>` : ''}
+        <div class="grade"><div class="big" style="color:${wColor(t)}">${t.sum}<small style="font-size:32px;letter-spacing:0"> /${t.of}</small></div><p>${t.of < 20 ? 'Falta Content para la nota sobre 20' : 'Nota orientativa'} · ${plural(wWords(d.text), 'palabra')} · ${plural(n, 'fallo')}${diff ? '<br>' + diff : ''}</p></div>
+        <div class="list">${W_CRIT.map(([k, name]) => `<div class="wcrit"><div class="top"><b>${name}</b><span>${d.marks[k].mark ?? '–'}/5</span></div><p>${esc(d.marks[k].reason)}</p></div>`).join('')}</div>
+        <p class="info">En las pruebas oficiales, el nivel B2 en Writing son 24 de 40 puntos entre los dos textos: unos 12 en cada uno.</p>
+        ${x.r ? '' : `<div class="sectionH" style="margin-top:18px">Content: valóralo tú</div>${x.prompt ? `<p class="info">Enunciado: ${esc(x.prompt)}</p>` : ''}
+          ${W_SELF.map((q, i) => `<div class="field"><label style="text-transform:none;letter-spacing:0">${q}</label><select data-chg="wSelf" data-i="${i}"><option value="" ${x.self?.[i] == null ? 'selected' : ''} disabled>Elige…</option>${[2, 1, 0].map(v => `<option value="${v}" ${x.self?.[i] === v ? 'selected' : ''}>${W_ANS[v]}</option>`).join('')}</select></div>`).join('')}`}
         <div class="sectionH">Tu texto</div>
         <div class="wbox wtext">${wMarked(d.text, [...d.errors.map(e => ({ ...e, cls: 'werr' })), ...d.sugg.map(e => ({ ...e, cls: 'wsug' }))])}</div>
         <p class="info"><mark class="werr">Fallos</mark> &nbsp; <mark class="wsug">Se puede decir con lo que has estudiado</mark></p>
@@ -402,8 +512,10 @@ Object.assign(VIEWS, {
         ${d.used.length ? `<p class="info">👏 Ya usas: ${d.used.map(esc).join(' · ')}.</p>` : ''}
         ${d.exam.length ? `<div class="sectionH" style="margin-top:18px">Lo que pide el examen${bad ? ` (${bad} por mejorar)` : ''}</div>
           <div class="list">${d.exam.map(e => `<div class="rrow"><b>${e.ok ? '✅' : '🟠'} ${esc(e.t)}</b>${e.x ? `<br>${esc(e.x)}` : ''}</div>`).join('')}</div>` : ''}
-        ${d.fixed && n ? `<div class="sectionH" style="margin-top:18px">Texto con los fallos corregidos</div><div class="wbox wtext">${esc(d.fixed)}</div>` : ''}
-        <p class="info">Revisión automática: puede saltarse fallos o equivocarse, y las sugerencias dependen del contexto. No entiende si tus ideas responden al enunciado, así que no pone nota. Corrector: <a href="https://languagetool.org" target="_blank" rel="noopener">LanguageTool</a>.</p>
+        ${tips.length ? `<div class="sectionH" style="margin-top:18px">Para mejorar</div><div class="wbox"><ul>${tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
+        ${x.r ? `<div class="sectionH" style="margin-top:18px">Versión mejorada</div><div class="wbox wtext">${esc(d.fixed)}</div>` : n || d.sugg.length ? `<div class="sectionH" style="margin-top:18px">Versión mejorada</div><div class="wbox wtext">${wImproved(d)}</div>
+          <p class="info">Tu texto con los fallos corregidos y, en morado, lo que has estudiado. Comprueba que cada cambio encaja en la frase.</p>` : ''}
+        <p class="info">Revisión automática: puede saltarse fallos o equivocarse, y las sugerencias dependen del contexto. La nota usa los cuatro apartados y las bandas de 0 a 5 de la escala oficial de B2 First, pero la estima un programa que no entiende lo que lees: no es la de un examinador. Corrector: <a href="https://languagetool.org" target="_blank" rel="noopener">LanguageTool</a>.</p>
         <button class="danger" data-act="wDelete">Eliminar este writing</button>`;
     },
   },
@@ -423,7 +535,7 @@ Object.assign(ACT, {
       const errors = await wCheck(text, w.variant || 'en-GB', ctl.signal);
       if (ctl.signal.aborted) return;
       const prev = wById(w.from);
-      const rec = { id: uid(), t: now(), task: w.task, prompt: w.prompt, photos: [], text, errors, sugg: wSuggest(text, w.task, errors), used: wUsed(text), exam: wExam(text, w), fixed: wFixed(text, errors), before: prev ? wData(prev).errors.length : null };
+      const rec = { id: uid(), t: now(), task: w.task, prompt: w.prompt, photos: [], text, errors, sugg: wSuggest(text, w.task, errors), used: wUsed(text), before: prev ? wData(prev).errors.length : null };
       (db.writings ??= []).unshift(rec);
       await save();
       S.wr = null; wKeep(); S.wrId = rec.id;
@@ -452,6 +564,11 @@ Object.assign(INPUT, {
   wText: el => { wDraft().text = el.value; wKeep(); const n = wWords(el.value); $('#wCount').textContent = n ? '· ' + plural(n, 'palabra') : ''; },
 });
 Object.assign(CHANGE, {
+  async wSelf(el) {
+    const x = wById(S.wrId), y = $('#view').scrollTop;
+    (x.self ??= [null, null, null])[el.dataset.i] = +el.value;
+    await save(); render(); $('#view').scrollTop = y;
+  },
   wTask: el => { wDraft().task = el.value; wKeep(); $('#wTaskInfo').textContent = W_TASKS[el.value][1] + ' 140–190 palabras.'; },
   wVariant: el => { wDraft().variant = el.value; wKeep(); },
 });

@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION = '30-12-2026 · 2';
+const APP_VERSION = '30-12-2026 · 3';
 /* =========================================================
    Flashcards — app web instalable (PWA)
    Los datos se guardan en IndexedDB, dentro del propio dispositivo.
